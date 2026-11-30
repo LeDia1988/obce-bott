@@ -1,0 +1,36 @@
+{
+ "datum": "2026-11-30",
+ "obstaravania": [
+  {
+   "datum": "2026-11-30",
+   "nazov": "Slovensko – Inžinierske služby – Spracovanie a vykonanie projektu JPÚ - obvod I. typu",
+   "obec": "Veľká Lomnica",
+   "obstaravatel": "Obec Veľká Lomnica",
+   "okres": "Kežmarok",
+   "projekcia": false,
+   "url": "https://ted.europa.eu/sk/notice/-/detail/829521-2026",
+   "zdroj": "TED (EÚ)"
+  }
+ ],
+ "prepojenia": [],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "kraj",
+   "nazov": "30. 11. 2026 – Sociálne Útulok vo Svite prejde obnovou za 1,4 milióna eur, klientom prinesie viac súkromia aj bezbariérové priestory Ľudia, ktorí sa ocitnú v náročnej životnej situácii a potrebujú dočasné bezpečné zázemie, by mali nájsť dôstojnejšie podmienky na bývanie. Prešovský samosprávny kraj a",
+   "temy": [],
+   "url": "https://psk.sk/utulok-vo-svite-prejde-obnovou-za-14-miliona-eur-klientom-prinesie-viac-sukromia-aj-bezbarierove-priestory/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Dotácia na solárne elektrárne v transformujúcich sa regiónoch (2026) Výzva podporuje výstavbu a inštaláciu nových zariadení na výrobu elektriny zo slnečnej energie a súvisiacich zariadení na uskladňovanie elektriny v transformujúcich sa regiónoch Slovenska. Výška dotácie nie je určená Mie",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-solarne-elektrarne-v-transformujucich-sa-regionoch-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": []
+}

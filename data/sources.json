@@ -75,7 +75,7 @@
  },
  "513857": {
   "base": "https://www.budahaza.eu/",
-  "discovered": "2026-11-23",
+  "discovered": "2026-11-30",
   "pages": [
    "https://www.budahaza.eu/samosprava/",
    "https://www.budahaza.eu/novinky/",
@@ -206,7 +206,7 @@
  },
  "518590": {
   "base": "https://www.obeclubotice.sk/",
-  "discovered": "2026-11-23",
+  "discovered": "2026-11-30",
   "pages": [
    "https://www.obeclubotice.sk/zverejnovanie/1684/uradna-tabula",
    "https://www.obeclubotice.sk/novinky/17231/zasadnutia-obecneho-zastupitelstva",
@@ -218,10 +218,10 @@
    "https://www.obeclubotice.sk/29733/projekty-v-obci",
    "https://www.obeclubotice.sk/16379/investicie",
    "https://www.obeclubotice.sk/novinky/16339/aktuality",
+   "https://www.obeclubotice.sk/novinka/144539/e-faktura-od-1-januara-2027",
    "https://www.obeclubotice.sk/novinka/143335/slovenska-posta-oznamenie-trvalej-zmeny-hodin-pre-verejnost-od-1112026",
    "https://www.obeclubotice.sk/novinka/142317/elektronicka-fakturacia-zakladne-informacie",
    "https://www.obeclubotice.sk/novinka/140333/zoznam-zaregistrovanych-kandidatov-pre-volby-predsedu-a-poslancov-psk-24102026",
-   "https://www.obeclubotice.sk/16337/rozvoj",
    "https://www.obeclubotice.sk/"
   ],
   "status": "ok"
@@ -1983,9 +1983,8 @@
  },
  "520004": {
   "base": "https://www.humenne.sk/",
-  "discovered": "2026-11-23",
+  "discovered": "2026-11-30",
   "pages": [
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Viceprimatorom-Babjarcik-zvolat-a-viest-zastupitelstvo-moze-Zidova-1-MsZ/",
    "https://www.humenne.sk/forward.php?adr=aHR0cHM6Ly9lZ292Lmh1bWVubmUuc2svZGVmYXVsdC5hc3B4P05hdmlnYXRpb25TdGF0ZT02MTA6MDo=&page=s03&go1=7&go2=1369",
    "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/Komisie-MsZ/Register-dotacii-schvalenych-komisiami-MsZ/",
    "https://www.humenne.sk/Samosprava-mesta/Projekty-financovane-EU-a-dotacie/Infrastruktura-pre-pohybove-a-volnocasove-aktivity-v-Humennom/",
@@ -1994,11 +1993,12 @@
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/eFaktura-od-1-januara-2027-Zistite-koho-sa-tyka-a-ako-sa-pripravit/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/",
    "https://www.humenne.sk/Podnikatel/Zamer-mesta-Humenne/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Pri-verejnom-trhovisku-novy-MURIK-a-SCHODY/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Prerusenie-distribucie-elektriny-Jasenovska-18-11/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/PRESTUPNY-AUTOBUSOVY-TERMINAL-s-lavkou-ponad-4-prudovu-cestu/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/USTANOVUJUCE-MsZ-Traja-POSLANECKI-novacikovia-jeden-navratilec-Zien-menej-sedem/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/USTANOVUJUCE-MsZ-Treti-primatorsky-podpis-MERICKO/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Date-si-vianocny-punc-Styri-DREVENE-STANKY-na-3-MIESTACH/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Humenne-je-pod-snehom-sypace-a-pluhy-na-cestach-AKTUALIZOVANE/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/TENISOVA-OBNOVA-Uz-aj-treningova-stena/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Oslobodenie-mesta-Humenne-82-vyrocie/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/29-HUMENSKE-VIANOCNE-TRHY-uzavru-casti-ulic-Mierova-a-Gorkeho/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/VYLUKA-Hanusovce-n-Top-Lipniky-na-trati-Humenne-Presov-spat-25-11/",
    "https://www.humenne.sk/"
   ],
   "status": "ok"
@@ -20483,12 +20483,12 @@
  },
  "VUC-PSK": {
   "base": "https://psk.sk/",
-  "discovered": "2026-11-23",
+  "discovered": "2026-11-30",
   "pages": [
-   "https://psk.sk/unikatny-system-risk-zjednodusuje-pripravu-eurofondovych-projektov-vyuziva-ho-uz-vyse-730-partnerov-presovskeho-kraja/",
-   "https://psk.sk/silna-kohezna-politika-je-klucom-k-rozvoju-slovenska-samospravy-vyzyvaju-premiera-na-spolocny-postup-pri-jej-obhajobe-v-bruseli/",
-   "https://psk.sk/spickove-dielne-cnc-technika-aj-robotika-psk-modernizuje-vranovsku-strednu-skolu-za-145-mil-eur/",
+   "https://psk.sk/samostatny-odborny-referent-ka-oddelenia-investicii-odbor-majetku-investicii-uradu-psk/",
+   "https://psk.sk/nadacia-psk-podava-pomocnu-ruku-charite-na-vystavbu-noveho-utulku-v-presove-darovala-150-tisic-eur/",
    "https://psk.sk/navrh-vzn-psk-c-xxx-2026-o-poskytovani-dotacii-z-vlastnych-prijmov-presovskeho-samospravneho-kraja/",
+   "https://psk.sk/samostatny-odborny-referent-ka-strategicky-rozvoj-oddelenie-uzemneho-planovania-zivotneho-prostredia/",
    "https://psk.sk/domov/samosprava/",
    "https://psk.sk/domov/aktuality",
    "https://psk.sk/"
