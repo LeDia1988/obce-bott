@@ -1,0 +1,56 @@
+{
+ "datum": "2026-12-01",
+ "obstaravania": [
+  {
+   "cpv": "Stavebné práce",
+   "datum": "01.12.2026",
+   "nazov": "Vybudovanie viacúčelového športoviska v areáli Prešovskej univerzity",
+   "nuts": "Prešovský kraj",
+   "obec": "",
+   "obstaravatel": "Prešovská univerzita v Prešove - Rektorát",
+   "okres": "",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/567851?cHash=3f275aff3780a9510176bc8c5cc9d96c",
+   "zdroj": "ÚVO"
+  },
+  {
+   "cpv": "Stavebné práce",
+   "datum": "30.11.2026",
+   "nazov": "ROZHĽADŇA",
+   "nuts": "Banskobystrický kraj",
+   "obec": "Jánovce",
+   "obstaravatel": "Obec Rimavské Janovce",
+   "okres": "Poprad",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/520978?cHash=ae9a70ae318d564b10e998fcc837f72c",
+   "zdroj": "ÚVO"
+  }
+ ],
+ "prepojenia": [
+  {
+   "datum": "1. December 2026",
+   "dodavatel": "OCTAGO CORPORATION, j.s.a.",
+   "firma": "Octago",
+   "nazov": "\"Ihrisko pre každé dieťa - Belá\" 30112026",
+   "obec": "",
+   "objednavatel": "Obec Belá",
+   "okres": "",
+   "relevantne": true,
+   "suma": "32 805,33 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13157478/"
+  }
+ ],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "kraj",
+   "nazov": "30. 11. 2026 – Iné Kraje menia rozdelenie odborných sekcií SK8a žiadajú posilniť regionálnu alokáciu eurofondov",
+   "temy": [],
+   "url": "https://psk.sk/kraje-menia-rozdelenie-odbornych-sekcii-sk8a-ziadaju-posilnit-regionalnu-alokaciu-eurofondov/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": []
+}
