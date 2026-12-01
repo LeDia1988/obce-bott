@@ -11,11 +11,11 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 543373,Nálepkovo,Gelnica,Košický kraj,sekretariat@nalepkovo.sk,,https://www.nalepkovo.sk/obcan/obecny-urad/uradne-hodiny/,ok
 543497,Prakovce,Gelnica,Košický kraj,,,http://www.prakovce.sk/verify?redirect=/,nenájdené
 543501,Richnava,Gelnica,Košický kraj,richnava@richnava.sk,+421948590441,https://www.richnava.sk/urad/podatelna/,ok
-543551,Smolnícka Huta,Gelnica,Košický kraj,obec@smolnickahuta.sk,+421534887671,https://www.smolnickahuta.sk/obec/ms/kontakty/,ok
-543560,Smolník,Gelnica,Košický kraj,dlugos.radoslav@gmail.com,"+421911889012, +421905848674",https://www.smolnik.sk/urad/aktuality/,ok
+543551,Smolnícka Huta,Gelnica,Košický kraj,obec@smolnickahuta.sk,"+421534887671, +421907704703",https://www.smolnickahuta.sk/obec/ms/kontakty/,ok
+543560,Smolník,Gelnica,Košický kraj,dlugos.radoslav@gmail.com,"+421911889012, +421907704703, +421905848674",https://www.smolnik.sk/urad/aktuality/,ok
 543632,Stará Voda,Gelnica,Košický kraj,obec.staravoda@gmail.com,+421903636145,https://staravoda.sk/samosprava/obecny-urad/,ok
 543705,Veľký Folkmar,Gelnica,Košický kraj,"podatelna@velkyfolkmar.sk, zsfolkmar@gmail.com","+421917621464, +421919461466, +421911381389",https://www.velkyfolkmar.sk/obec-2/zakladna-skola-s-materskou-skolou/kontakt-1/,ok
-523348,Závadka,Gelnica,Košický kraj,", zavadkaobec@gmail.com","+421534494210, +421948079100, +421911151120",https://zavadkanaspisi.sk/samosprava/obecny-urad/symboly-obce/,ok
+523348,Závadka,Gelnica,Košický kraj,", zavadkaobec@gmail.com","+421534494210, +421948079100, +421612202630",https://zavadkanaspisi.sk/samosprava/obecny-urad/symboly-obce/,ok
 543683,Úhorná,Gelnica,Košický kraj,obec@uhorna.sk,"+421534897203, +421908440928",https://www.uhorna.sk/obecny-urad,ok
 543659,Švedlár,Gelnica,Košický kraj,obec@svedlar.sk,+421534172028,https://www.svedlar.sk/obec-1/centrum-rozvojoveho-timu/kontakty-na-clenov-rozvojoveho-timu/,ok
 526649,Žakarovce,Gelnica,Košický kraj,"zakarovce@zakarovce.sk, martin.jakubisin@margecany.sk","+421534799229, +421810202629, +421534821401",https://www.zakarovce.sk/sk/samosprava/zakladne-informacie/stavebny-urad/,ok
@@ -27,11 +27,11 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 521191,Blažice,Košice,Košický kraj,info@blazice.sk,+421556941106,https://www.blazice.sk/samosprava/obecny-urad,ok
 521205,Bohdanovce,Košice,Košický kraj,"starosta@bohdanovce-ke.sk, sekretariat@bohdanovce-ke.sk","+421556941218, +421905911306, +421911141218",https://www.bohdanovce-ke.sk/kontakty,ok
 521213,Boliarov,Košice,Košický kraj,"info@boliarov.sk, starosta@boliarov.sk",+421556990301,https://boliarov.sk/samosprava/obecny-urad/,ok
-559831,Bočiar,Košice,Košický kraj,info@bociar.sk,"+421556930125, +421556930298, +421109202610",https://www.bociar.sk/obecny-urad,ok
+559831,Bočiar,Košice,Košický kraj,info@bociar.sk,"+421556930125, +421556930298",https://www.bociar.sk/obecny-urad,ok
 521221,Budimír,Košice,Košický kraj,"starosta@obecbudimir.eu, podatelna@obecbudimir.eu",+421556958189,https://www.obecbudimir.eu/pre-obcanov/matricny-urad/,ok
 521248,Bukovec,Košice,Košický kraj,"ocu@bukovec.sk, starosta@bukovec.sk","+421556853232, +421907590056",https://www.bukovec.sk/urad/samosprava/,ok
 521256,Bunetice,Košice,Košický kraj,obecbunetice@centrum.sk,"+421556990102, +421905929758",https://bunetice.webnode.sk/kontakt/,ok
-521264,Buzica,Košice,Košický kraj,,,,web nedostupný: ReadTimeout
+521264,Buzica,Košice,Košický kraj,"info@obecbuzica.sk, starosta@obecbuzica.sk",,https://obecbuzica.sk/samosprava/obecny-urad/,ok
 521272,Cestice,Košice,Košický kraj,,,http://cestice.ezaz.eu/,nenájdené
 599310,Chorváty,Košice,Košický kraj,"monika.alaliova@medzev.sk, erika.figmigova@medzev.sk","+421904139174, +421948626116",https://chorvaty.sk/stavebny-urad-2,ok
 521477,Chrastné,Košice,Košický kraj,obecchrastne@netkosice.sk,+421556950251,https://www.chrastne.sk/obecny-urad,ok
@@ -43,10 +43,10 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 521388,Gyňov,Košice,Košický kraj,"starosta@gynov.dcom.sk, podatelna@gynov.dcom.sk, gynov@gynov.dcom.sk","+421556999119, +421911705776",https://www.obecgynov.sk/samosprava/obecny-urad/,ok
 521400,Haniska,Košice,Košický kraj,,,http://www.haniska.sk/verify?redirect=/,nenájdené
 521396,Hačava,Košice,Košický kraj,"info@moderneobce.sk, ocuhacava@gmail.com",+421903641493,https://www.obechacava.sk/4507/obecny-urad,ok
-521418,Herľany,Košice,Košický kraj,obecherlany@netkosice.sk,"+421556964122, +421556969401",https://www.herlany.sk/stavebny-urad,ok
-521426,Hodkovce,Košice,Košický kraj,"obeczeleznik@orangeportal.sk, , hodkovce@hodkovce.eu","+421905242155, +421949001318",https://hodkovce.eu/samosprava/obecny-urad/,ok
+521418,Herľany,Košice,Košický kraj,info@herlany.sk,"+421556964122, +421112202620, +421920261008",https://www.herlany.sk/samosprava/obecny-urad,ok
+521426,Hodkovce,Košice,Košický kraj,"obeczeleznik@orangeportal.sk, , hodkovce@hodkovce.eu","+421905242155, +421949001318, +421512202618",https://hodkovce.eu/samosprava/obecny-urad/,ok
 518107,Hosťovce,Košice,Košický kraj,,+421554662369,https://obec-hostovce.sk/stavebny-urad/,ok
-521442,Hrašovík,Košice,Košický kraj,"ocuhrasovik@hrasovik.sk, obechrasovik@hrasovik.sk","+421901123456, +421918633177, +421111202614",https://hrasovik.sk/podatelna/,ok
+521442,Hrašovík,Košice,Košický kraj,"ocuhrasovik@hrasovik.sk, obechrasovik@hrasovik.sk","+421901123456, +421556950741",https://hrasovik.sk/podatelna/,ok
 518123,Háj,Košice,Košický kraj,,,,bez webu
 521469,Hýľov,Košice,Košický kraj,hylov@centrum.sk,"+421556967194, +421918656974, +421911890695",https://obechylov.sk/podstranka?stranka=117,ok
 521485,Janík,Košice,Košický kraj,,+421554647201,https://www.obecjanik.sk/index.php/samosprava-2/obecny-urad,ok
@@ -74,7 +74,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 599859,Košice - Poľov,Košice,Košický kraj,"starosta@mcpolov.sk, podatelna@mcpolov.sk","+421917742236, +421556845106, +421556845015",https://www.mcpolov.sk/kontakty,ok
 598151,Košice - Sever,Košice,Košický kraj,info@kosicesever.sk,,https://www.kosicesever.sk/miestny-urad/miestny-urad/,ok
 598186,Košice - Staré Mesto,Košice,Košický kraj,,,http://www.kosice-city.sk/verify?redirect=/,nenájdené
-599883,Košice - Sídlisko Kvp,Košice,Košický kraj,,,,web nedostupný: ConnectTimeout
+599883,Košice - Sídlisko Kvp,Košice,Košický kraj,info@mckvp.sk,"+421557890610, +421557890637, +421948780224",https://www.mckvp.sk/kancelaria-prveho-kontaktu,ok
 599875,Košice - Sídlisko Ťahanovce,Košice,Košický kraj,mutah@tahanovce.sk,"+421956000000, +421917271196, +421911777042",https://tahanovce.sk/miestny-urad/,ok
 599913,Košice - Vyšné Opátske,Košice,Košický kraj,,,http://www.vysneopatske.sk/verify?redirect=/,nenájdené
 598224,Košice - Západ,Košice,Košický kraj,,,http://www.kosicezapad.sk/verify?redirect=/,nenájdené
@@ -85,20 +85,21 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 521582,Košická Polianka,Košice,Košický kraj,sekretariat@kosickapolianka.sk,+421556854184,https://www.kosickapolianka.sk/obecny-urad,ok
 521591,Košické Oľšany,Košice,Košický kraj,obec@kosickeolsany.sk,"+421910443500, +421556950747, +421902230548",https://www.kosickeolsany.sk/samosprava/obecny-urad,ok
 521604,Košický Klečenov,Košice,Košický kraj,info@kosickyklecenov.sk,"+421556965269, +421915914477",https://www.kosickyklecenov.sk/samosprava/obecny-urad,ok
+VUC-KSK,Košický samosprávny kraj,Košice,Košický kraj,,,,web nedostupný: HTTPError
 521612,Kráľovce,Košice,Košický kraj,obec@kralovce.sk,+421109202627,https://kralovce.sk/samosprava/obecny-urad/,ok
 521639,Kysak,Košice,Košický kraj,info@kysak.sk,+421557290591,https://www.kysak.sk/samosprava/obecny-urad,ok
-521655,Malá Ida,Košice,Košický kraj,"obec@malaida.sk, malaida@malaida.sk",+421556970112,https://www.malaida.sk/obcan/obecny-urad/,ok
+521655,Malá Ida,Košice,Košický kraj,"obec@malaida.sk, malaida@malaida.sk","+421556970112, +421850123312",https://www.malaida.sk/obcan/obecny-urad/,ok
 521663,Malá Lodina,Košice,Košický kraj,,,,bez webu
 521671,Medzev,Košice,Košický kraj,mesto@medzev.sk,"+421901713900, +421554663105, +421904993768",https://www.medzev.sk/mesto/mestsky-urad/,ok
 580252,Milhosť,Košice,Košický kraj,podatelna@obecmilhost.eu,+421556962794,https://www.obecmilhost.eu/obecny-urad,ok
 521680,Mokrance,Košice,Košický kraj,,,http://www.mokrance.sk/verify?redirect=/,nenájdené
-521698,Moldava Nad Bodvou,Košice,Košický kraj,msu@moldava.sk,+421554880211,https://www.moldava.sk/urad/uradne-hodiny/,ok
+521698,Moldava Nad Bodvou,Košice,Košický kraj,msu@moldava.sk,"+421554880211, +421907540991",https://www.moldava.sk/urad/uradne-hodiny/,ok
 521701,Mudrovce,Košice,Košický kraj,"obec@mudrovce.sk, obecmudrovce@gmail.com",+421911661786,https://www.mudrovce.sk/index.php?option=com_contact&view=contact&id=1&Itemid=66,ok
 518140,Nižná Hutka,Košice,Košický kraj,obecniznahutka@netkosice.sk,"+421557980827, +421557980822, +421556852304",https://www.niznahutka.sk/samosprava/stavebny-urad/uradne-hodiny/,ok
 521728,Nižná Kamenica,Košice,Košický kraj,info@niznakamenica.sk,"+421217190417, +421556965523",https://www.niznakamenica.sk/obecny-urad,ok
 521736,Nižná Myšľa,Košice,Košický kraj,obecniznamysla@netkosice.sk,+421556980124,https://www.niznamysla.sk/urad-2/,ok
 521752,Nižný Klátov,Košice,Košický kraj,info@niznyklatov.sk,+421557296033,https://www.niznyklatov.sk/obecny-urad,ok
-521761,Nižný Lánec,Košice,Košický kraj,obecniznylanec@centrum.sk,+421554665177,https://www.niznylanec.sk/samosprava/obecny-urad,ok
+521761,Nižný Lánec,Košice,Košický kraj,obecniznylanec@centrum.sk,"+421554665177, +421512202617",https://www.niznylanec.sk/samosprava/obecny-urad,ok
 521744,Nižný Čaj,Košice,Košický kraj,,,http://www.niznycaj.eu/verify?redirect=/,nenájdené
 521795,Nová Polhora,Košice,Košický kraj,"info@osobnyudaj.sk, info@novapolhora.sk","+421556958348, +421911567837, +421911567838",https://novapolhora.sk/samosprava/obecny-urad/,ok
 521787,Nováčany,Košice,Košický kraj,novacanyocu@gmail.com,"+421554664324, +421557980821",https://www.obecnovacany.sk/samosprava/obecny-urad,ok
@@ -106,7 +107,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 521817,Obišovce,Košice,Košický kraj,info@obisovce.sk,+421556991312,https://www.obisovce.sk/obecny-urad,ok
 521825,Olšovany,Košice,Košický kraj,obecolsovany@netkosice.sk,+421556965724,https://www.obecolsovany.sk/obecny-urad,ok
 521841,Opiná,Košice,Košický kraj,,"+421556990246, +421907659717, +421915863305",http://www.opina.sk/index.php,ok
-521833,Opátka,Košice,Košický kraj,info@opatka.sk,"+421017112026, +421556961100, +421012112026",https://www.opatka.sk/samosprava/obecny-urad,ok
+521833,Opátka,Košice,Košický kraj,info@opatka.sk,"+421556961100, +421012112026",https://www.opatka.sk/samosprava/obecny-urad,ok
 521850,Paňovce,Košice,Košický kraj,info@obecpanovce.sk,+421554649325,https://www.obecpanovce.sk/samosprava/obecny-urad,ok
 521868,Peder,Košice,Košický kraj,,,https://www.peder.sk/,nenájdené
 521876,Perín - Chym,Košice,Košický kraj,info@perin-chym.sk,"+421554665301, +421907754102, +421903560091",https://www.perin-chym.sk/uradne-hodiny,ok
@@ -120,34 +121,34 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 521906,Rákoš,Košice,Košický kraj,info_ke@obecrakos.sk,+421556941140,https://www.obecrakos.sk/samosprava/obecny-urad,ok
 521965,Sady Nad Torysou,Košice,Košický kraj,ocusady@gmail.com,"+421556854130, +421911930589, +421907953804",https://www.sadynadtorysou.sk/samosprava/obecny-urad/,ok
 521973,Seňa,Košice,Košický kraj,"obecsena@obecsena.sk, ",+421556962204,https://obecsena.sk/samosprava/ine/matricny-urad/,ok
-521981,Skároš,Košice,Košický kraj,ocu.skaros@skaros.sk,"+421556980078, +421903618151",https://www.skaros.sk/kontakt/kontakty/,ok
+521981,Skároš,Košice,Košický kraj,ocu.skaros@skaros.sk,"+421556980078, +421908036344",https://www.skaros.sk/kontakt/kontakty/,ok
 522007,Slanec,Košice,Košický kraj,,,http://www.slanec.sk/verify?redirect=/,nenájdené
 522015,Slanská Huta,Košice,Košický kraj,"info@slanskahuta.sk, starosta@slanskahuta.sk","+421556968342, +421911682982",https://www.slanskahuta.sk/kontakty,ok
-522023,Slanské Nové Mesto,Košice,Košický kraj,"obec@slanskenovemesto.sk, ","+421556968518, +421915965033, +421556968213",https://slanskenovemesto.sk/rimskokatolicky-farsky-urad/,ok
+522023,Slanské Nové Mesto,Košice,Košický kraj,"obec@slanskenovemesto.sk, ","+421556968518, +421915965033",https://slanskenovemesto.sk/rimskokatolicky-farsky-urad/,ok
 518115,Slančík,Košice,Košický kraj,"obec@slancik.sk, info@slancik.sk","+421918962179, +421900000000",https://slancik.sk/samosprava/obecny-urad/,ok
-522031,Sokoľ,Košice,Košický kraj,"info@obecsokol.sk, starosta@obecsokol.sk","+421918625053, +421511202604, +421911202629",https://www.obecsokol.sk/-kontakty,ok
+522031,Sokoľ,Košice,Košický kraj,"info@obecsokol.sk, starosta@obecsokol.sk","+421918625053, +421511202604",https://www.obecsokol.sk/-kontakty,ok
 559865,Sokoľany,Košice,Košický kraj,", sokolany@post.sk",+421556999018,https://obecsokolany.sk/obec/skolsky-urad/,ok
 522040,Svinica,Košice,Košický kraj,"info@obecsvinica.sk, starosta@obecsvinica.sk",+421556965225,https://obecsvinica.sk/samosprava/obecny-urad/,ok
 522082,Trebejov,Košice,Košický kraj,podatelna@trebejov.sk,"+421556991321, +421905956712",https://www.trebejov.sk/obecny-urad,ok
 522104,Trstené Pri Hornáde,Košice,Košický kraj,"info@trsteneprihornade.sk, ",+421556980167,https://trsteneprihornade.sk/obecny-urad/,ok
 522091,Trsťany,Košice,Košický kraj,info@trstany.sk,"+421556965326, +421556969401, +421944540521",https://www.trstany.sk/samosprava/obecny-urad,ok
 521779,Turnianska Nová Ves,Košice,Košický kraj,turnianskanovaves@centrum.sk,+421554662382,https://www.turnianskanovaves.sk/obecny-urad,ok
-559784,Turňa Nad Bodvou,Košice,Košický kraj,"starosta@turnanadbodvou.sk, turna@turnanadbodvou.sk","+421554662101, +421907976360, +421553336714",https://www.turnanadbodvou.sk/samosprava/obecny-urad,ok
+559784,Turňa Nad Bodvou,Košice,Košický kraj,,,,web nedostupný: ConnectionError
 522121,Vajkovce,Košice,Košický kraj,obecvajkovce@gmail.com,"+421556950122, +421948504227, +421557980820",https://www.obecvajkovce.sk/obecny-urad,ok
 522139,Valaliky,Košice,Košický kraj,obec@valaliky.sk,+421556999804,https://www.valaliky.sk/urady/obecny-urad/,ok
 522147,Veľká Ida,Košice,Košický kraj,obec@velkaida.sk,"+421557980820, +421557980821, +421557980826",https://www.velkaida.sk/spolocny-obecny-urad-budimir,ok
 522155,Veľká Lodina,Košice,Košický kraj,,,,bez webu
 522163,Vtáčkovce,Košice,Košický kraj,ou@vtackovce.sk,"+421556990128, +421911123070",https://www.vtackovce.sk/samosprava/obecny-urad/,ok
 522171,Vyšná Hutka,Košice,Košický kraj,info@vysnahutka.sk,+421556852305,https://www.vysnahutka.sk/obecny-urad,ok
-522180,Vyšná Kamenica,Košice,Košický kraj,obecvysnakamenica@netkosice.sk,"+421915535354, +421720263006, +42100632009",https://www.vysnakamenica.sk/obecny-urad,ok
+522180,Vyšná Kamenica,Košice,Košický kraj,"info@vysnakamenica.sk, obecvysnakamenica@netkosice.sk","+421556964132, +421915535354, +421203040506",https://www.vysnakamenica.sk/samosprava/obecny-urad,ok
 522198,Vyšná Myšľa,Košice,Košický kraj,obecvmysla@netkosice.sk,"+421556943804, +421903631948",https://www.vysnamysla.sk/obecny-urad,ok
-522210,Vyšný Klátov,Košice,Košický kraj,"starosta@vysnyklatov.sk, podatelna@vysnyklatov.sk","+421911215943, +421556967121, +421557980821",https://www.vysnyklatov.sk/kontakty,ok
+522210,Vyšný Klátov,Košice,Košický kraj,"starosta@vysnyklatov.sk, podatelna@vysnyklatov.sk","+421911215943, +421556967121, +421917389074",https://www.vysnyklatov.sk/kontakty,ok
 582093,Vyšný Medzev,Košice,Košický kraj,info@vysnymedzev.sk,+421554898271,https://www.vysnymedzev.sk/obecny-urad,ok
 522201,Vyšný Čaj,Košice,Košický kraj,vysny.caj@post.sk,+421556941207,https://www.vysnycaj.sk/kontakty,ok
 522244,Zlatá Idka,Košice,Košický kraj,"ocu.zlataidka@zoznam.sk, obec.n.klatov@netkosice.sk",,https://obeczlataidka.sk/samosprava/obecny-urad/,ok
 559881,Zádiel,Košice,Košický kraj,"info@obeczadiel.sk, starostaoz@gmail.com",,https://obeczadiel.sk/samosprava/obecny-urad/,ok
 521281,Čakanovce,Košice,Košický kraj,"obec@cakanovce.eu, ou@cakanovce.eu, t.kinlovicova@gmail.com",,https://www.cakanovce.eu/index.php?option=com_content&view=article&id=51&Itemid=63,ok
-521299,Čaňa,Košice,Košický kraj,"michal.recka@obeccana.eu, anna.vargova@obeccana.eu, maria.buzova@obeccana.eu","+421556999187, +421556999206, +421556999018",https://www.obeccana.eu/samosprava/obecny-urad-1/,ok
+521299,Čaňa,Košice,Košický kraj,"robert.sandor@obeccana.eu, maria.sikorova@obeccana.eu","+421556999187, +421556999206, +421556999018",https://www.obeccana.eu/samosprava/obecny-urad-1/,ok
 521302,Čečejovce,Košice,Košický kraj,"obec@cecejovce.sk, starosta@cecejovce.sk","+421910907912, +421611202612, +421553009690",https://www.cecejovce.sk/urad/,ok
 521311,Čižatice,Košice,Košický kraj,info@cizatice.sk,+421556990431,https://www.cizatice.sk/samosprava/obecny-urad,ok
 521361,Ďurkov,Košice,Košický kraj,obecdurkov@durkov.sk,+421556965554,https://www.durkov.sk/obecny-urad/,ok
@@ -188,15 +189,15 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 522767,Malé Raškovce,Michalovce,Košický kraj,podatelna@maleraskovce.sk,+421566493190,https://www.maleraskovce.sk/samosprava/obecny-urad,ok
 522759,Malčice,Michalovce,Košický kraj,info@obecmalcice.sk,"+421566496203, +421901703807, +421902905161",https://www.obecmalcice.sk/samosprava/obecny-urad,ok
 522783,Markovce,Michalovce,Košický kraj,obecnyurad@markovce.eu,+421566496230,https://www.markovce.eu/obecny-urad,ok
-528579,Maťovské Vojkovce,Michalovce,Košický kraj,ocumatvoj@gmail.com,"+421905887037, +421566389011",https://www.matovskevojkovce.sk/kontakty,ok
-522279,Michalovce,Michalovce,Košický kraj,,"+421566864217, +421566864129, +421566864295",https://www.michalovce.sk/sk/kontakty,ok
+528579,Maťovské Vojkovce,Michalovce,Košický kraj,ocumatvoj@gmail.com,"+421566389011, +421905887037",https://www.matovskevojkovce.sk/kontakty,ok
+522279,Michalovce,Michalovce,Košický kraj,,,,web nedostupný: HTTPError
 522791,Moravany,Michalovce,Košický kraj,"starosta@obecmoravany.sk, moravany@obecmoravany.sk","+421566884646, +421904879505, +421910132778",https://www.obecmoravany.sk/obecny-urad,ok
 522805,Nacina Ves,Michalovce,Košický kraj,nacinaves@nacinaves.sk,+421566498224,https://www.nacinaves.sk/obecny-urad,ok
 528633,Oborín,Michalovce,Košický kraj,podatelna@oborin.sk,"+421566281860, +421907563786, +421910350450",https://www.oborin.sk/obecny-urad,ok
 522848,Oreské,Michalovce,Košický kraj,", oreskeocu@gmail.com",+421566886061,https://obecoreske.sk/samosprava/obecny-urad/,ok
 522864,Palín,Michalovce,Košický kraj,info@obecpalin.eu,+421566497203,https://www.obecpalin.eu/samosprava/obecny-urad,ok
 522872,Pavlovce Nad Uhom,Michalovce,Košický kraj,,,http://www.pavlovce.sk/verify?redirect=/,nenájdené
-522881,Petrikovce,Michalovce,Košický kraj,obec@petrikovce.sk,,https://petrikovce.sk/podstranka?stranka=950,ok
+522881,Petrikovce,Michalovce,Košický kraj,,,https://www.petrikovce.sk/,nenájdené
 522902,Petrovce Nad Laborcom,Michalovce,Košický kraj,ocu-petrovce@dalnet.sk,+421566884212,https://obecpnl.eu/samosprava/obecny-urad/,ok
 522945,Poruba Pod Vihorlatom,Michalovce,Košický kraj,", poruba@poruba.eu","+421566981220, +421905320889",https://poruba.eu/samosprava/obecny-urad/,ok
 522961,Pozdišovce,Michalovce,Košický kraj,,"+421566472203, +421566891412, +421566891411",https://www.pozdisovce.sk/kontakty.htm,ok
@@ -222,11 +223,11 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 523259,Vinné,Michalovce,Košický kraj,,,http://www.vinne.sk/verify?redirect=/,nenájdené
 543942,Vojany,Michalovce,Košický kraj,,,http://www.vojany.sk/verify?redirect=/,nenájdené
 523275,Voľa,Michalovce,Košický kraj,obecvola@gmail.com,+421566491494,https://obecvola.sk/samosprava/obecny-urad/,ok
-523283,Vrbnica,Michalovce,Košický kraj,obecvrbnica@centrum.sk,"+421566493282, +421910961747, +421911442363",https://obecvrbnica.sk/kontakt/,ok
+523283,Vrbnica,Michalovce,Košický kraj,obecvrbnica@centrum.sk,"+421566493282, +421910147994, +421911442363",https://obecvrbnica.sk/kontakt/,ok
 523291,Vysoká Nad Uhom,Michalovce,Košický kraj,obec.vysoka@obecvysokanaduhom.sk,+421566494303,https://obecvysokanaduhom.sk/samosprava/obecny-urad/,ok
 523241,Zalužice,Michalovce,Košický kraj,starosta@zaluzice.sk,"+421566471230, +421566471214, +421905681305",https://www.zaluzice.sk/urad-1/obecny-urad/,ok
 523356,Zbudza,Michalovce,Košický kraj,ocu-zbudza@dalnet.sk,,https://zbudza.sk/samosprava/obecny-urad/,ok
-523364,Zemplínska Široká,Michalovce,Košický kraj,zemplinskasiroka@minet.sk,"+421566497233, +421911649723",https://zemplinskasiroka.sk/podstranka?stranka=2030,ok
+523364,Zemplínska Široká,Michalovce,Košický kraj,,,https://www.zemplinskasiroka.sk/,nenájdené
 522635,Zemplínske Kopčany,Michalovce,Košický kraj,"info@zemplinskekopcany.sk, starosta@zemplinskekopcany.sk",+421566493241,https://www.zemplinskekopcany.sk/kontakty,ok
 526631,Závadka,Michalovce,Košický kraj,"obeczavadka36@gmail.com, info@zavadkaprimichalovciach.sk","+421905193368, +421566596225",https://www.zavadkaprimichalovciach.sk/kontakty,ok
 522392,Čečehov,Michalovce,Košický kraj,", cecehov@cecehov.sk","+421566490201, +421917945970, +421904928860",https://cecehov.sk/samosprava/obecny-urad/,ok
@@ -243,7 +244,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 525561,Bôrka,Rožňava,Košický kraj,info@obecborka.sk,+421587882036,https://www.obecborka.sk/obecny-urad,ok
 525618,Dedinky,Rožňava,Košický kraj,ocu.dedinky@gmail.com,"+421587883250, +421905756788, +421918476702",https://www.dedinky.eu/urad/,ok
 525626,Dlhá Ves,Rožňava,Košický kraj,obec.dlhaves@gmail.com,"+421587885813, +421902988221",https://www.dlhaves.sk/obecny-urad,ok
-525634,Dobšiná,Rožňava,Košický kraj,,,http://www.dobsina.sk/verify?redirect=/,nenájdené
+525634,Dobšiná,Rožňava,Košický kraj,"info@brandforce.sk, tic@dobsina.sk","+421587941320, +421584824420, +421850111727",https://dobsina.sk/kontakt,ok
 525642,Drnava,Rožňava,Košický kraj,"info@obecdrnava.sk, starosta@obecdrnava.sk",,https://www.obecdrnava.sk/kontakty,ok
 525651,Gemerská Hôrka,Rožňava,Košický kraj,"info@gemerskahorka.eu, obec@gemerskahorka.eu","+421587921225, +421720261606",https://www.gemerskahorka.eu/samosprava/obecny-urad,ok
 514748,Gemerská Panica,Rožňava,Košický kraj,gemerska.panica@gmail.com,+421475522913,https://www.gemerskapanica.sk/obecny-urad,ok
@@ -257,7 +258,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 525758,Hrušov,Rožňava,Košický kraj,podatelna@obechrusov.sk,+421587961522,https://www.obechrusov.sk/obecny-urad,ok
 525782,Jablonov Nad Turňou,Rožňava,Košický kraj,starostajnt@jablonovnt.sk,,https://www.jablonovnt.sk/urad-9/uradna-tabula-1/,ok
 560049,Jovice,Rožňava,Košický kraj,info@obecjovice.sk,+421587326529,https://www.obecjovice.sk/samosprava/obecny-urad,ok
-525821,Kečovo,Rožňava,Košický kraj,"info@moderneobce.sk, kecovo.obec@gmail.com","+421587881175, +421910156380, +421917835288",https://www.kecovo.sk/15920/obecny-urad,ok
+525821,Kečovo,Rožňava,Košický kraj,"info@moderneobce.sk, kecovo.obec@gmail.com","+421587881175, +421917835288",https://www.kecovo.sk/15920/obecny-urad,ok
 525839,Kobeliarovo,Rožňava,Košický kraj,obec@kobeliarovo.sk,"+421587951243, +421918608439",https://www.kobeliarovo.sk/11357/kontakt,ok
 525847,Koceľovce,Rožňava,Košický kraj,info@kocelovce.sk,"+421587931915, +421948086765",https://www.kocelovce.sk/obecny-urad,ok
 525855,Kováčová,Rožňava,Košický kraj,oukovacova@veganet.sk,+421587979110,https://www.obeckovacova.sk/obecny-urad,ok
@@ -275,14 +276,14 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 526070,Pašková,Rožňava,Košický kraj,obec@paskova.sk,+421587921352,https://www.paskova.sk/obecny-urad,ok
 526088,Petrovo,Rožňava,Košický kraj,obecpetrovo@centrum.sk,"+421587931072, +421905139663, +421587881075",https://www.obecpetrovo.sk/kontakt/kontakt-na-obec/,ok
 526096,Plešivec,Rožňava,Košický kraj,,,http://www.obecplesivec.sk/verify?redirect=/,nenájdené
-526126,Rakovnica,Rožňava,Košický kraj,obec@rakovnica.sk,+421587883500,https://www.rakovnica.sk/samosprava/obecny-urad,ok
+526126,Rakovnica,Rožňava,Košický kraj,obec@rakovnica.sk,"+421905130129, +421587883500",https://www.rakovnica.sk/samosprava/obecny-urad,ok
 526134,Rejdová,Rožňava,Košický kraj,starosta@rejdova.sk,"+421902109980, +421910881240, +421915858878",https://www.rejdova.sk/-kontakty,ok
 526177,Rochovce,Rožňava,Košický kraj,rochovce@gmail.com,"+421587998600, +421800123332, +421850111727",https://www.rochovce.sk/kontakt/,ok
 526193,Rozložná,Rožňava,Košický kraj,,,,bez webu
 526185,Roštár,Rožňava,Košický kraj,obecrostar@gmail.com,"+421587931007, +421905403048, +421911430117",https://www.obecrostar.sk/kontakt/kontakt-na-obec/,ok
 525529,Rožňava,Rožňava,Košický kraj,,,https://www.roznava.sk/,nenájdené
 526207,Rožňavské Bystré,Rožňava,Košický kraj,obec@roznavskebystre.sk,"+421902966055, +421902966050",https://roznavskebystre.sk/samosprava/obecny-urad/,ok
-526215,Rudná,Rožňava,Košický kraj,obecnyurad@obecrudna.sk,+421223102026,https://www.obecrudna.sk/kontakty,ok
+526215,Rudná,Rožňava,Košický kraj,obecnyurad@obecrudna.sk,,https://www.obecrudna.sk/kontakty,ok
 526223,Silica,Rožňava,Košický kraj,,,,web nedostupný: HTTPError
 526231,Silická Brezová,Rožňava,Košický kraj,obecsb@gmail.com,"+421583810317, +421907589468",https://www.silickabrezova.sk/samosprava/obecny-urad,ok
 526240,Silická Jablonica,Rožňava,Košický kraj,,,,bez webu
@@ -309,7 +310,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 522473,Horňa,Sobrance,Košický kraj,,,https://www.obechorna.sk/,nenájdené
 522490,Husák,Sobrance,Košický kraj,,"+421850123333, +421800175660, +421556227647",https://www.husak.sk/?page_id=404,ok
 522520,Inovce,Sobrance,Košický kraj,inovce@inovce.sk,+421566582514,https://www.inovce.sk/obecny-urad,ok
-522538,Jasenov,Sobrance,Košický kraj,info@obecjasenov.sk,"+421915949096, +421566596258, +421211202613",https://www.obecjasenov.sk/obecny-urad,ok
+522538,Jasenov,Sobrance,Košický kraj,info@obecjasenov.sk,"+421915949096, +421566596258",https://www.obecjasenov.sk/obecny-urad,ok
 522554,Jenkovce,Sobrance,Košický kraj,"obecjenkovce@lekosonline.sk, ou@jenkovce.sk",,https://www.obecjenkovce.sk/obecny-urad/,ok
 522601,Kolibabovce,Sobrance,Košický kraj,,"+421915901565, +421620261704",https://www.kolibabovce.sk/obecny-urad/,ok
 522643,Koromľa,Sobrance,Košický kraj,,,http://www.obeckoromla.sk/verify?redirect=/,nenájdené
@@ -337,8 +338,8 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 523160,Tašuľa,Sobrance,Košický kraj,info@tasula.sk,+421566598260,https://www.tasula.sk/samosprava/obecny-urad,ok
 523178,Tibava,Sobrance,Košický kraj,,,https://www.obectibava.sk/,nenájdené
 523232,Veľké Revištia,Sobrance,Košický kraj,,,http://www.velkerevistia.sk/verify?redirect=/,nenájdené
-523267,Vojnatina,Sobrance,Košický kraj,ocuvojnatina@minet.sk,"+421566522353, +421915893827",https://vojnatina.sk/podstranka?stranka=1571,ok
-523305,Vyšná Rybnica,Sobrance,Košický kraj,vysnarybnica@lekosonline.sk,"+421566595238, +421905710470, +421520240610",https://www.vysnarybnica.sk/?page_id=369,ok
+523267,Vojnatina,Sobrance,Košický kraj,ocuvojnatina@minet.sk,"+421566522353, +421918333802",https://vojnatina.sk/podstranka?stranka=1571,ok
+523305,Vyšná Rybnica,Sobrance,Košický kraj,vysnarybnica@lekosonline.sk,"+421566595238, +421520240610",https://www.vysnarybnica.sk/?page_id=369,ok
 523313,Vyšné Nemecké,Sobrance,Košický kraj,obecvysnenemecke@gmail.com,+421520263009,https://www.vysnenemecke.sk/obecny-urad/,ok
 523321,Vyšné Remety,Sobrance,Košický kraj,,,,web nedostupný: ConnectionError
 523330,Záhor,Sobrance,Košický kraj,ocu.zahor@lekosonline.sk,,https://obeczahor.sk/podstranka?stranka=1331,ok
@@ -349,7 +350,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 543152,Chrasť Nad Hornádom,Spišská Nová Ves,Košický kraj,info@chrastnadhornadom.sk,+421534492194,https://www.chrastnadhornadom.sk/obecny-urad,ok
 526444,Danišovce,Spišská Nová Ves,Košický kraj,", danisovce@obecdanisovce.eu",,https://obecdanisovce.eu/samosprava/obecny-urad/,ok
 526533,Harichovce,Spišská Nová Ves,Košický kraj,"info@moderneobce.sk, starosta@harichovce.sk","+421905945035, +421902906231, +421902906233",https://www.harichovce.sk/,ok
-526568,Hincovce,Spišská Nová Ves,Košický kraj,,,,web nedostupný: ReadTimeout
+526568,Hincovce,Spišská Nová Ves,Košický kraj,"obec.hincovce@gmail.com, obec.hincovce@centrum.sk",+421534495220,https://obechincovce.sk/samosprava/obecny-urad/,ok
 526584,Hnilec,Spišská Nová Ves,Košický kraj,obechnilec@gmail.com,"+421534493291, +421911831860",https://hnilec.eu/samosprava/obecny-urad/,ok
 526576,Hnilčík,Spišská Nová Ves,Košický kraj,info@obechnilcik.sk,"+421534494103, +421902340571, +421911500828",https://www.obechnilcik.sk/samosprava/kontaktne-udaje,ok
 526592,Hrabušice,Spišská Nová Ves,Košický kraj,obec@hrabusice.sk,"+421533249511, +421905632088, +421918101774",https://www.hrabusice.sk/samosprava/kontakty-na-poslancov-a-starostu-obce/,ok
@@ -364,14 +365,14 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 543349,Matejovce Nad Hornádom,Spišská Nová Ves,Košický kraj,obec@obecmatejovcenadhornadom.sk,"+421534498187, +421904762731",https://matejovcenadhornadom.sk/samosprava/obecny-urad/,ok
 543357,Mlynky,Spišská Nová Ves,Košický kraj,starosta@mlynky.sk,+421534493209,https://mlynky.sk/samosprava/obecny-urad/,ok
 543403,Odorín,Spišská Nová Ves,Košický kraj,starosta@obecodorin.sk,+421917109728,https://obecodorin.sk/samosprava/obecny-urad/,ok
-543411,Olcnava,Spišská Nová Ves,Košický kraj,ouolcnava@gmail.com,,https://www.olcnava.sk/kontakty/zs-a-ms,ok
-543438,Oľšavka,Spišská Nová Ves,Košický kraj,,,,web nedostupný: ReadTimeout
+543411,Olcnava,Spišská Nová Ves,Košický kraj,ouolcnava@gmail.com,+421112202605,https://www.olcnava.sk/kontakty/zs-a-ms,ok
+543438,Oľšavka,Spišská Nová Ves,Košický kraj,obecolsavka37@gmail.com,+421006087773,https://olsavka.sk/samosprava/obecny-urad/,ok
 543489,Poráč,Spišská Nová Ves,Košický kraj,obecporac@gmail.com,+421534297187,https://www.porac.sk/urad/uradne-hodiny/,ok
 543519,Rudňany,Spišská Nová Ves,Košický kraj,"obec@rudnany.sk, starosta@rudnany.sk",+421534499102,https://www.rudnany.sk/obecny-urad/,ok
 543527,Slatvina,Spišská Nová Ves,Košický kraj,"obecslatvina@gmail.com, ",+421948457805,https://slatvina.eu/obec/cirkev/farsky-urad/,ok
 543535,Slovinky,Spišská Nová Ves,Košický kraj,"slovinky@obecslovinky.sk, maria.kopnicka@slovinky.dcom.sk","+421534470296, +421940941291, +421940941292",https://www.obecslovinky.sk/obec-24/samosprava/obecny-urad/,ok
 560154,Smižany,Spišská Nová Ves,Košický kraj,,,http://www.smizany.sk/verify?redirect=/,nenájdené
-526355,Spišská Nová Ves,Spišská Nová Ves,Košický kraj,"informatika@mestosnv.sk, utulok@mestosnv.sk","+421534152316, +421534152416, +421534152414",https://spisskanovaves.eu/kontakty,ok
+526355,Spišská Nová Ves,Spišská Nová Ves,Košický kraj,"informatika@mestosnv.sk, utulok@mestosnv.sk","+421534152316, +421534152416, +421534152414",https://www.spisskanovaves.eu/kontakty,ok
 543586,Spišské Tomášovce,Spišská Nová Ves,Košický kraj,podatelna@spissketomasovce.sk,"+421534299729, +421907946899, +421534299727",https://www.spissketomasovce.sk/samosprava/obecny-urad/zamestnanci/,ok
 543594,Spišské Vlachy,Spišská Nová Ves,Košický kraj,,,https://www.spisskevlachy.sk/,nenájdené
 543616,Spišský Hrušov,Spišská Nová Ves,Košický kraj,sphrusov@levonetmail.sk,+421910613915,https://spisskyhrusov.sk/podstranka?stranka=1891,ok
@@ -386,19 +387,19 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 528170,Borša,Trebišov,Košický kraj,obecborsa@bodnet.sk,"+421566683351, +421905208346, +421566792213",https://www.obecborsa.sk/obecny-urad,ok
 528161,Boľ,Trebišov,Košický kraj,,,http://www.bol.ocu.sk/,nenájdené
 528188,Boťany,Trebišov,Košický kraj,obecbotany@gmail.com,+421566350116,https://www.obecbotany.sk/obecny-urad,ok
-528200,Brehov,Trebišov,Košický kraj,,,,web nedostupný: ReadTimeout
+528200,Brehov,Trebišov,Košický kraj,obecbrehov@trenet.sk,"+421566795239, +421810202606, +421108202603",https://obecbrehov.sk/samosprava/obecny-urad/,ok
 528218,Brezina,Trebišov,Košický kraj,obecbrezina@slovanet.sk,"+421566791232, +421917873568",https://www.obecbrezina.sk/obecny-urad,ok
 528226,Byšta,Trebišov,Košický kraj,urad@bysta.sk,"+421566701835, +421907782668",https://bysta.sk/podstranka?stranka=528,ok
 528234,Cejkov,Trebišov,Košický kraj,obec.cejkov1@gmail.com,+421566795026,https://cejkov.sk/samosprava/obecny-urad/,ok
 528315,Dargov,Trebišov,Košický kraj,"dargov.mb@centrum.sk, materskaskoladargov@gmail.com","+421566782820, +421563811047",https://www.dargov.net/obec/materska-skola/kontakt/,ok
 528323,Dobrá,Trebišov,Košický kraj,,,http://www.obecdobra.sk/verify?redirect=/,nenájdené
 528340,Dvorianky,Trebišov,Košický kraj,obecdvorianky@centrum.sk,"+421566797120, +421101202715",https://www.obecdvorianky.sk/urad-1/pracovna-doba-a-uradne-hodiny/,ok
-528358,Egreš,Trebišov,Košický kraj,obecegres@obecegres.sk,"+421566799261, +421915310217",https://www.obecegres.sk/obecny-urad,ok
+528358,Egreš,Trebišov,Košický kraj,obecegres@obecegres.sk,"+421566799261, +421915310217, +421412202613",https://www.obecegres.sk/obecny-urad,ok
 528366,Hraň,Trebišov,Košický kraj,info@hran.sk,+421566790063,https://www.hran.sk/obecny-urad,ok
 528382,Hriadky,Trebišov,Košický kraj,"obechriadky@centrum.sk, obechriadky@stonline.sk","+421566782739, +421947968334",https://www.obechriadky.sk/kontakt-1/kontakt/,ok
 528374,Hrčeľ,Trebišov,Košický kraj,ou.hrcel@trenet.sk,+421566687260,https://www.obechrcel.sk/obecny-urad,ok
 528421,Kazimír,Trebišov,Košický kraj,"info@kazimir.sk, starosta@kazimir.sk",+421566701829,https://kazimir.sk/samosprava/obecny-urad/,ok
-528412,Kašov,Trebišov,Košický kraj,"info@obeckasov.sk, ocu.kasov@gmail.com","+421566794121, +421907143299, +421566712777",https://obeckasov.sk/samosprava/obecny-urad/,ok
+528412,Kašov,Trebišov,Košický kraj,"info@obeckasov.sk, ocu.kasov@gmail.com","+421566794121, +421907143299",https://obeckasov.sk/samosprava/obecny-urad/,ok
 513831,Klin Nad Bodrogom,Trebišov,Košický kraj,klinnadbodrogom@gmail.com,"+421947953073, +421107201561",https://www.klinnadbodrogom.sk/obecny-urad,ok
 528439,Kožuchov,Trebišov,Košický kraj,,,,bez webu
 528455,Kravany,Trebišov,Košický kraj,info@kravany.eu,+421566783360,https://www.kravany.eu/obecny-urad,ok
@@ -409,7 +410,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 528501,Lastovce,Trebišov,Košický kraj,obeclastovce@gmail.com,+421566702242,https://obeclastovce.sk/obecny-urad,ok
 528510,Leles,Trebišov,Košický kraj,leles62@hotmail.com,+421566362565,https://www.obecleles.sk/obecny-urad,ok
 528528,Luhyňa,Trebišov,Košický kraj,obecluhyna@zoznam.sk,+421566793239,https://www.luhyna.sk/obecny-urad,ok
-513792,Malá Tŕňa,Trebišov,Košický kraj,", malatrna@gmail.com",+421566793351,https://malatrna.eu/samosprava/obecny-urad/,ok
+513792,Malá Tŕňa,Trebišov,Košický kraj,", malatrna@gmail.com",,https://malatrna.eu/samosprava/obecny-urad/,ok
 528536,Malé Ozorovce,Trebišov,Košický kraj,"zo@eurotrading.sk, mozorovce@slovanet.sk",+421566789305,https://www.obecmaleozorovce.sk/kontakty,ok
 528544,Malé Trakany,Trebišov,Košický kraj,info@maletrakany.sk,+421566355408,https://www.maletrakany.sk/samosprava/obecny-urad,ok
 528552,Malý Horeš,Trebišov,Košický kraj,info@malyhores.sk,+421566285370,https://www.malyhores.sk/obecny-urad,ok
@@ -425,13 +426,13 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 528706,Rad,Trebišov,Košický kraj,info@obecrad.sk,+421915953918,https://www.obecrad.sk/obecny-urad,ok
 528722,Sečovce,Trebišov,Košický kraj,,,http://www.secovce.sk/verify?redirect=/,nenájdené
 543730,Sirník,Trebišov,Košický kraj,podatelna@sirnik.sk,"+421566790279, +421907660755",https://www.sirnik.sk/obecny-urad,ok
-543748,Slivník,Trebišov,Košický kraj,slivnik@slivnik.sk,"+421566791309, +421566687280, +421905597939",https://www.slivnik.sk/obec-2/tlaciva-pre-obcanov-1/stavebny-urad/,ok
+543748,Slivník,Trebišov,Košický kraj,slivnik@slivnik.sk,"+421566791309, +421908985667",https://www.slivnik.sk/obec-2/tlaciva-pre-obcanov-1/stavebny-urad/,ok
 543756,Slovenské Nové Mesto,Trebišov,Košický kraj,,,,web nedostupný: HTTPError
 543772,Somotor,Trebišov,Košický kraj,,,,web nedostupný: HTTPError
 543764,Soľnička,Trebišov,Košický kraj,,,,bez webu
 543781,Stankovce,Trebišov,Košický kraj,stankovce@minet.sk,"+421566783367, +421908343108",https://www.stankovce.sk/clanky/samosprava/kontakt/,ok
 513849,Stanča,Trebišov,Košický kraj,,,http://obecstanca.szm.com/,nenájdené
-543802,Streda Nad Bodrogom,Trebišov,Košický kraj,"obecstredanb@gmail.com, info@stredanadbodrogom.sk",+421563333300,https://www.stredanadbodrogom.sk/obecny-urad,ok
+543802,Streda Nad Bodrogom,Trebišov,Košický kraj,obecstredanb@gmail.com,+421563333300,https://www.stredanadbodrogom.sk/obecny-urad,ok
 543799,Strážne,Trebišov,Košický kraj,info@strazne.sk,"+421566397241, +421407202606",https://www.strazne.sk/samosprava/obecny-urad,ok
 543811,Svinice,Trebišov,Košický kraj,obec.svinice@pobox.sk,+421566391510,https://www.svinice.sk/obecny-urad,ok
 528650,Svätuše,Trebišov,Košický kraj,obecsvatuse@gmail.com,"+421566284491, +421566284492, +421102030405",http://www.svatuse.eu/kontakty/,ok
@@ -440,7 +441,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 543829,Trnávka,Trebišov,Košický kraj,"info@obectrnavka.eu, obectrnavka@pobox.sk","+421566782359, +421911235979",https://www.obectrnavka.eu/kontakty,ok
 543845,Veľaty,Trebišov,Košický kraj,ocu@velaty.sk,"+421566686830, +421566686832",https://www.velaty.sk/urad/,ok
 513806,Veľká Tŕňa,Trebišov,Košický kraj,"obecvelkatrna@post.sk, tv.epid@uvzsr.sk","+421566681274, +421563813231, +421918680305",https://velkatrna.webnode.sk/news/kontakty-na-ruvz/,ok
-543861,Veľké Ozorovce,Trebišov,Košický kraj,ocuvozorovce@slovanet.sk,+421915855378,https://www.velkeozorovce.sk/urad/starostka-obce/,ok
+543861,Veľké Ozorovce,Trebišov,Košický kraj,ocuvozorovce@slovanet.sk,+421915855378,https://www.velkeozorovce.sk/urad/starosta-obce/,ok
 543896,Veľké Trakany,Trebišov,Košický kraj,obec@velketrakany.sk,+421566355129,https://www.velketrakany.sk/obecny-urad,ok
 543900,Veľký Horeš,Trebišov,Košický kraj,"admin@velkyhores.sk, velkyhores@gmail.com",+421566397209,https://www.velkyhores.sk/,ok
 543918,Veľký Kamenec,Trebišov,Košický kraj,starosta@velkykamenec.sk,"+421566283215, +421566283992",https://velkykamenec.sk/samosprava/obecny-urad/,ok
@@ -451,19 +452,19 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 543977,Zatín,Trebišov,Košický kraj,"ocuzatin@centrum.sk, obeczatin@gmail.com","+421948388809, +421907588586",https://obeczatin.sk/podstranka?stranka=2999,ok
 543985,Zbehňov,Trebišov,Košický kraj,"starosta@obeclozin.sk, obec.zbehnov@gmail.com","+421915981959, +421948097455",https://zbehnov.sk/podstranka?stranka=1089,ok
 543993,Zemplín,Trebišov,Košický kraj,ocuzemplin@gmail.com,+421566286115,https://www.obeczemplin.sk/obecny-urad,ok
-544001,Zemplínska Nová Ves,Trebišov,Košický kraj,"a.ouznves@gmail.com, o.ouznves@gmail.com","+421566685441, +421948618762, +421611202606",https://www.znves.sk/obecny-urad,ok
+544001,Zemplínska Nová Ves,Trebišov,Košický kraj,"a.ouznves@gmail.com, o.ouznves@gmail.com","+421566685441, +421948618762, +421412202625",https://www.znves.sk/obecny-urad,ok
 544019,Zemplínska Teplica,Trebišov,Košický kraj,info@zemplinskateplica.sk,+421566796222,https://www.zemplinskateplica.sk/obecny-urad/aktuality,ok
 544027,Zemplínske Hradište,Trebišov,Košický kraj,"obec@zemplinskehradiste.sk, bocianopolis@azet.sk",+421566727323,https://www.zemplinskehradiste.sk/obecny-urad,ok
 544035,Zemplínske Jastrabie,Trebišov,Košický kraj,"obec@zemplinskejastrabie.sk, info@zemplinskejastrabie.sk","+421902919681, +421902919682, +421566681990",https://zemplinskejastrabie.sk/samosprava/obecny-urad/,ok
-544043,Zemplínsky Branč,Trebišov,Košický kraj,obeczbranc@e-max.sk,+421210202629,https://www.zemplinskybranc.sk/samosprava/kontakt/,ok
+544043,Zemplínsky Branč,Trebišov,Košický kraj,obeczbranc@e-max.sk,+421907380743,https://www.zemplinskybranc.sk/samosprava/kontakt/,ok
 528251,Čerhov,Trebišov,Košický kraj,"obec2@cerhov.sk, obec3@cerhov.sk","+421566793222, +421566794183, +421566722594",https://cerhov.sk/obecny-urad-2/,ok
 528269,Černochov,Trebišov,Košický kraj,starostkacernochov@gmail.com,,https://cernochov.sk/samosprava/obecny-urad/,ok
-528242,Čeľovce,Trebišov,Košický kraj,info@celovce.sk,"+421566685500, +421566685501, +421915707687",https://celovce.sk/samosprava/obecny-urad/,ok
+528242,Čeľovce,Trebišov,Košický kraj,info@celovce.sk,"+421566685500, +421566685501, +421911065888",https://celovce.sk/samosprava/obecny-urad/,ok
 528285,Čierna,Trebišov,Košický kraj,"info@cierna.eu, starosta@cierna.eu",+421566350107,https://cierna.eu/samosprava/obecny-urad/,ok
 528293,Čierna Nad Tisou,Trebišov,Košický kraj,mesto@ciernanadtisou.sk,+421566872201,https://www.ciernanadtisou.sk/oddelenia-msu,ok
 519014,Abrahámovce,Bardejov,Prešovský kraj,info@abrahamovce.sk,"+421544792225, +421910202609",https://www.abrahamovce-bj.sk/samosprava/obecny-urad,ok
 519022,Andrejová,Bardejov,Prešovský kraj,obecandrejova@gmail.com,"+421544722053, +421544727541, +421907942637",https://www.andrejova.eu/?page=cirkev-o-farnosti,ok
-519006,Bardejov,Bardejov,Prešovský kraj,"info@bardejov.sk, info@ekobardas.sk","+421910809868, +421544862122",https://www.bardejov.sk/kontakty,ok
+519006,Bardejov,Bardejov,Prešovský kraj,"info@bardejov.sk, mesto@bardejov.sk","+421544862122, +421910809868",https://www.bardejov.sk/kontakty,ok
 519049,Bartošovce,Bardejov,Prešovský kraj,"obec.bartosovce@gmail.com, podatelna.bartosovce@gmail.com","+421544791201, +421918450727",https://www.obecbartosovce.sk/obecny-urad,ok
 519057,Becherov,Bardejov,Prešovský kraj,sekretariat@obecbecherov.sk,"+421544798316, +421948377080",https://www.obecbecherov.sk/obecny-urad,ok
 519065,Beloveža,Bardejov,Prešovský kraj,"info@beloveza.com, starosta@beloveza.com",+421544797202,https://beloveza.com/obecny-urad/,ok
@@ -472,23 +473,23 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 519090,Brezovka,Bardejov,Prešovský kraj,,,,web nedostupný: HTTPError
 519103,Buclovany,Bardejov,Prešovský kraj,obecbuclovany@gmail.com,"+421911797631, +421544792128",https://www.buclovany.sk/obecny-urad,ok
 519286,Chmeľová,Bardejov,Prešovský kraj,"starosta@chmelova.sk, obec.chmelova@centrum.sk","+421544798226, +421905945012",https://chmelova.sk/podstranka?stranka=1192,ok
-519111,Cigeľka,Bardejov,Prešovský kraj,obeccigelka@gmail.com,"+421544794126, +421907950743, +421910980223",https://www.obeccigelka.sk/obecny-urad,ok
-519138,Dubinné,Bardejov,Prešovský kraj,"obec@dubinne.sk, obecdubinne@gmail.com","+421547391105, +421547391387",https://www.dubinne.sk/cirkev_kontakt.php,ok
+519111,Cigeľka,Bardejov,Prešovský kraj,info@obeccigelka.sk,"+421544794126, +421904641155",https://www.obeccigelka.sk/obecny-urad,ok
+519138,Dubinné,Bardejov,Prešovský kraj,obecdubinne@gmail.com,+421547391387,https://www.dubinne.sk/?page=kontakt,ok
 519154,Frička,Bardejov,Prešovský kraj,,,,bez webu
-519162,Fričkovce,Bardejov,Prešovský kraj,", frickovce@frickovce.sk",,https://www.frickovce.sk/samosprava/obecny-urad/,ok
+519162,Fričkovce,Bardejov,Prešovský kraj,", frickovce@frickovce.sk",+421612202615,https://www.frickovce.sk/samosprava/obecny-urad/,ok
 519171,Gaboltov,Bardejov,Prešovský kraj,obec@gaboltov.sk,+421948024512,https://www.gaboltov.sk/obecny-urad,ok
-519189,Gerlachov,Bardejov,Prešovský kraj,info@gerlachov-bj.sk,"+421918493853, +421544795101, +421511202607",https://www.gerlachov-bj.sk/samosprava/obecny-urad,ok
-519201,Hankovce,Bardejov,Prešovský kraj,obechankovce@gmail.com,"+421547393234, +421911202621",https://www.hankovce.sk/samosprava/obecny-urad,ok
+519189,Gerlachov,Bardejov,Prešovský kraj,info@gerlachov-bj.sk,"+421918493853, +421544795101",https://www.gerlachov-bj.sk/samosprava/obecny-urad,ok
+519201,Hankovce,Bardejov,Prešovský kraj,obechankovce@gmail.com,+421547393234,https://www.hankovce.sk/samosprava/obecny-urad,ok
 519219,Harhaj,Bardejov,Prešovský kraj,obecharhaj@gmail.com,+421903562664,https://www.obec-harhaj.sk/kontakty,ok
 519227,Hažlín,Bardejov,Prešovský kraj,obechazlin@gmail.com,+421544884033,https://www.obechazlin.sk/,ok
 519235,Hertník,Bardejov,Prešovský kraj,obechertnik@centrum.sk,"+421911474945, +421901704172",https://obechertnik.sk/samosprava/obecny-urad/,ok
 519243,Hervartov,Bardejov,Prešovský kraj,ocu.hervartov@gmail.com,"+421544723760, +421908879664, +421911584161",https://hervartov.sk/podstranka?stranka=1060,ok
 519251,Hrabovec,Bardejov,Prešovský kraj,podatelna@obechrabovec.sk,+421544797225,https://www.obechrabovec.sk/?page=kontakt,ok
-519260,Hrabské,Bardejov,Prešovský kraj,obec.hrabske@centrum.sk,"+421544796218, +421544795626, +421914373878",https://www.obechrabske.sk/obecny-urad,ok
+519260,Hrabské,Bardejov,Prešovský kraj,info@obechrabske.sk,"+421544796218, +421544795626, +421914373878",https://www.obechrabske.sk/samosprava/obecny-urad,ok
 519278,Hutka,Bardejov,Prešovský kraj,hutka@post.sk,,https://obechutka.sk/podstranka?stranka=962,ok
 519294,Janovce,Bardejov,Prešovský kraj,janovce1@wmx.sk,"+421544792337, +421910998665",https://janovcebj.sk/samosprava/obecny-urad/,ok
 519308,Jedlinka,Bardejov,Prešovský kraj,,,https://www.obecjedlinka.sk/,nenájdené
-519341,Kobyly,Bardejov,Prešovský kraj,"podatelna@kobyly.sk, kobyly.sk@gmail.com","+421123456789, +421911420116, +421544791182",https://www.kobyly.eu/obecny-urad,ok
+519341,Kobyly,Bardejov,Prešovský kraj,"podatelna@kobyly.sk, kobyly.sk@gmail.com","+421123456789, +421544791182",https://www.kobyly.eu/obecny-urad,ok
 519359,Kochanovce,Bardejov,Prešovský kraj,"info@obeckochanovce.sk, obeckochanovce@gmail.com","+421547393144, +421904425369, +421109202607",https://www.obeckochanovce.sk/obecny-urad,ok
 519367,Komárov,Bardejov,Prešovský kraj,komarovobec@gmail.com,,https://www.obeckomarov.sk/?page=kontakt,ok
 519375,Koprivnica,Bardejov,Prešovský kraj,info@koprivnica.sk,+421905341281,https://www.koprivnica.sk/-kontakty,ok
@@ -506,16 +507,16 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 519502,Livov,Bardejov,Prešovský kraj,,,,bez webu
 519511,Livovská Huta,Bardejov,Prešovský kraj,,,,bez webu
 519529,Lopúchov,Bardejov,Prešovský kraj,,,https://www.lopuchov.sk/,nenájdené
-519545,Lukavica,Bardejov,Prešovský kraj,"info@obeclukavica.sk, starosta@obeclukavica.sk","+421544724170, +421907926511, +421911202612",https://www.obeclukavica.sk/samosprava/obecny-urad,ok
+519545,Lukavica,Bardejov,Prešovský kraj,"info@obeclukavica.sk, starosta@obeclukavica.sk","+421544724170, +421907926511",https://www.obeclukavica.sk/samosprava/obecny-urad,ok
 519553,Lukov,Bardejov,Prešovský kraj,obeclukov@gmail.com,"+421544766206, +421902100216",https://obeclukov.sk/samosprava/obecny-urad/,ok
 519570,Malcov,Bardejov,Prešovský kraj,", malcov@malcov.sk",,https://malcov.sk/samosprava/obecny-urad/,ok
 519588,Marhaň,Bardejov,Prešovský kraj,"obecmarhan@azet.sk, starosta@obecmarhan.sk, podatelna@obecmarhan.sk","+421547393222, +421547781022, +421910146046",https://www.obecmarhan.sk/,ok
-519600,Mikulášová,Bardejov,Prešovský kraj,"obecmikulasova@gmail.com, pomocobetiam@minv.sk","+421908332574, +421517082457, +421544799137",http://www.obecmikulasova.sk/,ok
+519600,Mikulášová,Bardejov,Prešovský kraj,"obecmikulasova@gmail.com, pomocobetiam@minv.sk","+42194271282, +421908332574, +421517082457",http://www.obecmikulasova.sk/,ok
 519618,Mokroluh,Bardejov,Prešovský kraj,,,http://www.obecmokroluh.sk/verify?redirect=/,nenájdené
 519626,Nemcovce,Bardejov,Prešovský kraj,nemcovce@nemcovce.sk,+421948720411,https://www.nemcovce.sk/tlaciva.php,ok
 519634,Nižná Polianka,Bardejov,Prešovský kraj,obec@obecniznapolianka.sk,,https://obecniznapolianka.sk/samosprava/obecny-urad/,ok
 519642,Nižná Voľa,Bardejov,Prešovský kraj,,,http://www.niznavola.sk/verify?redirect=/,nenájdené
-519669,Nižný Tvarožec,Bardejov,Prešovský kraj,info@niznytvarozec.sk,"+421544794132, +421911202621",https://www.niznytvarozec.sk/,ok
+519669,Nižný Tvarožec,Bardejov,Prešovský kraj,info@niznytvarozec.sk,"+421544794132, +421911202621",https://www.niznytvarozec.sk/samosprava/obecny-urad,ok
 519685,Ondavka,Bardejov,Prešovský kraj,,,,bez webu
 519693,Ortuťová,Bardejov,Prešovský kraj,"starosta@ortutova.sk, obec.ortutova@gmail.com, orututova@grkatpo.sk","+421547391272, +421907926143, +421903460462",https://www.ortutova.sk/kontakt_farnost.php,ok
 519707,Osikov,Bardejov,Prešovský kraj,"starosta@obecosikov.sk, obecosikov@obecosikov.sk","+421544791114, +421948919495",https://www.obecosikov.sk/samosprava/tlaciva-a-ziadosti/stavebny-urad/,ok
@@ -532,7 +533,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 519791,Snakov,Bardejov,Prešovský kraj,snakov@ocu.sk,"+421544796111, +421905895856",https://www.snakov.sk/obecny-urad,ok
 519804,Stebnícka Huta,Bardejov,Prešovský kraj,obec@stebnickahuta.sk,"+421544798310, +421948451851",https://www.stebnickahuta.sk/obecny-urad,ok
 519812,Stebník,Bardejov,Prešovský kraj,stebnik@stebnik.sk,+421544798163,https://stebnik.sk/podstranka?stranka=1102,ok
-519821,Stuľany,Bardejov,Prešovský kraj,info@obecstulany.sk,"+421917877921, +421911202608, +421620262905",https://www.obecstulany.sk/obecny-urad,ok
+519821,Stuľany,Bardejov,Prešovský kraj,info@obecstulany.sk,"+421917877921, +421612202623, +421620262905",https://www.obecstulany.sk/obecny-urad,ok
 519839,Sveržov,Bardejov,Prešovský kraj,"podatelna@sverzov.sk, ",+421911711133,https://sverzov.sk/obec/rimskokatolicky-farsky-urad/,ok
 519871,Tarnov,Bardejov,Prešovský kraj,,,,web nedostupný: HTTPError
 519880,Tročany,Bardejov,Prešovský kraj,trocanyocu@gmail.com,+421544792405,https://www.trocany.eu/obecny-urad,ok
@@ -550,17 +551,17 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 520012,Adidovce,Humenné,Prešovský kraj,obec.adidovce@gmail.com,+421911766355,https://obecadidovce.sk/samosprava/obecny-urad/,ok
 520021,Baškovce,Humenné,Prešovský kraj,info@obecbaskovce.sk,+421577880236,https://www.obecbaskovce.sk/obecny-urad,ok
 520055,Brekov,Humenné,Prešovský kraj,obec@brekov.sk,+421572909057,https://www.brekov.sk/obecny-urad,ok
-520063,Brestov,Humenné,Prešovský kraj,"info@nazovobce.sk, janko.obec@zdruzeniedeus.sk","+421577754709, +421917634308",https://www.obecbrestov.sk/kontakty,ok
+520063,Brestov,Humenné,Prešovský kraj,"info@nazovobce.sk, janko.obec@zdruzeniedeus.sk","+421577754709, +421907999567",https://www.obecbrestov.sk/kontakty,ok
 520268,Chlmec,Humenné,Prešovský kraj,,,http://www.obecchlmec.sk/verify?redirect=/,nenájdené
 520152,Dedačov,Humenné,Prešovský kraj,,,http://www.dedacov.ocu.sk/,nenájdené
 559644,Gruzovce,Humenné,Prešovský kraj,gruzovce1@gmail.com,"+421948863636, +421577755806",https://gruzovce.weblahko.sk/,ok
 520195,Hankovce,Humenné,Prešovský kraj,"info@obechankovce.sk, podatelna@obechankovce.sk","+421902164966, +421905768097, +421907920728",https://www.obechankovce.sk/obecny-urad/uradne-hodiny/,ok
 559598,Hažín Nad Cirochou,Humenné,Prešovský kraj,info@hazinnadcirochou.sk,+421577755480,https://www.hazinnadcirochou.sk/obecny-urad,ok
-520225,Hrabovec Nad Laborcom,Humenné,Prešovský kraj,obechrabovec@gmail.com,"+421577797346, +421915711211",https://hrabovecnadlaborcom.sk/podstranka?stranka=576,ok
+520225,Hrabovec Nad Laborcom,Humenné,Prešovský kraj,obechrabovec@gmail.com,"+421577797346, +421907907738",https://hrabovecnadlaborcom.sk/podstranka?stranka=576,ok
 520233,Hrubov,Humenné,Prešovský kraj,podatelna@hrubov.sk,"+421907905765, +421577795228, +421109202624",https://www.hrubov.sk/samosprava/obecny-urad,ok
 520241,Hudcovce,Humenné,Prešovský kraj,"info@moderneobce.sk, ou@hudcovce.sk","+421577781129, +421911595302",https://www.hudcovce.sk/5366/obecny-urad-vzory-ziadosti-stavebneho-uradu,ok
 520004,Humenné,Humenné,Prešovský kraj,,"+421577863211, +421577863218, +421577863204",https://www.humenne.sk/Kontakty/,ok
-520276,Jabloň,Humenné,Prešovský kraj,starosta@obecjablon.sk,"+421907081226, +421574470016, +421101202718",https://www.obecjablon.sk/kontakt/,ok
+520276,Jabloň,Humenné,Prešovský kraj,starosta@obecjablon.sk,"+421574470016, +421101202718",https://www.obecjablon.sk/kontakt/,ok
 520292,Jankovce,Humenné,Prešovský kraj,obecjankovce@gmail.com,+421574498240,https://www.jankovce.sk/obecny-urad,ok
 559547,Jasenov,Humenné,Prešovský kraj,obecnyurad@jasenov.sk,"+421917819787, +421577722708",https://www.jasenov.sk/kontakt/,ok
 520331,Kamenica Nad Cirochou,Humenné,Prešovský kraj,,,http://www.obeckamenicanadcirochou.sk/verify?redirect=/,nenájdené
@@ -573,11 +574,11 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 520446,Lieskovec,Humenné,Prešovský kraj,"info@moderneobce.sk, obexlies@gmail.com","+421577781142, +421911670335, +421111202613",https://www.obec-lieskovec.sk/17051/obecny-urad,ok
 520462,Lukačovce,Humenné,Prešovský kraj,,,,bez webu
 559652,Maškovce,Humenné,Prešovský kraj,,,https://www.maskovce.sk/,nenájdené
-520497,Modra Nad Cirochou,Humenné,Prešovský kraj,info@modranadcirochou.sk,"+421577793242, +421577621797",https://modranadcirochou.sk/podstranka?stranka=2973,ok
-520501,Myslina,Humenné,Prešovský kraj,obexmyslina@gmail.com,+421577754990,https://www.obecmyslina.sk/obecny-urad,ok
+520497,Modra Nad Cirochou,Humenné,Prešovský kraj,"info@modranadcirochou.sk, starosta@modranadcirochou.sk","+421577793242, +421577621797",https://modranadcirochou.sk/podstranka?stranka=2973,ok
+520501,Myslina,Humenné,Prešovský kraj,obexmyslina@gmail.com,"+421577754990, +421412202629",https://www.obecmyslina.sk/obecny-urad,ok
 520527,Nechválova Polianka,Humenné,Prešovský kraj,,,https://www.nechvalovapolianka.sk/,nenájdené
 520535,Nižná Jablonka,Humenné,Prešovský kraj,nizna.jablonka@gmail.com,"+421577880396, +421911901485",https://www.niznajablonka.sk/kontakty,ok
-528897,Nižná Sitnica,Humenné,Prešovský kraj,info@niznasitnica.sk,"+421574478129, +421411202626",https://www.niznasitnica.sk/samosprava/obecny-urad,ok
+528897,Nižná Sitnica,Humenné,Prešovský kraj,info@niznasitnica.sk,+421574478129,https://www.niznasitnica.sk/samosprava/obecny-urad,ok
 520543,Nižné Ladičkovce,Humenné,Prešovský kraj,starosta@nizneladickovce.sk,,https://www.nizneladickovce.sk/obecny-urad,ok
 520560,Ohradzany,Humenné,Prešovský kraj,ohradzany@gmail.com,+421577880239,https://www.obecohradzany.sk/samosprava/obecny-urad,ok
 528951,Pakostov,Humenné,Prešovský kraj,pakostov24@gmail.com,+421574498222,https://www.pakostov.sk/obecny-urad,ok
@@ -586,7 +587,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 529010,Prituľany,Humenné,Prešovský kraj,,,,bez webu
 520683,Ptičie,Humenné,Prešovský kraj,info@pticie.sk,+421577888490,https://www.pticie.sk/kontakty,ok
 529061,Rohožník,Humenné,Prešovský kraj,,,,bez webu
-520250,Rokytov Pri Humennom,Humenné,Prešovský kraj,starosta@rokytovprihumennom.sk,"+421911265375, +421903272408",https://www.rokytovprihumennom.sk/zverejnovanie-dokladov/tlaciva/formulare-stavebny-urad,ok
+520250,Rokytov Pri Humennom,Humenné,Prešovský kraj,starosta@rokytovprihumennom.sk,"+421911265375, +421905134643",https://www.rokytovprihumennom.sk/zverejnovanie-dokladov/tlaciva/formulare-stavebny-urad,ok
 520721,Rovné,Humenné,Prešovský kraj,,,http://www.rovne.eu/verify?redirect=/,nenájdené
 529087,Ruská Kajňa,Humenné,Prešovský kraj,"ruskakajna@gmail.com, ruskakajna@centrum.sk",,https://ruska-kajna.webnode.sk/kontakt/,ok
 529095,Ruská Poruba,Humenné,Prešovský kraj,,,https://ruskaporuba.sk/,nenájdené
@@ -643,8 +644,8 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 524051,Vlkovce,Kežmarok,Prešovský kraj,,,http://www.vlkovce.sk/verify?redirect=/,nenájdené
 524042,Vlková,Kežmarok,Prešovský kraj,obecvlkova@obecvlkova.sk,+421524590423,https://www.vlkova.sk/urad/vyberove-konanie/,ok
 524069,Vojňany,Kežmarok,Prešovský kraj,obec@vojnany.sk,"+421524583624, +421910464400",https://www.vojnany.sk/kontakty/,ok
-524077,Vrbov,Kežmarok,Prešovský kraj,obecvrbov@obecvrbov.sk,"+421524592125, +421903779376, +421524592127",https://www.obecvrbov.sk/urad/samosprava/,ok
-524085,Výborná,Kežmarok,Prešovský kraj,obecvyborna@obecvyborna.sk,+421524593161,https://www.obecvyborna.sk/urad/,ok
+524077,Vrbov,Kežmarok,Prešovský kraj,"starosta@obecvrbov.sk, obecvrbov@obecvrbov.sk","+421524592125, +421903779376, +421524592127",https://www.obecvrbov.sk/urad/samosprava/,ok
+524085,Výborná,Kežmarok,Prešovský kraj,obecvyborna@obecvyborna.sk,"+421524593161, +421524498102",https://www.obecvyborna.sk/urad/,ok
 524115,Zálesie,Kežmarok,Prešovský kraj,", zalesie.zamagurie@gmail.com","+421902896648, +421944258862",https://zalesiezamagurie.sk/samosprava/obecny-urad/,ok
 523429,Červený Kláštor,Kežmarok,Prešovský kraj,"cervenyklastor@cervenyklastor.sk, cervenyklastor@cervenyklastor.sk                         číslo elektronickej schránky: e0005716403",,https://www.cervenyklastor.sk/obecny-urad/,ok
 523682,Ľubica,Kežmarok,Prešovský kraj,,,http://www.obeclubica.sk/verify?redirect=/,nenájdené
@@ -699,7 +700,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 520951,Valentovce,Medzilaborce,Prešovský kraj,,,,bez webu
 520993,Volica,Medzilaborce,Prešovský kraj,info@volica.sk,"+421577394113, +421915109918",https://www.volica.sk/samosprava/obecny-urad,ok
 521001,Výrava,Medzilaborce,Prešovský kraj,info@obecvyrava.sk,+421577393175,https://www.obecvyrava.sk/obecny-urad,ok
-521060,Zbojné,Medzilaborce,Prešovský kraj,obec@zbojne.sk,+421911827555,https://zbojne.sk/podstranka?stranka=1399,ok
+521060,Zbojné,Medzilaborce,Prešovský kraj,obec@zbojne.sk,"+421911827555, +421115171726",https://zbojne.sk/podstranka?stranka=1399,ok
 521078,Zbudská Belá,Medzilaborce,Prešovský kraj,podatelna@zbudskabela.sk,+421577394177,https://www.zbudskabela.sk/obecny-urad,ok
 520098,Čabalovce,Medzilaborce,Prešovský kraj,,,,bez webu
 520101,Čabiny,Medzilaborce,Prešovský kraj,starostacabiny1@centrum.sk,"+421577397113, +421577480087",https://www.cabiny.sk/obecny-urad,ok
@@ -732,7 +733,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 523933,Štrba,Poprad,Prešovský kraj,,,http://www.strba.sk/verify?redirect=/,nenájdené
 559890,Štôla,Poprad,Prešovský kraj,"info@stola.sk, starosta@stola.sk","+421903101335, +421527754603, +421918629148",https://www.stola.sk/obecny-urad,ok
 524107,Šuňava,Poprad,Prešovský kraj,starosta@sunava.sk,+421917606784,https://www.sunava.sk/urad/uradna-tabula/,ok
-523950,Švábovce,Poprad,Prešovský kraj,,,,web nedostupný: ReadTimeout
+523950,Švábovce,Poprad,Prešovský kraj,obec.svabovce@gmail.com,"+421527892661, +421527793101",https://obecsvabovce.sk/samosprava/obecny-urad/,ok
 524131,Ždiar,Poprad,Prešovský kraj,ocu@zdiar.sk,"+421524498100, +421524498107, +421905632519",https://zdiar.sk/obcan/obecny-urad/,ok
 524158,Abranovce,Prešov,Prešovský kraj,,,http://www.abranovce.sk/verify?redirect=/,nenájdené
 524174,Bajerov,Prešov,Prešovský kraj,obecbajerov@centrum.sk,+421517783118,https://www.bajerov.sk/obecny-urad,ok
@@ -740,7 +741,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 524212,Brestov,Prešov,Prešovský kraj,obec@brestov.sk,+421517781118,https://www.brestov.sk/stavebny-urad,ok
 524221,Bretejovce,Prešov,Prešovský kraj,bretejovce@bretejovce.sk,+421517931213,https://www.bretejovce.sk/obecny-urad,ok
 524255,Brežany,Prešov,Prešovský kraj,obecbrezany.po@gmail.com,"+421915479640, +421948766335, +421517783116",https://www.obecbrezany.com/podstranka.php?stranka=obecny-urad,ok
-524263,Bzenov,Prešov,Prešovský kraj,info@obecbzenov.sk,+421517796337,https://www.obecbzenov.sk/samosprava/obecny-urad,ok
+524263,Bzenov,Prešov,Prešovský kraj,info@obecbzenov.sk,"+421517796337, +421412202620",https://www.obecbzenov.sk/samosprava/obecny-urad,ok
 524506,Chmeľov,Prešov,Prešovský kraj,obec.chmelov@gmail.com,"+421517481555, +421948976652, +421907704703",https://obecchmelov.sk/samosprava-5/obecny-urad/,ok
 524514,Chmeľovec,Prešov,Prešovský kraj,,,https://www.chmelovec.sk/,nenájdené
 524522,Chminianska Nová Ves,Prešov,Prešovský kraj,obec@chminianska.sk,+421517958510,https://www.chminianska.sk/obecny-urad,ok
@@ -765,7 +766,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 524638,Kendice,Prešov,Prešovský kraj,obeckendice@gmail.com,+421517797123,https://www.kendice.eu/urad/,ok
 524646,Klenov,Prešov,Prešovský kraj,obecklenov@gmail.com,"+421517782202, +421911144499",https://www.klenov.sk/urad/samosprava/,ok
 524654,Kojatice,Prešov,Prešovský kraj,,,http://www.kojatice.sk/verify?redirect=/,nenájdené
-524662,Kokošovce,Prešov,Prešovský kraj,podatelna@kokosovce.sk,"+421517798339, +421940948718, +421811202626",https://www.kokosovce.sk/samosprava/stavebny-urad/,ok
+524662,Kokošovce,Prešov,Prešovský kraj,podatelna@kokosovce.sk,"+421517798339, +421940948718, +421612202623",https://www.kokosovce.sk/samosprava/stavebny-urad/,ok
 524697,Krížovany,Prešov,Prešovský kraj,"obeckrizovany@zoznam.sk, obeckrizovany@gmail.com","+421517957110, +421948377243",https://krizovany.online/kontakt/,ok
 524701,Kvačany,Prešov,Prešovský kraj,,,,bez webu
 524727,Lada,Prešov,Prešovský kraj,"info@obeclada.sk, sekretariat@obeclada.sk","+421517941213, +421905468874, +421904293310",https://www.obeclada.sk/samosprava/obecny-urad,ok
@@ -776,9 +777,9 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 524786,Lipovce,Prešov,Prešovský kraj,"obec@lipovce.eu, ","+421517581787, +421502202531",https://lipovce.eu/obec/organizacie/farsky-urad/,ok
 524760,Ličartovce,Prešov,Prešovský kraj,obec@licartovce.eu,"+421517931723, +421903770536, +421110202614",https://www.licartovce.eu/urad/hospodarenie/,ok
 524808,Lúčina,Prešov,Prešovský kraj,starosta@lucina.sk,+421917439137,http://www.lucina.sk/?page_id=136,ok
-524832,Malý Slivník,Prešov,Prešovský kraj,,,,web nedostupný: ReadTimeout
+524832,Malý Slivník,Prešov,Prešovský kraj,obec@malyslivnik.sk,"+421907835363, +421907835362, +421908675768",https://malyslivnik.sk/samosprava/obecny-urad/,ok
 524841,Malý Šariš,Prešov,Prešovský kraj,"ocu@malysaris.sk, ocu@malysaris..sk, starosta@malysaris.sk","+421948922272, +421911250505",https://www.malysaris.sk/kontakt/,ok
-556823,Medzany,Prešov,Prešovský kraj,"info@obecmedzany.sk, starosta@obecmedzany.sk","+421545076051, +421512202616, +421711202610",https://obecmedzany.sk/samosprava/obecny-urad/,ok
+556823,Medzany,Prešov,Prešovský kraj,"info@obecmedzany.sk, starosta@obecmedzany.sk","+421545076051, +421512202616",https://obecmedzany.sk/samosprava/obecny-urad/,ok
 524867,Miklušovce,Prešov,Prešovský kraj,"obec@miklusovce.sk, sekretariat@miklusovce.sk","+421904671644, +421517782212, +421902885466",https://www.miklusovce.sk/obecny-urad,ok
 524883,Mirkovce,Prešov,Prešovský kraj,info@obecmirkovce.sk,+421517781100,https://www.obecmirkovce.sk/samosprava/obecny-urad,ok
 524905,Mošurov,Prešov,Prešovský kraj,,,https://www.mosurov-obec.sk/,nenájdené
@@ -790,6 +791,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 525022,Podhorany,Prešov,Prešovský kraj,obec@podhorany.eu,"+421517941105, +421905847935",https://podhorany.eu/podstranka?stranka=2367,ok
 525031,Podhradík,Prešov,Prešovský kraj,info@podhradik.sk,"+421517765808, +421907350149, +421111202629",https://www.podhradik.sk/samosprava/obecny-urad,ok
 524140,Prešov,Prešov,Prešovský kraj,,,http://www.presov.sk/verify?redirect=/,nenájdené
+VUC-PSK,Prešovský samosprávny kraj,Prešov,Prešovský kraj,"info@psk.sk, podatelna@psk.sk","+421517081111, +421517081100",https://psk.sk/domov/urad-psk/,ok
 525057,Proč,Prešov,Prešovský kraj,info@proc.sk,+421517997718,https://www.proc.sk/samosprava/obecny-urad,ok
 525065,Pušovce,Prešov,Prešovský kraj,obecpusovce@gmail.com,"+421902920912, +421517997710, +421911789088",https://www.obecpusovce.sk/urad/,ok
 525073,Radatice,Prešov,Prešovský kraj,obecradatice@onlinenet.sk,"+421517796234, +421905598258, +421905207706",https://www.obecradatice.sk/obecny-urad/kontakt/,ok
@@ -797,8 +799,8 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 525138,Ruská Nová Ves,Prešov,Prešovský kraj,ruskanovaves@gmail.com,+421911583075,https://ruskanovaves.sk/podstranka?stranka=148,ok
 525154,Sedlice,Prešov,Prešovský kraj,obecsedlice@sedlice.sk,+421917840473,https://www.sedlice.sk/kontakty,ok
 525162,Seniakovce,Prešov,Prešovský kraj,urad@seniakovce.sk,,https://seniakovce.sk/uradne-hodiny/,ok
-559989,Suchá Dolina,Prešov,Prešovský kraj,info@suchadolina.sk,"+421517782337, +421911202612",https://www.suchadolina.sk/samosprava/obecny-urad,ok
-525171,Svinia,Prešov,Prešovský kraj,"info@obecsvinia.sk, starosta@obecsvinia.sk","+421517795282, +421905448133, +421915916376",https://www.obecsvinia.sk/kontakty,ok
+559989,Suchá Dolina,Prešov,Prešovský kraj,info@suchadolina.sk,"+421517782337, +421412202612",https://www.suchadolina.sk/samosprava/obecny-urad,ok
+525171,Svinia,Prešov,Prešovský kraj,"info@obecsvinia.sk, podatelna@obecsvinia.sk","+421517795282, +421905448133, +421915916376",https://www.obecsvinia.sk/kontakty,ok
 525286,Teriakovce,Prešov,Prešovský kraj,"obec@teriakovce.sk, starosta@teriakovce.sk, ",+421904408841,https://teriakovce.sk/kontakt/,ok
 525294,Terňa,Prešov,Prešovský kraj,,,http://www.terna.sk/verify?redirect=/,nenájdené
 525324,Trnkov,Prešov,Prešovský kraj,ocu.trnkov@gmail.com,+421903638278,https://www.trnkov.sk/kontakt/,ok
@@ -816,13 +818,13 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 524301,Červenica,Prešov,Prešovský kraj,cervenica@gmail.com,"+421917406281, +421919377756, +421517790226",https://www.obeccervenica.sk/obecny-urad,ok
 518590,Ľubotice,Prešov,Prešovský kraj,"urad@lubotice.eu, info@moderneobce.sk",+421905660870,https://www.obeclubotice.sk/16335/urad,ok
 524794,Ľubovec,Prešov,Prešovský kraj,"info@lubovec.sk, obeclubovec@ocu.sk","+421517796235, +421907999412",https://www.lubovec.sk/obec-2/kontakt/,ok
-525189,Šarišská Poruba,Prešov,Prešovský kraj,"starosta@sarisskaporuba.sk, sarisskaporuba@sarisskaporuba.sk","+421907946406, +421517942146",https://www.sarisskaporuba.sk/obecny-urad/starosta-obce/,ok
+525189,Šarišská Poruba,Prešov,Prešovský kraj,"starosta@sarisskaporuba.sk, sarisskaporuba@sarisskaporuba.sk","+421907946406, +421517942146, +421101202719",https://www.sarisskaporuba.sk/obecny-urad/starosta-obce/,ok
 525197,Šarišská Trstená,Prešov,Prešovský kraj,"obecstrstena@gmail.com, su@fulianka.sk","+421910550073, +421611202609, +421511202612",https://www.obecsarisskatrstena.sk/stavebny-urad/,ok
 525201,Šarišské Bohdanovce,Prešov,Prešovský kraj,,,http://www.sarisskebohdanovce.sk/verify?redirect=/,nenájdené
 525251,Šindliar,Prešov,Prešovský kraj,,,http://www.sindliar.sk/verify?redirect=/,nenájdené
 525260,Široké,Prešov,Prešovský kraj,"obec@siroke.sk, ","+421517911102, +421905327623",https://siroke.sk/samosprava/obecny-urad/,ok
 525278,Štefanovce,Prešov,Prešovský kraj,podatelna@stefanovce.sk,+421517795134,https://www.stefanovce.sk/samosprava/obecny-urad,ok
-525499,Žehňa,Prešov,Prešovský kraj,info@obec-zehna.sk,"+421517798328, +421920261109, +421820262508",https://www.obec-zehna.sk/obecny-urad,ok
+525499,Žehňa,Prešov,Prešovský kraj,info@obec-zehna.sk,"+421517798328, +421920261109",https://www.obec-zehna.sk/obecny-urad,ok
 525502,Žipov,Prešov,Prešovský kraj,"obeczipov1@gmail.com, starosta.zipov@gmail.com","+421517783113, +421910930614",https://zipov.sk/kontakt.php,ok
 525511,Župčany,Prešov,Prešovský kraj,obec@zupcany.sk,"+421517711192, +421903534525, +421903533092",https://zupcany.sk/samosprava/obecny-urad/,ok
 524182,Bajerovce,Sabinov,Prešovský kraj,info@bajerovce.sk,+421514597336,https://www.bajerovce.sk/samosprava/obecny-urad,ok
@@ -832,15 +834,15 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 524328,Daletice,Sabinov,Prešovský kraj,obec.daletice@gmail.com,+421948028608,http://www.obecdaletice.wbl.sk/Kontakt.html,ok
 524344,Drienica,Sabinov,Prešovský kraj,obec@drienica.sk,"+421514584222, +421611202309, +421611202311",https://www.ocu.drienica.sk/,ok
 524379,Dubovica,Sabinov,Prešovský kraj,"info@lumacare.sk, info@obecdubovica.sk","+421911233227, +421918421461, +421949145755",https://obecdubovica.sk/kontakt/,ok
-524441,Hanigovce,Sabinov,Prešovský kraj,obec@hanigovce.sk,+421918185621,https://hanigovce.sk/podstranka?stranka=2389,ok
+524441,Hanigovce,Sabinov,Prešovský kraj,,,https://www.hanigovce.sk/,nenájdené
 524492,Hubošovce,Sabinov,Prešovský kraj,obec.hubosovce@slavconet.sk,"+421514595224, +421910790210",https://www.hubosovce.eu/urad/,ok
 524557,Jakovany,Sabinov,Prešovský kraj,"info@jakovany.sk, starosta@jakovany.sk","+421948595263, +421514596204",https://www.jakovany.sk/sk/content/materska-skola,ok
 524565,Jakubova Voľa,Sabinov,Prešovský kraj,obec@jakubovavola.sk,"+421514583290, +421911382666",https://www.jakubovavola.sk/obsah/obecny-urad,ok
-524573,Jakubovany,Sabinov,Prešovský kraj,sekretariat@obecjakubovany.sk,"+421911202624, +421720240708, +421905340521",https://www.obecjakubovany.sk/obecny-urad/uradna-tabula/,ok
-524603,Jarovnice,Sabinov,Prešovský kraj,"starosta@jarovnice.sk, kniznica@jarovnice.sk","+421917240550, +421910793483",https://www.jarovnice.sk/zivot-v-obci/malaren-a-kniznica/kniznica/kontakty/,ok
-524611,Kamenica,Sabinov,Prešovský kraj,"starosta@kamenica.sk, kamenica@kamenica.sk","+421111202610, +421110202610, +421907932417",https://www.kamenica.sk/sk/content/farsky-urad,ok
+524573,Jakubovany,Sabinov,Prešovský kraj,sekretariat@obecjakubovany.sk,"+421720240708, +421905340521, +421514521895",https://www.obecjakubovany.sk/obecny-urad/uradna-tabula/,ok
+524603,Jarovnice,Sabinov,Prešovský kraj,"starosta@jarovnice.sk, kniznica@jarovnice.sk","+421917240550, +421940950357",https://www.jarovnice.sk/zivot-v-obci/malaren-a-kniznica/kniznica/kontakty/,ok
+524611,Kamenica,Sabinov,Prešovský kraj,starosta@kamenica.sk,"+421907932417, +421905123456",https://www.kamenica.sk/kontakt,ok
 524689,Krivany,Sabinov,Prešovský kraj,obec@krivany.sk,"+421514572055, +421915981834, +421911540008",https://www.obeckrivany.sk/kontakty/kontakt/,ok
-524671,Krásna Lúka,Sabinov,Prešovský kraj,podatelna@krasnaluka.sk,"+421514597237, +421820260508",https://www.krasnaluka.sk/samosprava/obecny-urad,ok
+524671,Krásna Lúka,Sabinov,Prešovský kraj,podatelna@krasnaluka.sk,+421514597237,https://www.krasnaluka.sk/samosprava/obecny-urad,ok
 524778,Lipany,Sabinov,Prešovský kraj,"info@moderneobce.sk, sekretariat@lipany.sk",+421907131055,https://www.lipany.sk/10729/mestsky-urad,ok
 524816,Lúčka,Sabinov,Prešovský kraj,,,,web nedostupný: HTTPError
 524875,Milpoš,Sabinov,Prešovský kraj,,,http://www.milpos.sk/verify?redirect=/,nenájdené
@@ -856,7 +858,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 525120,Rožkovany,Sabinov,Prešovský kraj,obec@rozkovany.sk,"+421905234096, +421917142053, +421514572321",https://www.rozkovany.sk/sk/content/kontakt,ok
 525146,Sabinov,Sabinov,Prešovský kraj,"msu@sabinov.sk, podatelna@sabinov.sk",+421514880422,https://www.sabinov.sk/mesto/mestsky-urad,ok
 525308,Tichý Potok,Sabinov,Prešovský kraj,obectp@gmail.com,"+421905275143, +421514591240",https://www.tichypotok.sk/kontakt-contact,ok
-525316,Torysa,Sabinov,Prešovský kraj,starosta@obectorysa.sk,"+421810202630, +421514520034",https://www.obectorysa.sk/urad/,ok
+525316,Torysa,Sabinov,Prešovský kraj,starosta@obectorysa.sk,+421514520034,https://www.obectorysa.sk/urad/,ok
 525359,Uzovce,Sabinov,Prešovský kraj,,,http://www.uzovce.sk/verify?redirect=/,nenájdené
 525367,Uzovské Pekľany,Sabinov,Prešovský kraj,ocupeklany@gmail.com,"+421514594217, +421901786543",https://www.uzovskepeklany.sk/sk/content/kontakty,ok
 525375,Uzovský Šalgov,Sabinov,Prešovský kraj,,,http://www.uzovskysalgov.sk/verify?redirect=/,nenájdené
@@ -878,7 +880,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 520322,Kalná Roztoka,Snina,Prešovský kraj,,,,web nedostupný: ConnectTimeout
 520365,Klenová,Snina,Prešovský kraj,,,http://www.obecklenova.sk/,nenájdené
 520381,Kolbasov,Snina,Prešovský kraj,obec@kolbasov.sk,"+421577698129, +421918372871, +421907925060",https://kolbasov.sk/podstranka?stranka=1725,ok
-520390,Kolonica,Snina,Prešovský kraj,obeckolonica@gmail.com,"+421577692374, +421944489263",https://www.obeckolonica.sk/samosprava/obecny-urad,ok
+520390,Kolonica,Snina,Prešovský kraj,obeckolonica@gmail.com,"+421577692374, +421914224070",https://www.obeckolonica.sk/samosprava/obecny-urad,ok
 520438,Ladomirov,Snina,Prešovský kraj,oculad@centrum.sk,+421907991044,https://obecladomirov.sk/podstranka?stranka=47,ok
 520489,Michajlov,Snina,Prešovský kraj,", ou.michajlov@lekosonline.sk",+421917451714,https://obecmichajlov.sk/samosprava/obecny-urad/,ok
 520551,Nová Sedlica,Snina,Prešovský kraj,info@obecnovasedlica.sk,"+421577694187, +421917612462",https://www.obecnovasedlica.sk/obecny-urad,ok
@@ -905,7 +907,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 526754,Chmeľnica,Stará Ľubovňa,Prešovský kraj,obecchmelnica@slnet.sk,+421524324894,https://www.chmelnica.sk/obecny-urad/,ok
 526690,Forbasy,Stará Ľubovňa,Prešovský kraj,ouforbasy@slnet.sk,"+421524323455, +421820261600",https://www.forbasy.eu/obecny-urad,ok
 526703,Hajtovka,Stará Ľubovňa,Prešovský kraj,"info@obechajtovka.sk, starosta@obechajtovka.sk",+421903141584,https://obechajtovka.sk/samosprava/obecny-urad/,ok
-526711,Haligovce,Stará Ľubovňa,Prešovský kraj,,,,web nedostupný: ReadTimeout
+526711,Haligovce,Stará Ľubovňa,Prešovský kraj,obechaligovce@slnet.sk,"+421524283961, +421810202607",https://obechaligovce.sk/samosprava/obecny-urad/,ok
 526720,Hniezdne,Stará Ľubovňa,Prešovský kraj,info@hniezdne.sk,"+421907952736, +421905378820, +421907922625",https://www.hniezdne.sk/obecny-urad,ok
 526738,Hraničné,Stará Ľubovňa,Prešovský kraj,miroslav.pokrivcak@hranicne.sk,"+421524395112, +421607202434",https://www.hranicne.sk/stavebny-urad,ok
 526746,Hromoš,Stará Ľubovňa,Prešovský kraj,sekretariat@hromos.sk,+421948404843,https://www.hromos.sk/obecny-urad/,ok
@@ -917,25 +919,25 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 526819,Kyjov,Stará Ľubovňa,Prešovský kraj,"info@moderneobce.sk, kyjov@centrum.sk","+421524925134, +421918426880",https://www.obec-kyjov.sk/5851/obecny-urad,ok
 526827,Lacková,Stará Ľubovňa,Prešovský kraj,lackova.obec@azet.sk,"+421918376281, +421524281742, +42172025100",https://www.obeclackova.sk/obecny-urad/kontakt/,ok
 526835,Legnava,Stará Ľubovňa,Prešovský kraj,"info@legnava.sk, starosta@legnava.sk",,https://legnava.sk/samosprava/obecny-urad/,ok
-526843,Lesnica,Stará Ľubovňa,Prešovský kraj,,,,web nedostupný: ReadTimeout
+526843,Lesnica,Stará Ľubovňa,Prešovský kraj,info@lesnica.sk,+421524284473,https://lesnica.eu/samosprava/obecny-urad/,ok
 526851,Litmanová,Stará Ľubovňa,Prešovský kraj,"podatelna@litmanova.sk, starostka@litmanova.sk","+421908509599, +421904034000",https://www.litmanova.sk/kontakty,ok
 526860,Lomnička,Stará Ľubovňa,Prešovský kraj,,,,bez webu
 526886,Malý Lipník,Stará Ľubovňa,Prešovský kraj,"obecmalylipnik@gmail.com, ",+421524286026,https://obecmalylipnik.sk/samosprava/obecny-urad/symbol-obce/,ok
-526894,Matysová,Stará Ľubovňa,Prešovský kraj,"info@matysova.sk, starosta@matysova.sk","+421903992969, +421903463230, +421524315256",https://matysova.sk/samosprava/obecny-urad/,ok
+526894,Matysová,Stará Ľubovňa,Prešovský kraj,", matysova@matysova.sk","+421948781101, +421903463230, +421524315256",https://matysova.sk/samosprava/obecny-urad/,ok
 526908,Mníšek Nad Popradom,Stará Ľubovňa,Prešovský kraj,"obecmnp@gmail.com, starostamnp@gmail.com","+421905918580, +421524395123",http://www.mniseknadpopradom.sk/-kontakty,ok
 526916,Nižné Ružbachy,Stará Ľubovňa,Prešovský kraj,obecnizneruzbachy@gmail.com,+421524391406,https://www.nizneruzbachy.sk/urad/poslanci-oz/,ok
 526924,Nová Ľubovňa,Stará Ľubovňa,Prešovský kraj,obec@novalubovna.sk,"+421651106511, +421524283431",https://www.novalubovna.sk/obecny-urad/,ok
 526932,Obručné,Stará Ľubovňa,Prešovský kraj,,,,bez webu
 526941,Orlov,Stará Ľubovňa,Prešovský kraj,obecorlov@slnet.sk,"+421524921321, +421905583932",https://www.obecorlov.sk/kontakt/,ok
-526959,Plaveč,Stará Ľubovňa,Prešovský kraj,podatelna@plavec.sk,,https://plavec.sk/samosprava/obecny-urad/,ok
+526959,Plaveč,Stará Ľubovňa,Prešovský kraj,podatelna@plavec.sk,+421512202613,https://plavec.sk/samosprava/obecny-urad/,ok
 526967,Plavnica,Stará Ľubovňa,Prešovský kraj,starosta@plavnica.sk,"+421524283881, +421917366145, +421411202620",https://www.plavnica.sk/samosprava/obecny-urad,ok
 526975,Podolínec,Stará Ľubovňa,Prešovský kraj,info@podolinec.eu,"+421524391205, +421524391206, +421903551045",https://www.podolinec.eu/kontakty-mu/,ok
 526983,Pusté Pole,Stará Ľubovňa,Prešovský kraj,obecpustepole@slnet.sk,+421911180766,https://pustepole.sk/samosprava/obecny-urad/,ok
-526991,Ruská Voľa Nad Popradom,Stará Ľubovňa,Prešovský kraj,,,,web nedostupný: ReadTimeout
+526991,Ruská Voľa Nad Popradom,Stará Ľubovňa,Prešovský kraj,", miroslavtomco@gmail.com","+421524921851, +421910494343",https://ruskavolanadpopradom.sk/samosprava/obecny-urad/,ok
 527009,Starina,Stará Ľubovňa,Prešovský kraj,starosta@starina.sk,+421911016620,https://starina.sk/podstranka?stranka=2663,ok
-526665,Stará Ľubovňa,Stará Ľubovňa,Prešovský kraj,mesto@staralubovna.sk,+421524315111,https://www.staralubovna.sk/kontakt-0/,ok
+526665,Stará Ľubovňa,Stará Ľubovňa,Prešovský kraj,,,,web nedostupný: ConnectionError
 527017,Stráňany,Stará Ľubovňa,Prešovský kraj,"info@stranany.sk, starosta@stranany.sk","+421524397488, +421101202713",https://stranany.sk/samosprava/obecny-urad/,ok
-527025,Sulín,Stará Ľubovňa,Prešovský kraj,obecsulin@livenet.sk,"+421524282401, +421902777102, +421910533186",https://www.sulin.sk/obecny-urad/,ok
+527025,Sulín,Stará Ľubovňa,Prešovský kraj,obecsulin@livenet.sk,"+421524282401, +421911938669",https://www.sulin.sk/obecny-urad/,ok
 527068,Veľká Lesná,Stará Ľubovňa,Prešovský kraj,obecvelkalesna@slnet.sk,+421524284293,https://www.velkalesna.sk/obecny-urad,ok
 527076,Veľký Lipník,Stará Ľubovňa,Prešovský kraj,starosta@velkylipnik.sk,"+421524282122, +421908659771, +421524282121",https://www.velkylipnik.sk/urad-1/,ok
 527084,Vislanka,Stará Ľubovňa,Prešovský kraj,obecvislanka@centrum.sk,,https://vislanka.sk/samosprava/obecny-urad/,ok
@@ -964,7 +966,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 527467,Krišľovce,Stropkov,Prešovský kraj,,+421918998223,https://obeckrislovce.sk/kontakt/,ok
 527793,Kručov,Stropkov,Prešovský kraj,"info@krucov.sk, starosta@krucov.sk","+421547422917, +421547422840, +421544795699",https://krucov.sk/samosprava/obecny-urad/,ok
 527475,Krušinec,Stropkov,Prešovský kraj,"obecnyurad.krusinec@gmail.com, janko.obec@zdruzeniedeus.sk",+421903546929,https://www.krusinec.dcom.sk/kontakty,ok
-527513,Lomné,Stropkov,Prešovský kraj,obeclomne@gmail.com,"+421907993317, +421547491239",https://www.lomne.sk/obecny-urad,ok
+527513,Lomné,Stropkov,Prešovský kraj,obeclomne@gmail.com,"+421907993317, +421948136109",https://www.lomne.sk/obecny-urad,ok
 527521,Makovce,Stropkov,Prešovský kraj,obecmakovce@centrum.sk,+421915957243,https://www.makovce.sk/obecny-urad,ok
 527530,Malá Poľana,Stropkov,Prešovský kraj,,,,bez webu
 527572,Miková,Stropkov,Prešovský kraj,,,https://www.mikova.sk/,nenájdené
@@ -993,7 +995,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 527131,Beňadikovce,Svidník,Prešovský kraj,obecbenadikovce@gmail.com,"+421547591209, +421911216983",https://www.benadikovce.sk/?page_id=112,ok
 527149,Bodružal,Svidník,Prešovský kraj,,,,bez webu
 527211,Cernina,Svidník,Prešovský kraj,,,https://cernina.sk/,nenájdené
-527220,Cigla,Svidník,Prešovský kraj,obeccigla@gmail.com,,http://www.cigla.sk/samosprava/kontakty.html,ok
+527220,Cigla,Svidník,Prešovský kraj,,,,web nedostupný: ConnectionError
 527238,Dlhoňa,Svidník,Prešovský kraj,,,,bez webu
 527246,Dobroslava,Svidník,Prešovský kraj,,,,bez webu
 527254,Dubová,Svidník,Prešovský kraj,obec.dubova@gmail.com,"+421544566321, +421904162898",https://www.obecdubova.sk/,ok
@@ -1020,10 +1022,10 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
  var suffix = '';
  var attribs = '';
  var path = 'hr' + 'ef' + '=';
- var addy48140 = 'technisk' + '@';
- addy48140 = addy48140 + 'atlas' + '.' + 'sk';
- document.write( '<a ' + path + '\'' + prefix + addy48140 + suffix + '\'' + attribs + '>' );
- document.write( addy48140 );
+ var addy9624 = 'adrian.guzo' + '@';
+ addy9624 = addy9624 + 'gmail' + '.' + 'com';
+ document.write( '<a ' + path + '\'' + prefix + addy9624 + suffix + '\'' + attribs + '>' );
+ document.write( addy9624 );
  document.write( '<\/a>' );
  //-->
  </script><script language='javascript' type='text/javascript'>
@@ -1042,10 +1044,10 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
  var suffix = '';
  var attribs = '';
  var path = 'hr' + 'ef' + '=';
- var addy69578 = 'adrian.guzo' + '@';
- addy69578 = addy69578 + 'gmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + addy69578 + suffix + '\'' + attribs + '>' );
- document.write( addy69578 );
+ var addy58175 = 'technisk' + '@';
+ addy58175 = addy58175 + 'atlas' + '.' + 'sk';
+ document.write( '<a ' + path + '\'' + prefix + addy58175 + suffix + '\'' + attribs + '>' );
+ document.write( addy58175 );
  document.write( '<\/a>' );
  //-->
  </script><script language='javascript' type='text/javascript'>
@@ -1093,7 +1095,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 528056,Vyšná Pisaná,Svidník,Prešovský kraj,,,https://www.vysnapisana.sk/sk/,nenájdené
 528064,Vyšný Komárnik,Svidník,Prešovský kraj,,,,bez webu
 528072,Vyšný Mirošov,Svidník,Prešovský kraj,podatelna@vysnymirosov.sk,"+421547592219, +421308202577, +42172025265",https://www.vysnymirosov.sk/obecny-urad,ok
-528081,Vyšný Orlík,Svidník,Prešovský kraj,obecvysnyorlik@gmail.com,"+421547525081, +421905820498",https://www.vysnyorlik.sk/kontakty,ok
+528081,Vyšný Orlík,Svidník,Prešovský kraj,obecvysnyorlik@gmail.com,"+421547525081, +421905820498, +421547562620",https://www.vysnyorlik.sk/kontakty,ok
 527963,Vápeník,Svidník,Prešovský kraj,"pajkos.pe@gmail.com, peter_pajkos@centrum.sk","+421919020798, +421910177572, +421917524796",https://obecvapenik.webnode.sk/kontakt/,ok
 527874,Šarbov,Svidník,Prešovský kraj,,,,bez webu
 527882,Šarišský Štiavnik,Svidník,Prešovský kraj,obecsarisskystiavnik@zoznam.sk,"+421547882630, +421907476268",https://www.sarisskystiavnik.sk/obecny-urad,ok
@@ -1106,7 +1108,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 544086,Benkovce,Vranov nad Topľou,Prešovský kraj,info@obecbenkovce.sk,+421908875759,https://obecbenkovce.sk/samosprava/obecny-urad/,ok
 544094,Bystré,Vranov nad Topľou,Prešovský kraj,"info@obecbystre.sk, ocu.bystre@gmail.com","+421574452144, +421574452145, +421905905110",https://www.obecbystre.sk/obecny-urad,ok
 544108,Cabov,Vranov nad Topľou,Prešovský kraj,info@cabov.sk,"+421907944460, +421574880642, +421574471817",https://cabov.sk/podstranka?stranka=511,ok
-544159,Davidov,Vranov nad Topľou,Prešovský kraj,info@davidov.sk,"+421574497160, +421917708777",https://www.davidov.sk/samosprava/obecny-urad,ok
+544159,Davidov,Vranov nad Topľou,Prešovský kraj,info@davidov.sk,"+421574497160, +421917708777, +421101197018",https://www.davidov.sk/samosprava/obecny-urad,ok
 544167,Detrík,Vranov nad Topľou,Prešovský kraj,obec.detrik@gmail.com,"+421948722397, +421574452365, +421911728722",https://obecdetrik.sk/podstranka?stranka=2844,ok
 544175,Dlhé Klčovo,Vranov nad Topľou,Prešovský kraj,obec@dlheklcovo.sk,"+42157449718, +421905489423, +421907320707",https://www.dlheklcovo.sk/obec/cirkev/kontakty/,ok
 544191,Giglovce,Vranov nad Topľou,Prešovský kraj,,,,bez webu
@@ -1115,7 +1117,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 581674,Hencovce,Vranov nad Topľou,Prešovský kraj,"starosta@hencovce.sk, hencovce@hencovce.sk","+421574431598, +421917580937, +421917094134",https://www.hencovce.sk/kontakt/,ok
 544221,Hermanovce Nad Topľou,Vranov nad Topľou,Prešovský kraj,ocu.hermanovcent@gmail.com,+421907999528,https://www.hermanovcent.sk/kontakty,ok
 544230,Hlinné,Vranov nad Topľou,Prešovský kraj,info@hlinne.sk,"+421574496334, +421574882470, +421905427363",https://www.hlinne.sk/samosprava/obecny-urad,ok
-528731,Holčíkovce,Vranov nad Topľou,Prešovský kraj,ocu@holcikovce.sk,+421574887140,https://www.holcikovce.sk/urad/uradna-tabula/,ok
+528731,Holčíkovce,Vranov nad Topľou,Prešovský kraj,ocu@holcikovce.sk,"+421574887140, +421907704703",https://www.holcikovce.sk/urad/uradna-tabula/,ok
 528749,Jasenovce,Vranov nad Topľou,Prešovský kraj,obec@jasenovce.sk,+421574888080,https://www.jasenovce.sk/samosprava/obecny-urad,ok
 528757,Jastrabie Nad Topľou,Vranov nad Topľou,Prešovský kraj,obec@jastrabie.sk,"+421574496315, +421109202618",https://www.jastrabie.sk/obecny-urad,ok
 528765,Juskova Voľa,Vranov nad Topľou,Prešovský kraj,ocujuskovavola@gmail.com,+421948124881,https://obecjuskovavola.sk/samosprava/obecny-urad/,ok
@@ -1129,7 +1131,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 528854,Matiaška,Vranov nad Topľou,Prešovský kraj,oumatiaska@stonline.sk,+421911504604,https://matiaska.wordpress.com/,ok
 528862,Medzianky,Vranov nad Topľou,Prešovský kraj,"info@medzianky.sk, starosta@medzianky.sk","+421574452329, +421907545635",https://medzianky.sk/samosprava/obecny-urad/,ok
 528871,Merník,Vranov nad Topľou,Prešovský kraj,info@obecmernik.sk,+421574421066,https://www.obecmernik.sk/uradne-hodiny,ok
-528889,Michalok,Vranov nad Topľou,Prešovský kraj,starosta@obecmichalok.sk,"+421574422985, +421915935458, +421820260209",https://www.obecmichalok.sk/obecny-urad,ok
+528889,Michalok,Vranov nad Topľou,Prešovský kraj,starosta@obecmichalok.sk,"+421574422985, +421915935458, +421120272409",https://www.obecmichalok.sk/obecny-urad,ok
 528901,Nižný Hrabovec,Vranov nad Topľou,Prešovský kraj,niznyhrabovec@niznyhrabovec.sk,"+421574493141, +421800123332, +421850111727",https://www.niznyhrabovec.sk/obecny-urad/,ok
 528919,Nižný Hrušov,Vranov nad Topľou,Prešovský kraj,obec@niznyhrusov.sk,"+421574493200, +421907591557, +421902606227",https://www.niznyhrusov.sk/aktualne/hostinec/kontakt/,ok
 528927,Nižný Kručov,Vranov nad Topľou,Prešovský kraj,obec@niznykrucov.sk,"+421574422002, +421948435897",http://www.niznykrucov.sk/obecny_urad.html,ok
@@ -1137,8 +1139,8 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 528943,Ondavské Matiašovce,Vranov nad Topľou,Prešovský kraj,,,https://www.ondavskematiasovce.sk/,nenájdené
 528960,Pavlovce,Vranov nad Topľou,Prešovský kraj,obecpavlovce@gmail.com,"+421574452322, +421911224106, +421911202608",https://www.obecpavlovce.sk/kontakt/,ok
 528978,Petkovce,Vranov nad Topľou,Prešovský kraj,"info@obec.sk, obec.petkovce@gmail.com","+421123456789, +421574491116, +421911465222",https://www.petkovce.sk/kontakty,ok
-528986,Petrovce,Vranov nad Topľou,Prešovský kraj,info@obecpetrovce.sk,"+421947944117, +421902970865, +421947956995",https://www.obecpetrovce.sk/kontakty,ok
-528994,Piskorovce,Vranov nad Topľou,Prešovský kraj,,,,web nedostupný: ReadTimeout
+528986,Petrovce,Vranov nad Topľou,Prešovský kraj,info@obecpetrovce.sk,"+421905136667, +421902733449, +421947956995",https://www.obecpetrovce.sk/kontakty,ok
+528994,Piskorovce,Vranov nad Topľou,Prešovský kraj,", opiskorovce@gmail.com",+421902443753,https://obecpiskorovce.sk/samosprava/obecny-urad/,ok
 529001,Poša,Vranov nad Topľou,Prešovský kraj,ocu.posa@slovanet.sk,"+421574493142, +421574885500, +421574885501",https://www.posa.sk/kontakty/,ok
 529028,Prosačov,Vranov nad Topľou,Prešovský kraj,prosacov@centrum.sk,+421574452331,https://obec-prosacov.webnode.sk/kontakt/,ok
 529036,Radvanovce,Vranov nad Topľou,Prešovský kraj,info@obecradvanovce.sk,+421574452232,https://www.obecradvanovce.sk/samosprava/obecny-urad,ok
@@ -1147,7 +1149,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 529079,Rudlov,Vranov nad Topľou,Prešovský kraj,obecrudlov@stonline.sk,"+421574496337, +421905807298, +421911363368",https://www.obecrudlov.sk/samosprava/obecny-urad,ok
 529109,Ruská Voľa,Vranov nad Topľou,Prešovský kraj,obecruskavola@gmail.com,+421911685408,https://ruskavola.sk/podstranka?stranka=88,ok
 529125,Sačurov,Vranov nad Topľou,Prešovský kraj,obec@sacurov.sk,+421574497277,https://sacurov.sk/samosprava/obecny-urad/,ok
-529141,Sedliská,Vranov nad Topľou,Prešovský kraj,obecsedliska@gmail.com,"+421574476247, +421574886440, +421574886441",http://www.sedliska.sk/obecny-urad.html,ok
+529141,Sedliská,Vranov nad Topľou,Prešovský kraj,obecsedliska@gmail.com,"+421574476247, +421574886440, +421574886441",https://www.sedliska.sk/obecny-urad.html,ok
 529133,Sečovská Polianka,Vranov nad Topľou,Prešovský kraj,ocu@secovskapolianka.sk,"+421574497147, +421574497263, +421574880715",https://secovskapolianka.sk/samosprava/obecny-urad/,ok
 529150,Skrabské,Vranov nad Topľou,Prešovský kraj,ocuskrabske@gmail.com,+421574491173,https://www.obecskrabske.sk/obecny-urad,ok
 529168,Slovenská Kajňa,Vranov nad Topľou,Prešovský kraj,obecnyurad@slovenskakajna.sk,+421574494159,https://www.slovenskakajna.sk/,ok
@@ -1165,7 +1167,7 @@ kod,nazov,okres,kraj,email,telefon,zdroj,stav
 544116,Čaklov,Vranov nad Topľou,Prešovský kraj,info@obeccaklov.sk,"+421574496426, +421918441348",https://www.obeccaklov.sk/obecny-urad,ok
 544132,Čierne Nad Topľou,Vranov nad Topľou,Prešovský kraj,"starosta@ciernenadtoplou.sk, podatelna@ciernenadtoplou.sk","+421905242766, +421573211300, +421911853970",https://www.ciernenadtoplou.sk/obec/centrum-zdielanych-sluzieb-vranov-nad-toplou/kontakty/,ok
 544124,Čičava,Vranov nad Topľou,Prešovský kraj,obec@cicava.sk,"+421910540950, +421911915388, +421918689713",https://cicava.sk/samosprava/obecny-urad/,ok
-544141,Ďapalovce,Vranov nad Topľou,Prešovský kraj,"info@obecdapalovce.sk, starosta@obecdapalovce.sk","+421905233359, +421574880712, +421611202609",https://www.obecdapalovce.sk/samosprava/obecny-urad,ok
+544141,Ďapalovce,Vranov nad Topľou,Prešovský kraj,"info@obecdapalovce.sk, starosta@obecdapalovce.sk","+421905233359, +421574880712",https://www.obecdapalovce.sk/samosprava/obecny-urad,ok
 544183,Ďurďoš,Vranov nad Topľou,Prešovský kraj,durdos@durdos.sk,+421574452320,https://www.durdos.sk/obecny-urad,ok
 529184,Štefanovce,Vranov nad Topľou,Prešovský kraj,obec.stefanovce@gmail.com,+421917041048,https://stefanovce.eu/podstranka?stranka=2506,ok
-529290,Žalobín,Vranov nad Topľou,Prešovský kraj,obeczalobin@zalobin.sk,"+421574494185, +421511202610, +421309202626",https://www.zalobin.sk/samosprava/obecny-urad,ok
+529290,Žalobín,Vranov nad Topľou,Prešovský kraj,obeczalobin@zalobin.sk,"+421574494185, +421309202626",https://www.zalobin.sk/samosprava/obecny-urad,ok
