@@ -654,17 +654,17 @@
  },
  "519251": {
   "base": "https://www.obechrabovec.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=uznesenia",
    "https://www.obechrabovec.sk/?page=projekty",
+   "https://www.obechrabovec.sk/?page=aktualita&id=56",
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=zmluvy",
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=faktury",
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=objednavky",
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=ostatne",
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=zapisnice",
    "https://www.obechrabovec.sk/?page=dokumenty",
-   "https://www.obechrabovec.sk/?page=aktualita&id=26",
    "https://www.obechrabovec.sk/?page=aktuality",
    "https://www.obechrabovec.sk/?page=zasadnutia",
    "https://www.obechrabovec.sk/?page=oznamovanie-protispolocenskej-cinnosti",
@@ -1681,7 +1681,7 @@
  },
  "519847": {
   "base": "https://www.sarisskecierne.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
    "https://www.sarisskecierne.sk/uznesenia.php",
    "https://www.sarisskecierne.sk/projekty.php",
@@ -8110,16 +8110,16 @@
  },
  "523631": {
   "base": "https://www.liptovskateplicka.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/navrh-rozpoctu-obce-na-rok-2027-1435.html",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/rozpoctove-opatrenie-c-6-2026-1428.html",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/zapisnica-oz-zo-dna-11112026-1429.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/pozvanka-na-zasadnutie-oz-dna-9122026-1437.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/rozpoctove-opatrenie-c-7-2026-navrh-1438.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-sabina-musukova-1440.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-simona-vdovjakova-1439.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-zruseni-trvaleho-pobytu-jan-harvan-1436.html",
    "https://www.liptovskateplicka.sk/obec/projekty-eu-a-ine/virtualna-pozvanka-do-liptovskej-teplicky/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/uznesenia-a-zapisnice/",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/vseobecne-zavazne-nariadenie-c-4-2026-o-poskytovani-socialnych-sluzieb-o-sposobe-a-vyske-uhrad-za-socialne-sluzby-1431.html",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/vseobecne-zavazne-nariadenie-c-3-2026-ktorym-sa-meni-a-doplna-vseobecne-zavazne-nariadenie-obce-liptovska-teplicka-c-4-2023-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady-v-zneni-vzn-c-5-2024-a-c-4-2025-1430.html",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/poslanci-oz-obvody/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/komisie-oz-a-ich-cinnost/",
@@ -8132,16 +8132,16 @@
  },
  "523658": {
   "base": "https://www.lucivna.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/navrh-rozpoctu-na-roky-2027-2029-666.html",
-   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/oznamenie-o-vstupe-na-nehnutlnost-a-o-vykonavani-planovanych-prac-v-katastralnom-uzemi-strba-lucivna-661.html",
-   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/oznamenie-o-zacati-kolaudacneho-konania-a-nariadenie-ustneho-pojednavania-spojeneho-s-miestnym-zistovanim-es-lucivna-uprava-vn-v-obci-lucivna-664.html",
+   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/oznamenie-o-zacati-kolaudacneho-konania-a-nariadenie-ustneho-pojednavania-668.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/zapisnica-z-referenda-2026-643.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/majetok-obce/",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/prevody-majetku-obce/",
    "https://www.lucivna.sk/obec/projekty-1/cviciace-prvky-v-miestnom-parku-530sk.html",
+   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/navrh-planu-kontrolnej-cinnosti-hlavneho-kontrolora-obce-lucivna-na-i-polrok-2027-667.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/navrh-zaverecny-ucet-obce-lucivna-za-rok-2025-628.html",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/casovy-harmonogram-zasadnuti-oz/",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/prehlad-ucasti-poslancov-oz-na-zasadnutiach-oz/",
@@ -8188,11 +8188,11 @@
  },
  "523721": {
   "base": "https://www.mengusovce.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
-   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/schvaleny-rozpocet-obce-megusovce-na-roky-2027-2029-4247.html",
+   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-zruseni-trvaleho-pobytu-4252.html",
    "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/",
-   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/vyhlasenie-volby-do-rady-skoly-pri-materskej-skole-mengusovce-35-4249.html",
+   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/verejna-vyhlaska-rozhodnutie-uzivanie-casti-vodnej-stavby-so-02-splaskova-kanalizacia-v-casti-so-02-splaskova-kanalizacia-i-etapa-4251.html",
    "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/vseobecne-zavazne-nariadenie-obce-mengusovce-c-1-2026-ktorym-sa-meni-vseobecne-zavazne-nariadenie-obce-mengusovce-c-3-2023-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady-4248.html",
    "https://www.mengusovce.sk/udalosti-v-obci/aktuality/obecna-kniznica-nieco-pre-studentov-322sk.html",
    "https://www.mengusovce.sk/samosprava/uznesenia-1/",
@@ -8210,7 +8210,7 @@
  },
  "523739": {
   "base": "https://www.mlynceky.com/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
    "https://www.mlynceky.com/"
   ],
@@ -8441,22 +8441,22 @@
  },
  "523879": {
   "base": "https://www.spisskystiavnik.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/pozvanka-na-zasadnutie-oz-27681.html",
-   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/pozvanka-na-zasadnutie-oz-27676.html",
+   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/programovy-rozpocet-obce-spissky-stiavnik-na-roky-2027-2029-navrh-27687.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/vyrub-drevin-oznamenie-o-zacati-konania-k-u-spissky-stiavnik-27680.html",
-   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/vyrub-drevin-oznamenie-o-zacati-konania-k-u-spissky-stiavnik-27677.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/",
    "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/zmena-casu-svatej-omse-v-piatok-13-novembra-2026-399sk.html",
+   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/navrh-vzn-2-2027-27686.html",
+   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/navrh-vzn-1-2027-27685.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/navrh-planu-kontrolnej-cinnosti-na-1-polrok-2027-27682.html",
-   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/verejna-vyhlaska-zverejnenie-navrhu-vseobecnych-zasad-funkcneho-usporiadania-uzemia-v-obvode-jpu-spissky-stiavnik-pod-osidlenim-27675.html",
    "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/ustanovujuce-zasadnutie-obecneho-zastupitelstva-obce-spissky-stiavnik-402sk.html",
    "https://www.spisskystiavnik.sk/samosprava/uznesenia-oz/",
-   "https://www.spisskystiavnik.sk/volby-2026/vysledky-volieb-do-organov-presovskeho-samospravneho-kraja-2026-v-obci-spissky-stiavnik-396sk.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/hospodarenie/rozpocet/",
    "https://www.spisskystiavnik.sk/zverejnovanie/zmluvy-faktury-objednavky-1/",
    "https://www.spisskystiavnik.sk/obec/projekty/",
+   "https://www.spisskystiavnik.sk/samosprava/zapisnice-zo-zasadnuti-komisii/",
    "https://www.spisskystiavnik.sk/"
   ],
   "status": "ok"
@@ -10060,7 +10060,7 @@
  },
  "524808": {
   "base": "http://www.lucina.sk/",
-  "discovered": "2026-11-25",
+  "discovered": "2026-12-02",
   "pages": [
    "http://www.lucina.sk/?page_id=134",
    "http://www.lucina.sk/?page_id=265",
