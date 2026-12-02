@@ -1,0 +1,202 @@
+{
+ "datum": "2026-12-01",
+ "hlavny_bod": "Europark Ťahanovce má povolenú stavbu a známeho projektanta (3linea). Súťaž Michalovce Hrádok II. končí 9. 12. 2026.",
+ "vysledok": "4 nové zámery, 0 nových zákaziek, 3 podstatné zmeny.",
+ "polozky": [
+  {
+   "id": "KE-Z-137",
+   "sekcia": "zakazky",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., beží súťaž",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "",
+   "lehota": "2026-12-09",
+   "text": "Súťaž stále beží v IS EVO. Lehota na ponuky je 9. 12. 2026 o 23:59. Zostáva 8 dní.",
+   "odporucanie": "Rozhodnúť dnes, či dáme ponuku sami alebo cez spoluprácu s uchádzačom. Otázky a ponuku len cez IS EVO.",
+   "istota": "vysoká",
+   "kontakt": "",
+   "zdroje": []
+  },
+  {
+   "id": "KE-Z-002",
+   "sekcia": "skore_signaly",
+   "priorita": "A",
+   "nazov": "Europark Ťahanovce – stavba povolená",
+   "obec": "Košice-Sídlisko Ťahanovce",
+   "okres": "Košice I",
+   "kraj": "KE",
+   "suma": "",
+   "lehota": "",
+   "text": "Mesto Košice vydalo 15. 10. 2026 povolenie stavby (MK/A/2026/17694-12/I/GZS). 19. 11. 2026 pribudla oprava s parcelou KN-C 3346/688. Projektant je Ing. Ing. arch. Anton Reitzner, 3linea architekti, Jesenského 26, Košice. Žiadosť o NFP sa má podávať približne do 03/2027.",
+   "odporucanie": "Osloviť 3linea teraz, kým sa robí výkaz výmer pre obstarávanie. Poslať technické listy lezeckého prvku, lavíc a oplotenia psieho výbehu.",
+   "istota": "vysoká",
+   "kontakt": "Ing. Ing. arch. Anton Reitzner, 3linea architekti",
+   "zdroje": [
+    {
+     "nazov": "CUET 30. 11. 2026",
+     "url": "https://cuet.slovensko.sk/en/dokument/3242abbc-3c23-459a-9bab-6161886fb73f"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-065",
+   "sekcia": "rozpocty",
+   "priorita": "A",
+   "nazov": "Kaľava – detské ihrisko 55 000 € ešte v 2026",
+   "obec": "Kaľava",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "55 000 €",
+   "lehota": "",
+   "text": "Návrh rozpočtu 2027 má v očakávanej skutočnosti 2026 výdavok Detské ihrisko 55 000 € a kapitálové transfery 59 000 €. Na roky 2027 až 2029 nie je nič. Ihrisko sa má teda postaviť ešte tento rok. Dodávateľ nie je známy.",
+   "odporucanie": "Zavolať starostovi, či už majú dodávateľa. Ak nie, ponúknuť termín dodania a prvky do 55 000 €.",
+   "istota": "stredná",
+   "kontakt": "",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu 2027 (PDF)",
+     "url": "https://kalava.sk/wp-content/uploads/dokumenty/rozpocty/navrh-rozpocet-na-rok-2027-a-na-rok-2028-a-2029-1e57uq.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-154",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Vyšná Hutka – doplnenie ihriska 2027",
+   "obec": "Vyšná Hutka",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "21 500 €",
+   "lehota": "",
+   "text": "V návrhu rozpočtu 2027 je dotácia aj výdavok na doplnenie ihriska 21 500 €. Nevieme, kto dotáciu dáva ani či ju obec dostala. V roku 2025 obec dala na doplnenie ihriska 10 075 €. Rozpočet schvaľuje OZ v decembri.",
+   "odporucanie": "Zavolať starostovi: z akej výzvy je dotácia a aké prvky chcú doplniť. Ponúknuť prvky do 21 500 €.",
+   "istota": "stredná",
+   "kontakt": "",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu 2027–2029 (PDF)",
+     "url": "https://www.vysnahutka.sk/files/2026-11-27-083917-K__pia_-_Rozpo__et__2027_2028_2029_Automaticky_obnoven___.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-155",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Sady nad Torysou – prenosné multifunkčné ihrisko",
+   "obec": "Sady nad Torysou",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "",
+   "lehota": "",
+   "text": "Obec zverejnila 30. 11. 2026 projekt Multifunkčné prenosné ihrisko pre deti a mládež (časti Byster a Zdoba). Financovanie ani dodávateľ nie sú overené, stránka sa nedala otvoriť.",
+   "odporucanie": "Zavolať na obecný úrad: odkiaľ sú peniaze, aký je rozpočet a či už majú dodávateľa. Ak nie, ponúknuť prenosné ihrisko.",
+   "istota": "nízka",
+   "kontakt": "",
+   "zdroje": [
+    {
+     "nazov": "Web obce – Projekty",
+     "url": "https://www.sadynadtorysou.sk/obec/projekty/multifunkcne-prenosne-ihrisko/"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-122",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Veľký Slivník – oplotenie areálu MŠ",
+   "obec": "Veľký Slivník",
+   "okres": "Prešov",
+   "kraj": "PO",
+   "suma": "",
+   "lehota": "",
+   "text": "Obec dostala dotáciu MF SR na individuálne potreby obcí 2026 na projekt Bezpečný areál MŠ, obnova oplotenia a parkoviska. Suma ani dodávateľ nie sú známe. Dotácia sa spravidla čerpá do konca roka (neoverené).",
+   "odporucanie": "Overiť, či je oplotenie už objednané. Ak nie, ponúknuť oplotenie MŠ.",
+   "istota": "stredná",
+   "kontakt": "",
+   "zdroje": [
+    {
+     "nazov": "Web obce",
+     "url": "https://www.velkyslivnik.sk/"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-123",
+   "sekcia": "zastupitelstva",
+   "priorita": "C",
+   "nazov": "Vyšný Orlík – športový areál už beží",
+   "obec": "Vyšný Orlík",
+   "okres": "Svidník",
+   "kraj": "PO",
+   "suma": "219 988 €",
+   "lehota": "",
+   "text": "Podľa uznesení OZ dostala obec z FnPŠ 197 957 € na športový areál (workout 2 prvky, oplotenie, tribúna, striedačky). Na OZ 29. 9. 2026 zaznelo, že práce začali. Zhotoviteľ nie je známy.",
+   "odporucanie": "Len informácia o konkurencii. Zistiť v CRZ, kto stavia a za koľko.",
+   "istota": "vysoká",
+   "kontakt": "Mgr. Ján Džupin, starosta",
+   "zdroje": [
+    {
+     "nazov": "Uznesenia OZ Vyšný Orlík",
+     "url": "https://www.vysnyorlik.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-019",
+   "sekcia": "zastupitelstva",
+   "priorita": "C",
+   "nazov": "Chmeľov – nové detské ihrisko?",
+   "obec": "Chmeľov",
+   "okres": "Prešov",
+   "kraj": "PO",
+   "suma": "",
+   "lehota": "",
+   "text": "Na ustanovujúcom OZ 20. 11. 2026 starosta p. Polča zaradil výstavbu nového detského ihriska medzi projekty so schválenou dotáciou, ktoré sa ešte budú robiť. Ihrisko z MPSVR pritom evidujeme ako hotové.",
+   "odporucanie": "Overiť u starostu, či ide o druhé ihrisko a kto ho bude dodávať.",
+   "istota": "nízka",
+   "kontakt": "p. Polča, starosta",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica z ustanovujúceho OZ (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/7a3d1339-ff52-4e79-9fff-5385ec3d7b07"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-061",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Krásnohorské Podhradie – chýba dodávateľ ihriska",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "kraj": "KE",
+   "suma": "50 000 €",
+   "lehota": "",
+   "text": "Obec má ihrisko z MPSVR za 50 000 €. Dodávateľa stále nevidíme. Archív zmlúv obce sa opakovane mení.",
+   "odporucanie": "Zavolať na obec a overiť, či ihrisko už zadali.",
+   "istota": "nízka",
+   "kontakt": "",
+   "zdroje": []
+  },
+  {
+   "id": "KE-Z-066",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Markušovce – lehota zákazky EVO 568136",
+   "obec": "Markušovce",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "",
+   "lehota": "",
+   "text": "Zákazka EVO 568136 existuje, ale lehotu na ponuky sa zatiaľ nepodarilo overiť.",
+   "odporucanie": "Pozrieť zákazku v IS EVO a zapísať lehotu.",
+   "istota": "nízka",
+   "kontakt": "",
+   "zdroje": []
+  }
+ ]
+}
