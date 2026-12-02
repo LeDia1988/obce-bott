@@ -1,0 +1,347 @@
+{
+ "datum": "2026-12-02",
+ "hlavny_bod": "Smižany majú v návrhu rozpočtu 2027 na ihrisko pri KD 222 000 €, VO pripravuje MEDIINVEST. Súťaž Michalovce Hrádok II. končí 9. 12. 2026.",
+ "vysledok": "6 nových zámerov, 0 nových zákaziek, 3 podstatné zmeny, 0 nových A.",
+ "polozky": [
+  {
+   "id": "KE-Z-044",
+   "sekcia": "rozpocty",
+   "priorita": "A",
+   "nazov": "Smižany – ihrisko pri KD 222 000 € v návrhu 2027",
+   "obec": "Smižany",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "222 000 € kapitálové, z toho dotácia 183 724 €",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "obec Smižany; VO pripravuje MEDIINVEST Consulting, s.r.o.",
+   "text": "Návrh rozpočtu Smižian 2027–2029 vyšiel na CUET 1. 12. 2026. Ihrisko pri KD pre všetky vekové kategórie má 222 000 €. Dotácia na ihrisko je 183 724 €. Rozpočet ešte nie je schválený. VO pripravuje MEDIINVEST Consulting.",
+   "odporucanie": "Poslať obci a MEDIINVEST technické listy a orientačný rozpočet. Urobiť to transparentne ešte pred vyhlásením súťaže.",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu Smižany 2027–2029 (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/b0b7a0af-4421-47f2-8c79-7e7844e37816"
+    },
+    {
+     "nazov": "Zmluva MEDIINVEST (CRZ)",
+     "url": "https://www.crz.gov.sk/zmluva/12979136/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-156",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Košice-Poľov – detské ihrisko 44 000 €",
+   "obec": "Košice-Poľov",
+   "okres": "Košice II",
+   "kraj": "KE",
+   "suma": "44 000 € (40 000 € dotácia + 4 000 € MČ)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "starosta@mcpolov.sk, +421 917 742 236",
+   "text": "Návrh rozpočtu MČ Poľov 2027 vyšiel 1. 12. 2026. Kapitálové výdavky majú detské ihrisko za 40 000 € z NFP. Spolufinancovanie MČ je 4 000 €. Zdroj dotácie nie je uvedený. Rozpočet je vyvesený do 30. 12. 2026.",
+   "odporucanie": "Zavolať starostovi a zistiť výzvu a plán ihriska. Ponúknuť zostavu do 44 000 €.",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu Poľov 2027 – výdavky (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/8902b79f-3736-40f9-bf08-71d4125e8d6e"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-157",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Ťahanovce – revitalizácia ihriska Belko 80 000 €",
+   "obec": "Košice-Sídlisko Ťahanovce",
+   "okres": "Košice I",
+   "kraj": "KE",
+   "suma": "80 000 € kapitálové, dotácia 49 500 €; + 10 000 € herné prvky",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "mutah@tahanovce.sk; starosta JUDr. Ing. Miloš Ihnát",
+   "text": "Návrh programového rozpočtu 2027 vyšiel 1. 12. 2026. Podprogram 6.6 je Ihrisko pre každé dieťa, revitalizácia ihriska Belko za 80 000 €. Očakávaná dotácia je 49 500 €. Podprogram 6.5 dáva 10 000 € na nové herné prvky. Návrh je vyvesený do 17. 12. 2026.",
+   "odporucanie": "Overiť, či Belko je ihrisko na Belehradskej. Potom ponúknuť inkluzívnu zostavu.",
+   "zdroje": [
+    {
+     "nazov": "Návrh programového rozpočtu Ťahanovce 2027 (CUET), podprogram 6.6",
+     "url": "https://cuet.slovensko.sk/en/dokument/3f344242-4780-4313-9408-39519ad53072"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-158",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Podhoroď – ihrisko z transferu ŠR 200 000 €",
+   "obec": "Podhoroď",
+   "okres": "Sobrance",
+   "kraj": "KE",
+   "suma": "200 000 € kapitálový transfer zo ŠR (upravený rozpočet 2026)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "podhorod@podhorod.sk, +421 56 658 4077",
+   "text": "Rozpočet obce z 26. 11. 2026 má príjem KT ihrisko 200 000 € v upravenom rozpočte 2026. Očakávaná skutočnosť 2026 je 0 €. V návrhu 2027 položka nie je. Typ ihriska nie je uvedený.",
+   "odporucanie": "Zavolať starostovi. Zistiť typ ihriska, stav transferu a termín výberu dodávateľa.",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu Podhoroď 2027–2029, s. 3",
+     "url": "https://obec.dobraobec.sk/files/26/uradna_tabula/6d8d2_Návrh rozpočtu 2027-2029.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-159",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Priekopa – žiadosť MPSVR na detské ihrisko",
+   "obec": "Priekopa",
+   "okres": "Sobrance",
+   "kraj": "KE",
+   "suma": "",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "ocupriekopa@lekosonline.sk",
+   "text": "OZ zasadne 11. 12. 2026 o 17:00. V bode 10 bude informácia o žiadosti na detské ihrisko cez MPSVR. Výška žiadosti nie je známa.",
+   "odporucanie": "Po zasadnutí zavolať na obec. Zistiť sumu žiadosti a termín rozhodnutia.",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka OZ 11. 12. 2026, bod 10",
+     "url": "https://priekopa-obec.sk/wp-content/uploads/dokumenty/pozvanky-na-zasadnutia-oz/pozvanka-oz-d3houm.docx"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-108",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Krásnovce – OZ 16. 12. o workoute a MF ihrisku",
+   "obec": "Krásnovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "info@krasnovce.sk",
+   "text": "OZ zasadne 16. 12. 2026. Bod 12 je workoutové ihrisko. Bod 13 je multifunkčné ihrisko. Bod 11 je amfiteáter a bod 9 zelená oddychová zóna. Ide len o informácie o stave, sumy nie sú uvedené.",
+   "odporucanie": "Po OZ zavolať starostovi. Spýtať sa na PD a výber dodávateľa workoutu.",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka OZ Krásnovce 16. 12. 2026 (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/40c3d8af-9153-4d95-b337-f7c219c2e755"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-056",
+   "sekcia": "zmeny",
+   "priorita": "C",
+   "nazov": "Slanské Nové Mesto – ihrisko už postavené",
+   "obec": "Slanské Nové Mesto",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "50 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "Zápisnica OZ z 21. 11. 2026 hovorí o ihrisku pod bývalou ZŠ. Poslanci upozornili na nerovnú dopadovú plochu. Starosta ju dá skontrolovať na jar. Ihrisko je teda hotové. Priorita klesla z A na C.",
+   "odporucanie": "Na jar 2027 ponúknuť úpravu dopadovej plochy alebo doplnky.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica z ustanovujúceho OZ 21. 11. 2026",
+     "url": "https://slanskenovemesto.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-z-ustanovujuceho-oz-21.11.2026-sl.n.mesto-na-zverejnenie-b7ufs5.pdf"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-056",
+   "sekcia": "konkurencia",
+   "priorita": "C",
+   "nazov": "Vyšný Slavkov – MI robí TOPgroup a. s.",
+   "obec": "Vyšný Slavkov",
+   "okres": "Levoča",
+   "kraj": "PO",
+   "suma": "197 394,10 € s DPH (faktúra)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "Výpis faktúr 11/2026 ukazuje faktúru TOPgroup a. s. z 9. 11. 2026. Ide o rekonštrukciu a rozšírenie multifunkčného ihriska. Suma je 197 394,10 € s DPH. Skorší zápis so Sarvašovou bol omyl, je to zamestnankyňa obce.",
+   "odporucanie": "Len informácia o konkurencii.",
+   "zdroje": [
+    {
+     "nazov": "Dodávateľské faktúry 11/2026",
+     "url": "https://www.vysny-slavkov.sk/modules/file_storage/download.php?file=4b34f046%7C618&inline=1"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-124",
+   "sekcia": "kraje_skoly",
+   "priorita": "C",
+   "nazov": "Prešovská univerzita – športovisko už zadané",
+   "obec": "Prešov",
+   "okres": "Prešov",
+   "kraj": "PO",
+   "suma": "",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Zákazka ÚVO 567851 je na viacúčelové športovisko v areáli PU. 1. 12. 2026 vyšla zmluva o dielo a správa o zákazke. Víťaza a cenu sa nepodarilo overiť.",
+   "odporucanie": "Zistiť víťaza a cenu zo správy o zákazke.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 567851 – Dokumenty",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/dokumenty/567851?cHash=3f275aff3780a9510176bc8c5cc9d96c"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-125",
+   "sekcia": "rozpocty",
+   "priorita": "C",
+   "nazov": "Humenné – Park mieru 130 375 €",
+   "obec": "Humenné",
+   "okres": "Humenné",
+   "kraj": "PO",
+   "suma": "120 455 € + 9 920 € spolufinancovanie",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Návrh rozpočtu mesta 2027–2029 vyšiel 30. 11. 2026. Obsahuje projekt Historický Park mieru za 120 455 €. Spolufinancovanie je 9 920 €. Mobiliár nie je potvrdený.",
+   "odporucanie": "Pri najbližšom kontakte s mestom sa spýtať na mobiliár.",
+   "zdroje": [
+    {
+     "nazov": "Rozpočet Humenné 2027–2029 (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/4ae94ded-e1f4-40a6-90c6-51e929a54936"
+    }
+   ]
+  },
+  {
+   "id": "",
+   "sekcia": "rozpocty",
+   "priorita": "C",
+   "nazov": "Sveržov – altánok pri cyklotrase 30 000 €",
+   "obec": "Sveržov",
+   "okres": "Bardejov",
+   "kraj": "PO",
+   "suma": "30 000 €",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Prvý návrh rozpočtu 2027–2029 má altánok pri cyklotrase a jazierku za 30 000 €. Je to len návrh.",
+   "odporucanie": "Len zásobník, bez kroku.",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu Sveržov 2027–2029",
+     "url": "https://sverzov.sk/wp-content/uploads/dokumenty/verejne-vyhlasky-a-oznamy/sverzov-rozpocet-na-rok-2027-2028-2029-prvy-navrh-2-jlb0nn.pdf"
+    }
+   ]
+  },
+  {
+   "id": "",
+   "sekcia": "konkurencia",
+   "priorita": "",
+   "nazov": "Octago – Belá (mimo kraja) 32 805 €",
+   "obec": "",
+   "okres": "",
+   "kraj": "",
+   "suma": "32 805,33 €",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "OCTAGO CORPORATION uzavrela 23. 11. 2026 zmluvu Ihrisko pre každé dieťa s obcou Belá. Obec nie je z KE ani PO kraja.",
+   "odporucanie": "Len informácia o konkurencii.",
+   "zdroje": [
+    {
+     "nazov": "CRZ zmluva 13157478",
+     "url": "https://www.crz.gov.sk/zmluva/13157478/"
+    }
+   ]
+  },
+  {
+   "id": "",
+   "sekcia": "vyzvy",
+   "priorita": "",
+   "nazov": "Odorín – dotácia MIRRI 15 000 €",
+   "obec": "Odorín",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "15 000 €",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Obec 1. 12. 2026 oznámila dotáciu MIRRI 15 000 €. Účel projektu sa nepodarilo overiť.",
+   "odporucanie": "Overiť účel pri najbližšej príležitosti.",
+   "zdroje": [
+    {
+     "nazov": "Mobilný rozhlas Odorín 1. 12. 2026",
+     "url": "https://obecodorin.sk/mobilny-rozhlas/?message=6b0e7841edeaab3ea89cc2c5"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., lehota 9. 12.",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "PHZ 843 832,91 € bez DPH",
+   "lehota": "2026-12-09",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk, +421 905 289 212; otázky len cez EVO",
+   "text": "Súťaž beží v IS EVO. Lehota ponúk je 9. 12. 2026 o 23:59. Otváranie je 10. 12. o 10:00. Zákazka nie je delená na časti.",
+   "odporucanie": "Do 4. 12. rozhodnúť o účasti alebo subdodávke mobiliáru. Všetko len cez EVO.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-066",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Markušovce – lehota zákazky EVO 568136",
+   "obec": "Markušovce",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "55 556 € celý projekt (neoverené)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "obec@markusovce.sk; otázky len cez EVO",
+   "text": "Beží zákazka na inkluzívne ihrisko Rodinka. Dotácia MPSVR je 50 000 €. Lehota ponúk zatiaľ nie je overená.",
+   "odporucanie": "Dnes overiť lehotu v IS EVO.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568136",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568136?cHash=a0cfca8a74f5bbc10e3233e47fe6b819"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-061",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Krásnohorské Podhradie – chýba dodávateľ",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "kraj": "KE",
+   "suma": "50 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Obec má dotáciu MPSVR 50 000 € na ihrisko. Zmluvu s dodávateľom sme v CRZ nenašli.",
+   "odporucanie": "Overiť na obci, či už majú dodávateľa.",
+   "zdroje": [
+    {
+     "nazov": "Archív zmlúv obce",
+     "url": "https://www.obeckrasnohorskepodhradie.sk/archiv-zmluv-faktur-a-objednavok"
+    }
+   ]
+  }
+ ]
+}

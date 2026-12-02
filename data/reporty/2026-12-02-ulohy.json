@@ -1,0 +1,66 @@
+[
+ {
+  "who": "Mesto Michalovce (Miroslav Bočinec, kontakt z oznámenia)",
+  "task": "Rozhodnúť o účasti a pripraviť ponuku alebo subdodávku mobiliáru do súťaže Hrádok II. cez IS EVO.",
+  "deal": "KE-Z-137, PHZ 843 832,91 € bez DPH, lehota ponúk 9. 12. 2026 23:59, ÚVO 568342.",
+  "typ": "Pripraviť",
+  "term": "2026-12-04",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Smižany / MEDIINVEST Consulting, s.r.o.",
+  "task": "Transparentne poslať technické listy a orientačný rozpočet ihriska pre všetky vekové kategórie pred vyhlásením VO.",
+  "deal": "KE-Z-044, návrh rozpočtu 2027: ihrisko pri KD 222 000 €, dotácia 183 724 € (CUET 1. 12. 2026).",
+  "typ": "Poslať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "MČ Košice-Poľov (starosta, starosta@mcpolov.sk, +421 917 742 236)",
+  "task": "Zavolať starostovi a zistiť, z akej výzvy je dotácia na detské ihrisko a aké prvky plánujú.",
+  "deal": "KE-Z-156, návrh rozpočtu 2027: detské ihrisko 44 000 € (40 000 € NFP + 4 000 €).",
+  "typ": "Zavolať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Podhoroď (podhorod@podhorod.sk, +421 56 658 4077)",
+  "task": "Zavolať starostovi: aké ihrisko, či prišiel transfer 200 000 € a kedy vyberajú dodávateľa.",
+  "deal": "KE-Z-158, KT ihrisko zo ŠR 200 000 € v upravenom rozpočte 2026 (návrh rozpočtu 26. 11. 2026).",
+  "typ": "Zavolať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Priekopa (ocupriekopa@lekosonline.sk)",
+  "task": "Po OZ zistiť výšku žiadosti MPSVR na detské ihrisko a termín rozhodnutia.",
+  "deal": "KE-Z-159, žiadosť MPSVR, informácia na OZ 11. 12. 2026 (bod 10).",
+  "typ": "Zavolať",
+  "term": "2026-12-14",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Markušovce",
+  "task": "Overiť v IS EVO lehotu ponúk zákazky 568136 na inkluzívne ihrisko Rodinka.",
+  "deal": "KE-Z-066, dotácia MPSVR 50 000 €, beží súťaž, lehota neoverená.",
+  "typ": "Iné",
+  "term": "2026-12-02",
+  "druh": "preverit"
+ },
+ {
+  "who": "MČ Košice-Sídlisko Ťahanovce (mutah@tahanovce.sk)",
+  "task": "Overiť, či ihrisko Belko je ihrisko na Belehradskej a v akom stave je žiadosť MPSVR.",
+  "deal": "KE-Z-157, návrh rozpočtu 2027: revitalizácia DI Belko 80 000 € (dotácia 49 500 €).",
+  "typ": "Iné",
+  "term": "2026-12-02",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Krásnohorské Podhradie",
+  "task": "Overiť, či ihrisko z dotácie MPSVR už má dodávateľa.",
+  "deal": "KE-Z-061, dotácia MPSVR 50 000 €, dodávateľ v CRZ nenájdený.",
+  "typ": "Iné",
+  "term": "2026-12-02",
+  "druh": "preverit"
+ }
+]
