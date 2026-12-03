@@ -1,0 +1,42 @@
+[
+ {
+  "who": "Obec Viničky (Michal Takáč, starosta, 056/637 32 81, obecvinicky@gmail.com)",
+  "task": "Zavolať starostovi a transparentne poslať katalóg inkluzívnych prvkov s orientačnými cenami do zámeru žiadosti IPKD 2027.",
+  "deal": "KE-Z-160, žiadosť MPSVR do 50 000 €, OZ 24. 11. 2026 uzn. 10/1/2026 (zápisnica zverejnená 2. 12. 2026).",
+  "typ": "Zavolať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Helcmanovce (obecný úrad, +421 53 487 2636, helcmanovce@helcmanovce.sk)",
+  "task": "Zistiť, z akej výzvy je transfer na ihrisko pri ZŠ s MŠ, či majú PD a aký typ ihriska plánujú.",
+  "deal": "KE-Z-161, návrh rozpočtu 2027: kapitálový transfer 87 000 € na rekonštrukciu ihriska pri ZŠ s MŠ.",
+  "typ": "Zavolať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Stará Voda",
+  "task": "Overiť, či ihrisko z dotácie MPSVR 2026 už má dodávateľa.",
+  "deal": "KE-Z-049, dotácia MPSVR 50 000 €, dodávateľ v CRZ ani v dokumentoch obce nenájdený.",
+  "typ": "Iné",
+  "term": "2026-12-03",
+  "druh": "preverit"
+ },
+ {
+  "who": "Mesto Medzev",
+  "task": "Overiť, či je zhotoviteľ športového areálu vybraný a či projekt obsahuje herné či workout prvky a mobiliár.",
+  "deal": "KE-Z-115, návrh rozpočtu 2027: KT 315 265 € + 78 817 € a zostatok 122 147 € na Komplexnú výstavbu športového areálu.",
+  "typ": "Zavolať",
+  "term": "2026-12-03",
+  "druh": "preverit"
+ },
+ {
+  "who": "Mesto Prešov",
+  "task": "Po MsZ 9. 12. skontrolovať schválený plán investičnej výstavby 2027 a rozpočet 2027, či obsahuje ihriská alebo športoviská.",
+  "deal": "MsZ 9. 12. 2026, body 13 a 15 (oznámenie na CUET 2. 12. 2026).",
+  "typ": "Iné",
+  "term": "2026-12-10",
+  "druh": "preverit"
+ }
+]
