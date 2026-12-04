@@ -1,0 +1,58 @@
+[
+ {
+  "who": "Obec Holčíkovce (Mgr. Michal Flešár, starosta, +421 57 488 7140, ocu@holcikovce.sk)",
+  "task": "Zavolať starostovi pred OZ 9. 12. a transparentne ponúknuť katalóg inkluzívnych prvkov s orientačnými cenami do žiadosti IPKD 2027.",
+  "deal": "PO-Z-127, OZ 9. 12. 2026 má bod Výzva Ihrisko pre každé dieťa 2027, suma nezistená (CUET).",
+  "typ": "Zavolať",
+  "term": "2026-12-08",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Zámutov (Miroslav Vall, starosta, +421 57 449 6301, info@zamutov.sk)",
+  "task": "Po OZ zavolať starostovi a zistiť výzvu, rozsah a termín žiadosti na detské ihrisko.",
+  "deal": "PO-Z-128, OZ 7. 12. 2026 bod 9: informácia o spracovaní žiadosti o dotáciu na detské ihrisko.",
+  "typ": "Zavolať",
+  "term": "2026-12-08",
+  "druh": "uloha"
+ },
+ {
+  "who": "Sociálny podnik Malčice / Obec Bačkov",
+  "task": "Dohodnúť termín dodávky a montáže ihriska Bačkov podľa ZoD z 12. 8. 2026.",
+  "deal": "KE-Z-068, naša zákazka cez SP Malčice, 55 655,25 €, CRZ 12713250.",
+  "typ": "Pripraviť",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Sociálny podnik Malčice / Obec Bracovce",
+  "task": "Pripraviť dodávku a termín realizácie Zelenej oddychovej zóny a skontrolovať odovzdanie ihriska IPKD.",
+  "deal": "KE-Z-162 (ZoD 48/2026, 30 408 €) a KE-Z-058 (ZoD 34/2026, 52 319,40 €), naše zákazky cez SP Malčice.",
+  "typ": "Pripraviť",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Markušovce (obec@markusovce.sk)",
+  "task": "Overiť na digitalnemesto.sk, či ihrisko Rodinka už má zhotoviteľa, inak lehotu zákazky EVO 568136.",
+  "deal": "KE-Z-066, web obce uvádza zmluvný rozpočet 55 556 € (dotácia MPSVR 50 000 €).",
+  "typ": "Iné",
+  "term": "2026-12-04",
+  "druh": "preverit"
+ },
+ {
+  "who": "MČ Košice-Sídlisko KVP",
+  "task": "Overiť, či zákazka v ÚVO z 22. 10. 2026 je nové obstarávanie, alebo fontánu stavia DAG SLOVAKIA podľa ZoD z 2024.",
+  "deal": "KE-Z-083, ZoD 104/2024/VaM DAG SLOVAKIA 2 427 777,60 € (CRZ).",
+  "typ": "Iné",
+  "term": "2026-12-04",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Mengusovce (obec@mengusovce.sk, +421 52 775 4961)",
+  "task": "Otvoriť schválený rozpočet 2027 a overiť rok a obsah položky Výstavba športovo relaxačná zóna.",
+  "deal": "PO-Z-131, prevod z rezervného fondu 21 000 € v schválenom rozpočte 2027 až 2029 (rok neoverený).",
+  "typ": "Iné",
+  "term": "2026-12-04",
+  "druh": "preverit"
+ }
+]

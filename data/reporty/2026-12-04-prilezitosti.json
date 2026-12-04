@@ -1,0 +1,380 @@
+{
+ "datum": "2026-12-04",
+ "hlavny_bod": "Holčíkovce prerokujú 9. 12. 2026 žiadosť „Ihrisko pre každé dieťa 2027“, starostovi treba zavolať do 8. 12. Súťaž Michalovce Hrádok II. končí 9. 12. 2026 o 23:59.",
+ "vysledok": "5 nových zámerov (0 A, 3 B, 2 C), 0 nových otvorených zákaziek, 2 podstatné zmeny, 0 nových príležitostí A; 3 naše zákazky cez sociálny podnik.",
+ "polozky": [
+  {
+   "id": "KE-Z-068",
+   "sekcia": "nase",
+   "priorita": "A",
+   "nazov": "Bačkov – Ihrisko pre každé dieťa (SP Malčice)",
+   "obec": "Bačkov",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "55 655,25 € cena ZoD (DPH v CRZ neuvedené)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "Obec Bačkov uzavrela 12. 8. 2026 zmluvu o dielo so Sociálnym podnikom Malčice. Predmet je Ihrisko pre každé dieťa (dotácia MPSVR 2026). Cena je 55 655,25 €. Je to naša zákazka cez sociálny podnik. Obec 28. 10. 2026 zverejnila v ÚVO zákazku s rovnakým názvom, súvis nie je overený.",
+   "odporucanie": "Dohodnúť so Sociálnym podnikom Malčice termín dodávky a montáže. Overiť, či zákazka v ÚVO z 28. 10. nie je ďalšia časť.",
+   "zdroje": [
+    {
+     "nazov": "CRZ – ZoD Ihrisko pre každé dieťa, Bačkov",
+     "url": "https://www.crz.gov.sk/zmluva/12713250/"
+    },
+    {
+     "nazov": "Príloha ZoD (PDF)",
+     "url": "https://www.crz.gov.sk/data/att/6948985.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-058",
+   "sekcia": "nase",
+   "priorita": "A",
+   "nazov": "Bracovce – Ihrisko pre každé dieťa (SP Malčice)",
+   "obec": "Bracovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "52 319,40 € cena ZoD",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad Bracovce, obecbracovce@centrum.sk, 056/649 53 18",
+   "text": "Obec Bracovce uzavrela 20. 8. 2026 zmluvu o dielo č. 34/2026 so Sociálnym podnikom Malčice. Predmet je Ihrisko pre každé dieťa. Cena je 52 319,40 €. Zmluva bola zverejnená 26. 8. 2026. Otvorenie ihriska bolo plánované na 17. 10. 2026.",
+   "odporucanie": "Skontrolovať, či je ihrisko odovzdané a podklady k vyúčtovaniu dotácie hotové.",
+   "zdroje": [
+    {
+     "nazov": "ZoD č. 34/2026 na webe obce",
+     "url": "https://www.obecbracovce.sk/samosprava/dokumenty/zmluvy-objednavky/zmluva-34-2026-2357.html"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-162",
+   "sekcia": "nase",
+   "priorita": "C",
+   "nazov": "Bracovce – Zelená oddychová zóna (SP Malčice)",
+   "obec": "Bracovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "30 408 € cena ZoD",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad Bracovce, obecbracovce@centrum.sk, 056/649 53 18",
+   "text": "Zmluva o dielo č. 48/2026 so Sociálnym podnikom Malčice na Zelenú oddychovú zónu za 30 408 €. Zverejnená 2. 12. 2026. Včera bola omylom v sekcii Konkurencia. Je to naša zákazka cez sociálny podnik.",
+   "odporucanie": "Pripraviť dodávku mobiliáru a prvkov oddychovej zóny. Dohodnúť termín realizácie.",
+   "zdroje": [
+    {
+     "nazov": "ZoD č. 48/2026 na webe obce",
+     "url": "https://www.obecbracovce.sk/samosprava/dokumenty/zmluvy-objednavky/zmluva-48-2026-2698.html"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-127",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Holčíkovce – OZ 9. 12. o výzve IPKD 2027",
+   "obec": "Holčíkovce",
+   "okres": "Vranov nad Topľou",
+   "kraj": "PO",
+   "suma": "nezistená (IPKD býva do 50 000 €)",
+   "lehota": "2026-12-09",
+   "istota": "stredná",
+   "kontakt": "Mgr. Michal Flešár, starosta, ocu@holcikovce.sk, +421 57 488 7140",
+   "text": "Pozvánka na OZ 9. 12. 2026 o 15:15 má samostatný bod Výzva „Ihrisko pre každé dieťa 2027“. Na tom istom zasadnutí sa schvaľuje rozpočet 2027 až 2029. Obsah žiadosti a suma zatiaľ nie sú známe. Pozvánka je na CUET od 3. 12. 2026.",
+   "odporucanie": "Zavolať starostovi do 8. 12. Transparentne ponúknuť katalóg inkluzívnych prvkov s orientačnými cenami do žiadosti.",
+   "zdroje": [
+    {
+     "nazov": "CUET – pozvánka na OZ 9. 12. 2026",
+     "url": "https://cuet.slovensko.sk/en/dokument/244dcf1d-38d7-4e1d-87bd-13256f749b03"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-128",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Zámutov – žiadosť o dotáciu na detské ihrisko",
+   "obec": "Zámutov",
+   "okres": "Vranov nad Topľou",
+   "kraj": "PO",
+   "suma": "nezistená",
+   "lehota": "2026-12-07",
+   "istota": "stredná",
+   "kontakt": "Miroslav Vall, starosta, info@zamutov.sk, +421 57 449 6301",
+   "text": "Na OZ 7. 12. 2026 v bode 9 Rôzne starosta informuje o spracovaní žiadosti o dotáciu na výstavbu detského ihriska. Výzva ani suma nie sú uvedené. Pravdepodobne ide o IPKD 2027, to je neoverené.",
+   "odporucanie": "Po OZ zavolať starostovi. Zistiť výzvu, rozsah ihriska a termín podania a ponúknuť podklady do žiadosti.",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka na 2. zasadnutie OZ Zámutov",
+     "url": "https://zamutov.sk/pozvanka-na-2-zasadnutie-obecneho-zastupitelstva-v-zamutove/"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-129",
+   "sekcia": "zastupitelstva",
+   "priorita": "C",
+   "nazov": "Vojňany – rekonštrukcia detského ihriska v pláne",
+   "obec": "Vojňany",
+   "okres": "Kežmarok",
+   "kraj": "PO",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "obec@vojnany.sk, +421 52 458 3624",
+   "text": "Na ustanovujúcom OZ 23. 11. 2026 starostka medzi plánmi obdobia uviedla kompletnú rekonštrukciu detského ihriska. Ide len o zámer bez sumy a zdroja. Zápisnicu sa nepodarilo stiahnuť, údaje sú z úryvku na webe.",
+   "odporucanie": "Zatiaľ len sledovať rozpočet 2027 a výzvy. Pri vhodnej výzve osloviť starostku.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica z ustanovujúceho OZ 23. 11. 2026",
+     "url": "https://www.vojnany.sk/zverejnovanie/uradna-tabula/zapisnica-z-ustanovujuceho-zasadnutia-obecneho-zastupitelstva-konaneho-23112026-600.html?kshow=2"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-130",
+   "sekcia": "zamery",
+   "priorita": "C",
+   "nazov": "Lenartov – výmena oplotenia OÚ a MŠ",
+   "obec": "Lenartov",
+   "okres": "Bardejov",
+   "kraj": "PO",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "starostka@lenartov.sk, +421 54 470 6059",
+   "text": "Obec v zozname projektov podaných v roku 2026 uvádza žiadosť na MF SR o dotáciu na výmenu oplotenia okolo obecného úradu a MŠ. Dátum podania a výsledok nie sú uvedené. Žiadosť ešte neznamená pridelenie.",
+   "odporucanie": "Overiť, či MF SR dotáciu pridelilo. Ak áno, transparentne poslať cenovú ponuku oplotenia.",
+   "zdroje": [
+    {
+     "nazov": "Lenartov – Projekty",
+     "url": "https://lenartov.sk/samosprava/projekty/"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-131",
+   "sekcia": "rozpocty",
+   "priorita": "B",
+   "nazov": "Mengusovce – športovo-relaxačná zóna 21 000 €",
+   "obec": "Mengusovce",
+   "okres": "Poprad",
+   "kraj": "PO",
+   "suma": "21 000 € prevod z rezervného fondu (rok neoverený)",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "obec@mengusovce.sk, +421 52 775 4961",
+   "text": "Obec zverejnila schválený rozpočet 2027 až 2029. V príjmových finančných operáciách je prevod „Výstavba športovo relaxačná zóna“ 21 000 €, pravdepodobne na rok 2027. PDF sa nepodarilo stiahnuť, rok a obsah položky sú neoverené.",
+   "odporucanie": "Otvoriť schválený rozpočet a overiť rok a obsah položky. Potom zavolať na obecný úrad, čo zóna obsahuje.",
+   "zdroje": [
+    {
+     "nazov": "Schválený rozpočet Mengusovce 2027–2029",
+     "url": "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/schvaleny-rozpocet-obce-megusovce-na-roky-2027-2029-4247.html?kshow=4"
+    },
+    {
+     "nazov": "Výdavková časť 2027 (PDF)",
+     "url": "https://www.mengusovce.sk/e_download.php?file=/data/uredni_deska/obsah4210_2.pdf&original=Schv%C3%A1len%C3%BD%20rozpo%C4%8Det%20vydavkov%C3%A1%20%20%C4%8Das%C5%A5%202027.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-034",
+   "sekcia": "zmeny",
+   "priorita": "C",
+   "nazov": "Skároš – športovo-oddychová zóna už zadaná",
+   "obec": "Skároš",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "192 512,10 € cena ZoD (DPH v CRZ neuvedené)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "Obec uzavrela 25. 6. 2026 zmluvu o dielo č. 29/2026 s PLAYSYSTEM s.r.o. na Vybudovanie športovo-oddychovej zóny v obci Skároš. Cena je 192 512,10 €. Dodatok č. 1 je z 8. 9. 2026. Priorita zmenená z A na C.",
+   "odporucanie": "Len evidencia. Ďalší krok netreba.",
+   "zdroje": [
+    {
+     "nazov": "CRZ – ZoD 29/2026 Skároš",
+     "url": "https://crz.gov.sk/zmluva/12521077/"
+    },
+    {
+     "nazov": "CRZ – Dodatok č. 1",
+     "url": "https://crz.gov.sk/zmluva/12774485/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-016",
+   "sekcia": "zmeny",
+   "priorita": "C",
+   "nazov": "Košice-Lorinčík – viacúčelové ihrisko už zadané",
+   "obec": "Košice-Lorinčík",
+   "okres": "Košice II",
+   "kraj": "KE",
+   "suma": "neoverená (rozpočet v prílohe ZoD)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "MČ uzavrela 29. 4. 2026 zmluvu o dielo na Viacúčelové ihrisko Pod Hájmi so Stavotrend MI s. r. o. Predchádzajúcu ZoD so Sportto s.r.o. z 13. 2. 2026 ukončili dohodou 13. 4. 2026. Podľa zápisnice MZ z 8. 9. 2026 sa už stavia. Priorita zmenená z A na C.",
+   "odporucanie": "Len evidencia. Ďalší krok netreba.",
+   "zdroje": [
+    {
+     "nazov": "ZoD 29. 4. 2026 na webe MČ (PDF)",
+     "url": "https://lorincik.eu/phocadownload/zmluvy/2026/zmluva-2026-04-29-o-dielo-viacucelove-ihrisko-stavotrend.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-074",
+   "sekcia": "skore_signaly",
+   "priorita": "B",
+   "nazov": "Palín – podklady k revitalizácii zelenej zóny ZŠ",
+   "obec": "Palín",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "24 670 € dotácia Envirofond (projekt)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Ing. Štefan Šesták – LONATER (kontakt nezistený)",
+   "text": "Obec zverejnila faktúru č. 265/2026 od Ing. Štefana Šestáka – LONATER za spracovanie podkladov pre projekt Revitalizácia verejne prístupnej zelenej zóny v areáli ZŠ s MŠ. Faktúra je na 20,20 €. Projekt má zmluvu s Envirofondom na 24 670 € z 10/2026. Dodávateľ realizácie zatiaľ nie je známy.",
+   "odporucanie": "Osloviť projektanta LONATER a obec. Zistiť, či projekt obsahuje mobiliár, tabule alebo herné prvky.",
+   "zdroje": [
+    {
+     "nazov": "Palín – zverejnené faktúry",
+     "url": "https://www.obecpalin.eu/zverejnovanie/faktury"
+    }
+   ]
+  },
+  {
+   "id": "",
+   "sekcia": "konkurencia",
+   "priorita": "",
+   "nazov": "Teriakovce – SPORTTO, ihrisko MŠ 15 726 €",
+   "obec": "Teriakovce",
+   "okres": "Prešov",
+   "kraj": "PO",
+   "suma": "15 725,67 € + 3 705,22 € (faktúry)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "V zozname faktúr za september 2026 sú dve faktúry od SPORTTO, s.r.o. (Prešov) z 28. 8. 2026. MŠ detské ihrisko za 15 725,67 € a MŠ pieskovisko za 3 705,22 €. Dodávka je už hotová.",
+   "odporucanie": "Len evidencia konkurencie.",
+   "zdroje": [
+    {
+     "nazov": "Teriakovce – faktúry september 2026 (PDF)",
+     "url": "https://teriakovce.sk/wp-content/uploads/2026/12/SEPTEMBER-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., lehota 9. 12.",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "843 832,91 € PHZ bez DPH",
+   "lehota": "2026-12-09",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk (otázky len cez IS EVO)",
+   "text": "Lehota ponúk je 9. 12. 2026 o 23:59 v IS EVO. Otváranie je 10. 12. o 10:00. Zmluva v CRZ zatiaľ nie je, čo sedí s lehotou.",
+   "odporucanie": "Ak sa ide do súťaže alebo subdodávky mobiliáru, ponuku uzavrieť najneskôr 8. 12. Všetko len cez IS EVO.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-066",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Markušovce – ihrisko Rodinka, možno už zadané",
+   "obec": "Markušovce",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "55 556 € celkové výdavky (dotácia 50 000 €)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "obec@markusovce.sk",
+   "text": "Web obce uvádza celkové výdavky podľa zmluvného rozpočtu 55 556 €. Dotácia MPSVR je 50 000 € a obec dáva 5 556 €. Slovo zmluvný rozpočet naznačuje, že zhotoviteľ už môže byť vybraný. Dodávateľ ani lehota zákazky EVO 568136 sa nepodarilo zistiť.",
+   "odporucanie": "Pozrieť zmluvy obce na digitalnemesto.sk. Ak zmluva nie je, overiť lehotu zákazky 568136 v IS EVO.",
+   "zdroje": [
+    {
+     "nazov": "Markušovce – projekt ihriska",
+     "url": "https://www.markusovce.sk/novinka/144508/n"
+    },
+    {
+     "nazov": "Markušovce – zmluvy",
+     "url": "https://markusovce.digitalnemesto.sk/zverejnovanie/#markusovce/organizacia/obec-markusovce/0/ZML"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-083",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Košice KVP – fontána, ZoD s DAG z 2024?",
+   "obec": "Košice-Sídlisko KVP",
+   "okres": "Košice II",
+   "kraj": "KE",
+   "suma": "2 427 777,60 € ZoD z 2024",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "V CRZ je ZoD č. 104/2024/VaM s DAG SLOVAKIA, a.s. na Revitalizáciu verejného priestoru Fontána KVP za 2 427 777,60 €. V registri je zákazka v ÚVO z 22. 10. 2026. Nie je jasné, či ide o nové obstarávanie alebo už zadanú stavbu.",
+   "odporucanie": "Otvoriť zákazku v ÚVO z 22. 10. 2026 a porovnať s touto ZoD. Ak je stavba zadaná, ponúknuť mobiliár ako subdodávku DAG.",
+   "zdroje": [
+    {
+     "nazov": "CRZ – ZoD 104/2024/VaM (PDF)",
+     "url": "https://www.crz.gov.sk//data/att/5790183.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-044",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Smižany – ihrisko pri KD, NFP od 3/2027",
+   "obec": "Smižany",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "213 679 € NFP; 222 000 € v návrhu rozpočtu 2027",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Podľa Centrálneho registra projektov má obec zmluvu o NFP č. 1585/2026 na 213 679 €. Začiatok projektu je 1. 3. 2027. VO pripravuje MEDIINVEST Consulting. Dodávateľ zatiaľ nie je.",
+   "odporucanie": "Zistiť termín OZ s rozpočtom 2027 a plánovaný termín vyhlásenia VO. Technické listy posielať transparentne pred vyhlásením.",
+   "zdroje": [
+    {
+     "nazov": "CUET – návrh rozpočtu Smižany 2027",
+     "url": "https://cuet.slovensko.sk/en/dokument/b0b7a0af-4421-47f2-8c79-7e7844e37816"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-049",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Stará Voda – dodávateľ ihriska MPSVR 2026",
+   "obec": "Stará Voda",
+   "okres": "Gelnica",
+   "kraj": "KE",
+   "suma": "50 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Dotácia MPSVR 50 000 € je schválená. Zmluva s dodávateľom stále nie je nájdená. Uznesenia OZ zo 16. 10. 2026 ihrisko neriešia. Zdroj dotácie je databáza IPKD, priamy odkaz na ňu nemáme.",
+   "odporucanie": "Zavolať na obecný úrad, či už majú dodávateľa. Ak nie, ponúknuť inkluzívnu zostavu v rozsahu dotácie.",
+   "zdroje": [
+    {
+     "nazov": "CRZ (zmluva s dodávateľom zatiaľ nenájdená)",
+     "url": "https://www.crz.gov.sk/"
+    }
+   ]
+  }
+ ]
+}
