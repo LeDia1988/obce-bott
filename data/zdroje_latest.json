@@ -1,19 +1,109 @@
 {
- "datum": "2026-12-02",
+ "datum": "2026-12-04",
  "obstaravania": [],
- "prepojenia": [],
+ "prepojenia": [
+  {
+   "datum": "3. December 2026",
+   "dodavatel": "Studio 21, s.r.o.",
+   "firma": "Studio 21",
+   "nazov": "Kúpna zmluva 34/2026",
+   "obec": "",
+   "objednavatel": "Obec Kriváň",
+   "okres": "",
+   "relevantne": false,
+   "suma": "3 049,44 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13171151/"
+  }
+ ],
  "prvy_beh": false,
  "vyzvy": [
   {
+   "kategoria": "vláda",
+   "nazov": "Vláda v Čiernych Kľačanoch rozdelila viac ako 6 miliónov eur, podporila okresy Zlaté Moravce a Levice aj regióny naprieč celým Slovenskom",
+   "temy": [],
+   "url": "https://www.vlada.gov.sk/tlacove-spravy/vlada-v-ciernych-klacanoch-rozdelila-viac-ako-6-milionov-eur-podporila-okresy-zlate-moravce-a-levice-aj-regiony-napriec-celym/",
+   "zdroj": "Úrad vlády SR",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "kraj",
+   "nazov": "3. 12. 2026 – Cestovný ruch Zimná výzva 5 pozýva turistov objavovať Prešovský kraj – jubilejný piaty ročník turistickej súťaže prináša 12 súťažných lokalít Krajská organizácia cestovného ruchu Prešov Region pripravila 5. ročník turistickej súťaže Zimná výzva. Jej cieľom je podporiť zimnú návštevnosť",
+   "temy": [],
+   "url": "https://psk.sk/zimna-vyzva-5-pozyva-turistov-objavovat-presovsky-kraj-jubilejny-piaty-rocnik-turistickej-sutaze-prinasa-12-sutaznych-lokalit/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": true
+  },
+  {
    "kategoria": "agregátor",
-   "nazov": "Nová výzva Dotácia na vodu a zeleň pre obce a komunity (2027) Grantový program podporuje dobrovoľnícke projekty, ktoré zadržiavajú a chránia vodu v krajine a mestách, revitalizujú vodné toky, mokrade a zeleň a vytvárajú kvalitné verejné priestory pre komunitný život. Výška dotácie 5 000 € Miera dotá",
+   "nazov": "Nová výzva Grant na podporu infraštruktúry pre prepravu a uskladnenie CO2 (2026) Táto výzva financuje koordinačné projekty, ktoré pomáhajú zainteresovaným stranám implementovať legislatívny rámec EÚ pre prepravu a uskladňovanie CO₂, vrátane analýzy trhových a nákladových štruktúr a preskúmania… Výšk",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-podporu-infrastruktury-pre-prepravu-a-uskladnenie-co2-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na inovatívne technológie pre vlnovú a prílivovú energiu (2026) Táto výzva financuje vývoj, overovanie a demonštráciu inovatívnych vlnových a prílivových energetických systémov, vrátane nových zariadení a pokročilých materiálov, ako aj riešení inštalácie, údržby… Výška dotácie 43 00",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-inovativne-technologie-pre-vlnovu-a-prilivovu-energiu-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na rozvoj obnoviteľnej energie v Afrike (2026) Táto výzva financuje návrh, výstavbu a prevádzku demonštračných lokalít obnoviteľných energetických údolí v Afrike, vrátane miestnych energetických systémov, opatrení na stabilitu siete a prispôsobených hodnotových… Výška dotácie 4 500 ",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-rozvoj-obnovitelnej-energie-v-afrike-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na zlepšenie recyklačných procesov pre batérie (2026) Táto výzva financuje inovačné opatrenia na vývoj a demonštráciu pokročilých technológií recyklácie batérií, vrátane spracovania black mass a optimalizovaných hydro-/pyrometalurgických procesov, s cieľom efektívne získavať… Výška ",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-zlepsenie-recyklacnych-procesov-pre-baterie-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na spolufinancovanie hodnotových reťazcov obnoviteľných palív (2026) Táto výzva spolufinancuje výskumné, demonštračné a projekty zamerané na uplatnenie na trhu s cieľom vybudovať kompletné hodnotové reťazce obnoviteľných palív v celej Európe, vrátane pilotných závodov a transferu te",
    "temy": [
-    "Park / oddych"
+    "Dotácia / výzva"
    ],
-   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-vodu-a-zelen-pre-obce-a-komunity-2027",
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-spolufinancovanie-hodnotovych-retazcov-obnovitelnych-paliv-2026",
    "zdroj": "GrantExpert – prehľad výziev",
    "zhoda_tem": true
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na technológie priameho zachytávania CO2 zo vzduchu (2026) Táto výzva financuje projekty zamerané na rozšírenie technológie priameho záchytu CO2 zo vzduchu (Direct Air Capture) na pilotnú alebo vyššiu úroveň, so zameraním na zlepšenie nákladovej efektívnosti záchytu a vývoj pokročil",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-technologie-priameho-zachytavania-co2-zo-vzduchu-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na nasadenie AI v digitálnom energetickom systéme (2026) Táto výzva financuje rozsiahlu validáciu a škálovanie úsporných, open-source (generatívnych) AI nástrojov pre riadenie siete a trhu v reálnom čase, vrátane prostredí pre vývoj AI a edge/federatívne učenie v rámci digitálneho… ",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-nasadenie-ai-v-digitalnom-energetickom-systeme-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
   }
  ],
- "zmluvy": []
+ "zmluvy": [
+  {
+   "datum": "3. December 2026",
+   "dodavatel": "SLOVANET a.s.",
+   "nazov": "Zmluva o poskytovaní verejne dostupných služieb - Zmluva o poskytovaní verejne dostupných služieb č:ADGPN2611230007 - Ihrisko 436/2026-2710",
+   "obec": "Dubová",
+   "objednavatel": "Obec Dubová",
+   "okres": "Svidník",
+   "projekcia": false,
+   "suma": "0,00 €",
+   "url": "https://www.crz.gov.sk/zmluva/13173281/"
+  }
+ ]
 }

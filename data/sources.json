@@ -945,7 +945,7 @@
  },
  "519405": {
   "base": "https://krive.estranky.sk/",
-  "discovered": "2026-11-27",
+  "discovered": "2026-12-04",
   "pages": [
    "https://krive.estranky.sk/clanky/samosprava/uradna-tabula/",
    "https://krive.estranky.sk/clanky/povinne-zverejnovanie/obecne-zastupitelstvo/",
@@ -954,13 +954,13 @@
    "https://krive.estranky.sk/clanky/oznamy/oznamenie-o-urceni-poctu-poslancov-do-samospravy-obci.html",
    "https://krive.estranky.sk/clanky/povinne-zverejnovanie/faktury/",
    "https://krive.estranky.sk/clanky/povinne-zverejnovanie/zmluvy/",
-   "https://krive.estranky.sk/clanky/oznamy/vyzva-na-uplatnenie-predkupneho-prava-k-akciam-vvs-a.s.html",
    "https://krive.estranky.sk/clanky/samosprava/",
    "https://krive.estranky.sk/clanky/samosprava/samosprava-obce-krive/",
    "https://krive.estranky.sk/clanky/samosprava/obecny-urad/",
    "https://krive.estranky.sk/clanky/samosprava/uradne-hodiny/",
    "https://krive.estranky.sk/clanky/povinne-zverejnovanie/",
    "https://krive.estranky.sk/clanky/povinne-zverejnovanie/vzn/",
+   "https://krive.estranky.sk/clanky/povinne-zverejnovanie/vo--by-a-referenda/",
    "https://krive.estranky.sk/"
   ],
   "status": "ok"
@@ -2721,7 +2721,7 @@
  },
  "520489": {
   "base": "https://obecmichajlov.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecmichajlov.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obecmichajlov.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -3864,7 +3864,7 @@
  },
  "521264": {
   "base": "https://obecbuzica.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecbuzica.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://obecbuzica.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -4184,22 +4184,22 @@
  },
  "521426": {
   "base": "https://hodkovce.eu/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://hodkovce.eu/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://hodkovce.eu/uradna-tabula/",
    "https://hodkovce.eu/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://hodkovce.eu/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/",
-   "https://hodkovce.eu/dokument/zapisnica-a-uznesenia-oz-11-11-2026/",
+   "https://hodkovce.eu/dokument/pozvanka-na-zasadnutie-oz-24/",
    "https://hodkovce.eu/samosprava/obecny-urad/obecne-zastupitelstvo/",
    "https://hodkovce.eu/dokumenty/obecne-zastupitelstvo/",
    "https://hodkovce.eu/dokumenty/obecne-zastupitelstvo/vzn/",
    "https://hodkovce.eu/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
+   "https://hodkovce.eu/mobilny-rozhlas/?message=6b102948edeaab3ea89d3204",
    "https://hodkovce.eu/dokumenty/financie/rozpoctove-opatrenia/",
    "https://hodkovce.eu/dokumenty/financie/rozpocty/",
    "https://hodkovce.eu/dokument/zapisnica-miestnej-volebnej-komisie-o-vysledku-volieb-v-obci-vo-volbach-do-organov-samospravy-obci-konanych-24-10-2026/",
    "https://hodkovce.eu/aktuality/oznam/vyzva-obcanom-zapojte-sa-do-dokumentovania-zivota-v-nasej-obci-%f0%9f%93%b8%f0%9f%8e%a5/",
-   "https://hodkovce.eu/dokument/navrh-rozpoctu-2027/",
    "https://hodkovce.eu/"
   ],
   "status": "ok"
@@ -5258,7 +5258,7 @@
  },
  "522040": {
   "base": "https://obecsvinica.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecsvinica.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obecsvinica.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -5273,7 +5273,7 @@
    "https://obecsvinica.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://obecsvinica.sk/dokumenty/financie/rozpocty/",
    "https://obecsvinica.sk/dokument/navrh-rozpoctu-na-roky-2027-2029/",
-   "https://obecsvinica.sk/dokument/rozhodnutie-o-stavebnom-zamere-2/",
+   "https://obecsvinica.sk/dokumenty/verejne-obstaravanie/nadlimitne-zakazky/",
    "https://obecsvinica.sk/"
   ],
   "status": "ok"
@@ -5586,7 +5586,7 @@
  },
  "522244": {
   "base": "https://obeczlataidka.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obeczlataidka.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://obeczlataidka.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -5594,6 +5594,7 @@
    "https://obeczlataidka.sk/uradna-tabula/",
    "https://obeczlataidka.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://obeczlataidka.sk/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/",
+   "https://obeczlataidka.sk/mobilny-rozhlas/?message=6b112f5108f355df1c2c8308",
    "https://obeczlataidka.sk/samosprava/obecny-urad/obecne-zastupitelstvo/",
    "https://obeczlataidka.sk/dokumenty/obecne-zastupitelstvo/",
    "https://obeczlataidka.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
@@ -5601,7 +5602,6 @@
    "https://obeczlataidka.sk/samosprava/projekty/",
    "https://obeczlataidka.sk/dokumenty/rozne/zamery-predaja-majetku/",
    "https://obeczlataidka.sk/dokumenty/financie/rozpoctove-opatrenia/",
-   "https://obeczlataidka.sk/dokumenty/financie/rozpocty/",
    "https://obeczlataidka.sk/"
   ],
   "status": "ok"
@@ -6710,7 +6710,7 @@
  },
  "522830": {
   "base": "https://obecorechova.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecorechova.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obecorechova.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -6721,8 +6721,8 @@
    "https://obecorechova.sk/dokumenty/obecne-zastupitelstvo/",
    "https://obecorechova.sk/dokumenty/obecne-zastupitelstvo/vzn/",
    "https://obecorechova.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
+   "https://obecorechova.sk/aktuality/pozvanka/oslava-sviatku-svateho-mikulasa/",
    "https://obecorechova.sk/aktuality/pozvanka/obecny-urad-pozyva-vsetkych-obcanov-na-oslavu-mesiaca-ucty-k-starsim/",
-   "https://obecorechova.sk/aktuality/nezaradene/pozvanka-na-oslavu-mdd-2/",
    "https://obecorechova.sk/mobilny-rozhlas/?message=6affeb4e9b1379e1bf20a9c9",
    "https://obecorechova.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://obecorechova.sk/dokumenty/financie/rozpocty/",
@@ -6821,7 +6821,7 @@
  },
  "522902": {
   "base": "https://obecpnl.eu/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecpnl.eu/uradna-tabula/",
    "https://obecpnl.eu/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -6890,7 +6890,7 @@
  },
  "522945": {
   "base": "https://poruba.eu/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://poruba.eu/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://poruba.eu/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -8536,7 +8536,7 @@
  },
  "523950": {
   "base": "https://obecsvabovce.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecsvabovce.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obecsvabovce.sk/uradna-tabula/",
@@ -11216,10 +11216,12 @@
  },
  "525511": {
   "base": "https://zupcany.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
+   "https://zupcany.sk/dokument/navrh-vzn-c-1-2026ktorym-sa-meni-vzn-c-3-2024-o-miestnych-daniach-a-o-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady-na-uzemi-obce-zupcany/",
+   "https://zupcany.sk/dokument/navrh-planu-kontrolnej-cinnosti-hlavneho-kontrolora-obce-zupcany-na-1-polrok-2027/",
    "https://zupcany.sk/uradna-tabula/",
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/",
@@ -11230,8 +11232,6 @@
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/hlavny-kontrolor/",
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://zupcany.sk/dokumenty/obecne-zastupitelstvo/vzn/",
-   "https://zupcany.sk/dokumenty/financie/rozpocty/",
-   "https://zupcany.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://zupcany.sk/"
   ],
   "status": "ok"
@@ -12670,7 +12670,7 @@
  },
  "526568": {
   "base": "https://obechincovce.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obechincovce.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://obechincovce.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -12955,11 +12955,10 @@
  },
  "526703": {
   "base": "https://obechajtovka.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obechajtovka.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obechajtovka.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
-   "https://obechajtovka.sk/dokument/zapisovatel-kom-volby-a-psk-2026/",
    "https://obechajtovka.sk/uradna-tabula/",
    "https://obechajtovka.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://obechajtovka.sk/dokument/program-zasadania-19-3-2026/",
@@ -12969,6 +12968,7 @@
    "https://obechajtovka.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://obechajtovka.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://obechajtovka.sk/dokumenty/financie/rozpocty/",
+   "https://obechajtovka.sk/dokument/navrh-rozpoctu-na-rok-2027-prijmy-a-vydavky/",
    "https://obechajtovka.sk/dokumenty/verejne-obstaravanie/nadlimitne-zakazky/",
    "https://obechajtovka.sk/dokumenty/verejne-obstaravanie/podlimitne-zakazky/",
    "https://obechajtovka.sk/"
@@ -12977,7 +12977,7 @@
  },
  "526711": {
   "base": "https://obechaligovce.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obechaligovce.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://obechaligovce.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -13212,7 +13212,7 @@
  },
  "526835": {
   "base": "https://legnava.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://legnava.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://legnava.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -13325,7 +13325,7 @@
  },
  "526894": {
   "base": "https://matysova.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://matysova.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://matysova.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -13567,12 +13567,10 @@
  },
  "527017": {
   "base": "https://stranany.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
-   "https://stranany.sk/dokument/uznesenia-z-ustanovujuceho-zasadnutia-obecneho-zastupitelstva-obce-stranany-zo-dna-13-11-2026-cislo-1-4-2026/",
-   "https://stranany.sk/dokument/zapisnica-z-ustanovujuceho-zasadnutia-obecneho-zastupitelstva-v-strananoch-konaneho-dna-13-11-2026/",
    "https://stranany.sk/uradna-tabula/",
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/",
@@ -13580,9 +13578,11 @@
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/",
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://stranany.sk/dokumenty/obecne-zastupitelstvo/vzn/",
+   "https://stranany.sk/mobilny-rozhlas/?message=6b09664553a42cec027a3fa4",
    "https://stranany.sk/mobilny-rozhlas/?message=6afd5c9786df6e17e0e356fe",
    "https://stranany.sk/mobilny-rozhlas/?message=6af2e1109c46898dfd559157",
    "https://stranany.sk/dokumenty/financie/rozpoctove-opatrenia/",
+   "https://stranany.sk/dokumenty/financie/rozpocty/",
    "https://stranany.sk/"
   ],
   "status": "ok"
@@ -13720,7 +13720,7 @@
  },
  "527084": {
   "base": "https://vislanka.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://vislanka.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://vislanka.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -15031,7 +15031,7 @@
  },
  "528005": {
   "base": "https://vladica.estranky.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://vladica.estranky.sk/clanky/uradne-oznamy-obce/",
    "https://vladica.estranky.sk/clanky/aktuality.html",
@@ -15085,7 +15085,7 @@
  },
  "528030": {
   "base": "https://vysna-jedlova.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://vysna-jedlova.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://vysna-jedlova.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
@@ -15778,7 +15778,7 @@
  },
  "528412": {
   "base": "https://obeckasov.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obeckasov.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obeckasov.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -17145,7 +17145,7 @@
  },
  "529133": {
   "base": "https://secovskapolianka.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://secovskapolianka.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://secovskapolianka.sk/uradna-tabula/",
@@ -17157,10 +17157,10 @@
    "https://secovskapolianka.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://secovskapolianka.sk/dokumenty/obecne-zastupitelstvo/vzn/",
    "https://secovskapolianka.sk/dokumenty/obecne-zastupitelstvo/vzn-zrusene/",
-   "https://secovskapolianka.sk/dokument/uznesenia-ocz-20-11-2026/",
    "https://secovskapolianka.sk/samosprava/projekty/",
    "https://secovskapolianka.sk/dokumenty/rozne/publicita/",
    "https://secovskapolianka.sk/dokumenty/financie/rozpocty/",
+   "https://secovskapolianka.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://secovskapolianka.sk/"
   ],
   "status": "ok"
@@ -17276,22 +17276,22 @@
  },
  "529192": {
   "base": "https://tovarne.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://tovarne.sk/uradna-tabula/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/",
-   "https://tovarne.sk/dokument/pozvanka-na-2-zasadnutie-oz-24-11-2026/",
-   "https://tovarne.sk/dokument/uznesenie-c-6-1-2026-z-ustanovujuceho-zasadnutia-obce-tovarne-konaneho-dna-17-11-2026/",
-   "https://tovarne.sk/dokument/uznesenie-c-5-1-2026-z-ustanovujuceho-zasadnutia-obce-tovarne-konaneho-dna-17-11-2026/",
-   "https://tovarne.sk/dokument/uznesenie-c-4-1-2026-z-ustanovujuceho-zasadnutia-obce-tovarne-konaneho-dna-17-11-2026/",
    "https://tovarne.sk/samosprava/obecny-urad/obecne-zastupitelstvo/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/smernice/",
    "https://tovarne.sk/dokumenty/obecne-zastupitelstvo/vzn/",
+   "https://tovarne.sk/mobilny-rozhlas/?message=6b0027619b1379e1bf20c269",
+   "https://tovarne.sk/samosprava/projekty/",
+   "https://tovarne.sk/dokumenty/rozne/zamery-predaja-majetku/",
+   "https://tovarne.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://tovarne.sk/"
   ],
   "status": "ok"
@@ -18182,7 +18182,7 @@
  },
  "543527": {
   "base": "https://slatvina.eu/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://slatvina.eu/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://slatvina.eu/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -18640,7 +18640,7 @@
  },
  "543781": {
   "base": "https://www.stankovce.sk/",
-  "discovered": "2026-11-27",
+  "discovered": "2026-12-04",
   "pages": [
    "https://www.stankovce.sk/clanky/uvod/pozvanka-na-ustanovujuce-zasadnutie-obecneho-zastupitelstva-obce-stankovce.html",
    "https://www.stankovce.sk/clanky/obec/zapisnice-a-uznesenia/",
@@ -19204,13 +19204,12 @@
  },
  "544086": {
   "base": "https://obecbenkovce.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://obecbenkovce.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
    "https://obecbenkovce.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://obecbenkovce.sk/uradna-tabula/",
    "https://obecbenkovce.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
-   "https://obecbenkovce.sk/dokument/zoznam-zaregistrovanych-kandidatov-pre-volby-poslancov-do-zastupitelstva-psk/",
    "https://obecbenkovce.sk/samosprava/obecny-urad/obecne-zastupitelstvo/",
    "https://obecbenkovce.sk/dokumenty/obecne-zastupitelstvo/",
    "https://obecbenkovce.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
@@ -19220,6 +19219,7 @@
    "https://obecbenkovce.sk/dokumenty/financie/rozpoctove-opatrenia/",
    "https://obecbenkovce.sk/dokumenty/financie/rozpocty/",
    "https://obecbenkovce.sk/aktuality/projekty/realizacia-projektu-vystavba-autobusovych-zastavok-a-uprava-verejneho-priestranstva-v-obci/",
+   "https://obecbenkovce.sk/aktuality/nezaradene/zamer-prevodu-majetku-obce-z-dovodu-hodneho-osobitneho-zretela/",
    "https://obecbenkovce.sk/"
   ],
   "status": "ok"
@@ -20104,7 +20104,7 @@
  },
  "598119": {
   "base": "https://kosicekavecany.sk/",
-  "discovered": "2026-11-26",
+  "discovered": "2026-12-04",
   "pages": [
    "https://kosicekavecany.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://kosicekavecany.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -20116,10 +20116,10 @@
    "https://kosicekavecany.sk/dokumenty/obecne-zastupitelstvo/vzn/",
    "https://kosicekavecany.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://kosicekavecany.sk/dokumenty/financie/rozpocty/",
+   "https://kosicekavecany.sk/dokument/navrh-rozpoctu-mc-kosice-kavecany-na-r-2027-2029/",
    "https://kosicekavecany.sk/dokumenty/verejne-obstaravanie/nadlimitne-zakazky/",
    "https://kosicekavecany.sk/dokumenty/verejne-obstaravanie/podlimitne-zakazky/",
    "https://kosicekavecany.sk/dokumenty/verejne-obstaravanie/zakazky-s-nizkou-hodnotou-podla-%c2%a7117/",
-   "https://kosicekavecany.sk/dokumenty/povinne-zverejnovanie/faktury/",
    "https://kosicekavecany.sk/"
   ],
   "status": "ok"
@@ -20407,7 +20407,7 @@
  },
  "599883": {
   "base": "https://www.mckvp.sk/",
-  "discovered": "2026-11-27",
+  "discovered": "2026-12-04",
   "pages": [
    "https://www.mckvp.sk/detail/uradna-tabula/pozvanka-na-i.-zasadnutie-miestneho-zastupitelstva---ustanovujuce",
    "https://www.mckvp.sk/kategorie/uradna-tabula",
