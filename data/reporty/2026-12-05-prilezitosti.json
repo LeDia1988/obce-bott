@@ -1,0 +1,111 @@
+{
+ "datum": "2026-12-05",
+ "hlavny_bod": "Súťaž Michalovce Hrádok II. končí 9. 12. 2026 o 23:59 v IS EVO, ponuku treba uzavrieť do 8. 12. Ihrisko MPSVR v Gemerskej Hôrke je pravdepodobne už zadané firme Playsystém.",
+ "vysledok": "0 nových zámerov, 0 nových otvorených zákaziek, 1 podstatná zmena, 0 nových príležitostí A.",
+ "polozky": [
+  {
+   "id": "KE-Z-060",
+   "sekcia": "zmeny",
+   "priorita": "A",
+   "nazov": "Gemerská Hôrka – ihrisko MPSVR možno zadané",
+   "obec": "Gemerská Hôrka",
+   "okres": "Rožňava",
+   "kraj": "KE",
+   "suma": "54 499,23 € cena ZoD, DPH neuvedené",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Obecný úrad, obec@gemerskahorka.eu, +421 58 792 1225",
+   "text": "Obec má dotáciu MPSVR 49 500 € na Ihrisko pre každé dieťa 2026. V CRZ je ZoD 45/2026 s Playsystém servis s. r. o. z 21. 7. 2026. Cena je 54 499,23 €. Suma sedí s dotáciou a spolufinancovaním. Predmet zmluvy sme neoverili.",
+   "odporucanie": "Otvoriť zmluvu v CRZ a pozrieť predmet. Ak je to ihrisko, záznam uzavrieť ako zadaný.",
+   "zdroje": [
+    {
+     "nazov": "CRZ – ZoD 45/2026 Gemerská Hôrka",
+     "url": "https://www.crz.gov.sk/zmluva/12602982/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., lehota 9. 12.",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "843 832,91 € bez DPH, PHZ celej zákazky",
+   "lehota": "2026-12-09",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk (otázky len cez IS EVO)",
+   "text": "Lehota ponúk je 9. 12. 2026 o 23:59 v IS EVO. Otváranie je 10. 12. o 10:00. Mobiliár je v opise predmetu. Zákazka nie je rozdelená na časti.",
+   "odporucanie": "Ak sa ide do ponuky alebo subdodávky mobiliáru, uzavrieť ju do 8. 12. Všetko len cez IS EVO.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-066",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Markušovce – ihrisko Rodinka, zhotoviteľ?",
+   "obec": "Markušovce",
+   "okres": "Spišská Nová Ves",
+   "kraj": "KE",
+   "suma": "55 556 € celý projekt podľa webu obce",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "Obec Markušovce, obec@markusovce.sk, +421 534 498 108",
+   "text": "Zákazka EVO 568136 je aktívna od 30. 10. 2026. Lehota nie je overená. Web obce uvádza zmluvný rozpočet 55 556 €, dodávateľa neuvádza.",
+   "odporucanie": "Overiť v EVO alebo v zmluvách obce, či už je zhotoviteľ.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568136",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568136"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-083",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Košice KVP – fontána, nová súťaž alebo DAG?",
+   "obec": "Košice-Sídlisko KVP",
+   "okres": "Košice II",
+   "kraj": "KE",
+   "suma": "2 427 777,60 € ZoD z 2024",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "V ÚVO je zákazka MČ z 22. 10. 2026 na stavebné práce. V CRZ je ZoD 104/2024/VaM s DAG SLOVAKIA na revitalizáciu Fontány KVP za 2 427 777,60 €. Nie je jasné, či ide o to isté.",
+   "odporucanie": "Porovnať zákazku so ZoD. Ak stavbu robí DAG, ponúknuť mu mobiliár ako subdodávku.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 523154",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/523154"
+    },
+    {
+     "nazov": "ZoD 104/2024/VaM (PDF)",
+     "url": "https://www.crz.gov.sk//data/att/5790183.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-049",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Stará Voda – dodávateľ ihriska MPSVR",
+   "obec": "Stará Voda",
+   "okres": "Gelnica",
+   "kraj": "KE",
+   "suma": "50 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Dotácia MPSVR 50 000 € na rok 2026 je schválená. Zmluva s dodávateľom v uložených zmluvách CRZ nie je. Priamy odkaz nemáme, zdroj je Danielova databáza IPKD.",
+   "odporucanie": "Zavolať na obecný úrad, či už majú dodávateľa.",
+   "zdroje": []
+  }
+ ]
+}
