@@ -1,327 +1,277 @@
 {
- "datum": "2026-12-04",
- "vygenerovane": "2026-12-04T02:12:22",
- "obdobie_od": "2026-12-01",
+ "datum": "2026-12-05",
+ "vygenerovane": "2026-12-05T08:53:56",
+ "obdobie_od": "2026-12-02",
  "prvy_beh": false,
  "strany": 80,
  "dokumenty": 800,
- "nasich": 56,
+ "nasich": 20,
  "chyby": [],
- "fulltext_ihrisko": 48,
- "fulltext_ihriska": 41,
- "fulltext_workout": 1,
- "fulltext_multifunkčné": 14,
- "fulltext_oplotenie": 50,
- "fulltext_mobiliár": 11,
- "fulltext_lavičky": 10,
- "fulltext_zastávka": 26,
- "fulltext_revitalizácia": 21,
- "fulltext_oddychová zóna": 24,
- "fulltext_náučný chodník": 50,
- "fulltext_pumptrack": 4,
+ "fulltext_ihrisko": 29,
+ "fulltext_ihriska": 25,
+ "fulltext_workout": 0,
+ "fulltext_multifunkčné": 9,
+ "fulltext_oplotenie": 46,
+ "fulltext_mobiliár": 10,
+ "fulltext_lavičky": 6,
+ "fulltext_zastávka": 20,
+ "fulltext_revitalizácia": 13,
+ "fulltext_oddychová zóna": 22,
+ "fulltext_náučný chodník": 43,
+ "fulltext_pumptrack": 3,
  "fulltext_stavebný zámer": 50,
  "fulltext_dopadová plocha": 50,
  "nezaradene_ukazka": [
-  "Mesto Štúrovo (OVM)",
-  "Mesto Brezno (OVM)",
-  "Mesto Stupava (OVM)",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Bratislava",
+  "Okresný súd Banská Bystrica",
+  "Okresný súd Trnava",
+  "Okresný súd Dunajská Streda",
+  "Okresný súd Trebišov",
+  "Okresný súd Žilina",
+  "Okresný súd Komárno",
+  "Mestský súd Bratislava IV",
+  "Okresný súd Rimavská Sobota",
+  "Okresný súd Stará Ľubovňa",
+  "Mestský súd Košice",
+  "Okresný súd Michalovce",
+  "Okresný súd Martin",
+  "Okresný súd Galanta",
+  "Okresný súd Spišská Nová Ves",
+  "Krajský súd, Banská Bystrica",
+  "CÚET – Obec Vyšná Olšava(NEDORUČOVAŤ)",
   "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
-  "Mesto Trnava",
-  "Mesto Považská Bystrica (OVM)",
-  "Mesto Zlaté Moravce - Zverejňovanie na CUET",
-  "Ministerstvo dopravy Slovenskej republiky",
-  "Mesto Pezinok (OVM)",
-  "Pamiatkový úrad SR, Bratislava",
-  "Zverejňovanie na CUET - Mesto Skalica",
-  "Mestská časť Bratislava - Ružinov (OVM)",
-  "Hlavné mesto SR Bratislava",
-  "Mesto Partizánske (OVM)",
-  "Mesto Martin (OVM)",
-  "Mesto Dunajská Streda (OVM)",
-  "CÚET – Obec Bušince(NEDORUČOVAŤ)",
-  "Regionálny úrad verejného zdravotníctva Bratislava, hlavné mesto so sídlom v Bratislave",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Lučenec",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Rožňava",
-  "Mesto Nové Zámky (OVM)",
-  "Mesto Levice (OVM)",
-  "Mesto Nitra (OVM)",
-  "Okresný úrad Bratislava"
+  "Okresný súd Trenčín",
+  "Obec Lozorno (OVM)",
+  "Okresný súd Prievidza",
+  "Zverejňovanie na CUET - Obec Dunajská Lužná",
+  "Okresný súd Prešov",
+  "Okresný súd Žiar nad Hronom",
+  "Obec Sučany (OVM)",
+  "Mesto Nováky (OVM)"
  ],
  "rss_en": 0,
  "nalezy": [
   {
    "zdroj": "CUET",
-   "obec": "Rakúsy",
-   "statut": "OBEC",
-   "okres": "Kežmarok",
+   "obec": "Prešov",
+   "statut": "MESTO",
+   "okres": "Prešov",
    "kraj": "Prešovský kraj",
-   "kod": "523798",
-   "institucia_cuet": "Zverejňovanie na CUET - Obec Rakúsy",
+   "kod": "524140",
+   "institucia_cuet": "Mesto Prešov (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Výberove konanie MOaPS",
-   "url": "https://cuet.slovensko.sk/en/dokument/bd476438-a03e-4979-8fe9-7e10ce321503",
+   "title": "Prerušenie distribúcie elektriny",
+   "url": "https://cuet.slovensko.sk/en/dokument/824efd78-b728-4820-83a1-e0675ae39526",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/54b5b67d-3458-4797-830e-a18e5210a91c"
+    "https://cuet.slovensko.sk/en/priloha/uloz/7fee2aeb-7c1b-4cf2-bc66-e464126354df"
    ],
-   "zverejnene": "2026-12-03",
-   "spis": "",
+   "zverejnene": "2026-12-04",
+   "spis": "OVS/185/173600/2026",
    "temy": [
-    "Športovisko",
-    "Park / oddych"
+    "Edukačné tabule"
    ],
-   "typ": [
-    "Návrh VZN / zámer"
-   ],
+   "typ": [],
    "projekcia": false,
    "firmy": [],
    "sumy_eur": [],
-   "ukazky": [
-    "…tretávania sa a spôsobu trávenia voľného času vo večerných hodinách bez prítomnosti zákonných zástupcov v určenej lokalite (napr. cintorín, športoviská, a iné) a pod. poskytovanie komplexných informácii, vzdelávanie a kontrola správania detí v oblasti ochrany zvierat a zabezpečenia welfare zvierat v MRK za úče…",
-    "…movanosti obyvateľov najmä: o ochrane zdravia a zdravotnej prevencie, kontrola dodržiavania poriadku, čistoty a hygieny na uliciach a iných verejných priestranstvách, monitoring a dohľad nad ochranou verejného a súkromného majetku pred poškodzovaním a iným protiprávnym konaním v spolupráci s príslušnými subjektmi (napr. mon…"
-   ]
+   "ukazky": []
   },
   {
    "zdroj": "CUET",
-   "obec": "Jarovnice",
-   "statut": "OBEC",
-   "okres": "Sabinov",
+   "obec": "Prešov",
+   "statut": "MESTO",
+   "okres": "Prešov",
    "kraj": "Prešovský kraj",
-   "kod": "524603",
-   "institucia_cuet": "Zverejňovanie na CÚET - Obec Jarovnice (NEDORUČOVAŤ)",
+   "kod": "524140",
+   "institucia_cuet": "Mesto Prešov (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Rozhodnutie o stavebnom zámere - „FVZ PD Jarovnice“",
-   "url": "https://cuet.slovensko.sk/en/dokument/c9ddf90c-06f7-415b-9d8f-1f70e13d1963",
+   "title": "Prerušenie distribúcie elektriny",
+   "url": "https://cuet.slovensko.sk/en/dokument/df53914d-d5cf-41f8-8bc6-b8562cb1ac71",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/299eb252-aaa7-4add-ad9a-4d25708bc2ac"
+    "https://cuet.slovensko.sk/en/priloha/uloz/a4e05dca-117e-4140-8273-f0ec96ac7c45"
    ],
-   "zverejnene": "2026-12-03",
-   "spis": "",
+   "zverejnene": "2026-12-04",
+   "spis": "OVS/185/173600/2026",
    "temy": [
-    "Zastávka",
-    "Park / oddych"
+    "Edukačné tabule"
    ],
-   "typ": [
-    "Návrh VZN / zámer",
-    "Stavebný zámer / konanie"
-   ],
-   "projekcia": true,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…ch označené štítkami (číslo, typ kábla, odkiaľ – kam, dĺžka). Invertory INV1, INV2, rozvádzače RIDC15+P, R_HRM+P budú osadené na fasáde pod prístreškom budovy p.č. 345/3, k. ú. Jarovnice, batérie budú osadené v elektrorozvodni budovy p.č. 345/3, k. ú. Jarovnice. HRM – hlavné rozpojovacie miesto (stykač KM1) pr…",
-    "…nikáciu je stavebník povinní vopred požiadať správcu komunikácie o súhlas na križovanie, prekopanie alebo pretlačenie komunikácie, či iného verejného priestranstva a vydanie povolenia na zvláštne užívanie komunikácie. 19. V prípade realizácie terénnych úprav, ktorými by sa zmenil vzhľad prostredia alebo odtokové pomery je…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Rákoš",
-   "statut": "OBEC",
-   "okres": "Košice",
-   "kraj": "Košický kraj",
-   "kod": "521906",
-   "institucia_cuet": "Obec Rákoš - Zverejňovanie na CUET",
-   "nejednoznacny_nazov": false,
-   "title": "Rozpočet obce rákoš na roky 2027 - 2029",
-   "url": "https://cuet.slovensko.sk/en/dokument/7c727b56-d417-42a2-86a2-f46338f88580",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/fb5065e7-92f7-471a-9d5e-1ff606dfaf20"
-   ],
-   "zverejnene": "2026-12-03",
-   "spis": "OcÚRák-335/2026-001",
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu"
-   ],
+   "typ": [],
    "projekcia": false,
    "firmy": [],
    "sumy_eur": [],
-   "ukazky": [
-    "…pevok do poisťovní 0,00 287,60 0,00 111 630 Tovary a služby 761,95 1 243,05 3 495,00 111 640 Bežné transfery 0,00 663,83 0,00 111 Transfery spolufinancované s ESF+ = práca na skúšku 0,00 1 819,08 0,00 630 Tovary a služby 0,00 1 546,22 0,00 1BB1 630 Tovary a služby 0,00 272,86 0,00 1BB2 01.1.2 Finančná a rozpočtová …",
-    "…,00 41 Transfer na AČ-MOS - zo ŠR, negatív.dôsledky inf. II., PUPN3 3 608,82 4 012,04 2 656,00 630 3 608,82 4 012,04 2 656,00 111 Transfery spolufinancované z ESF+ = práca na skúšku 0,00 1 819,08 0,00 630 Tovary a služby 0,00 1 546,22 0,00 1BB1 630 Tovary a služby 0,00 272,86 0,00 1BB2 Grant - VSP Stredný Gemer 0,0…"
-   ]
+   "ukazky": []
   },
   {
    "zdroj": "CUET",
-   "obec": "Nová Lesná",
-   "statut": "OBEC",
-   "okres": "Poprad",
+   "obec": "Prešov",
+   "statut": "MESTO",
+   "okres": "Prešov",
    "kraj": "Prešovský kraj",
-   "kod": "523763",
-   "institucia_cuet": "Obec Nová Lesná - Zverejňovanie na CUET",
+   "kod": "524140",
+   "institucia_cuet": "Mesto Prešov (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Záväzné stanovisko - IBV Pieskový vrch – Nová Lesná",
-   "url": "https://cuet.slovensko.sk/en/dokument/684f5f7b-978d-4b91-8e56-77ff5e1258ad",
+   "title": "Prerušenie distribúcie elektriny",
+   "url": "https://cuet.slovensko.sk/en/dokument/96202939-5a65-4650-8585-75d410632052",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/da9df9be-ea7e-4039-80e3-e885f15d6d57"
+    "https://cuet.slovensko.sk/en/priloha/uloz/3359b621-14fc-452e-9443-b4e41a63adca"
    ],
-   "zverejnene": "2026-12-03",
+   "zverejnene": "2026-12-04",
+   "spis": "OVS/185/173600/2026",
+   "temy": [
+    "Edukačné tabule"
+   ],
+   "typ": [],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": []
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Jablonov",
+   "statut": "OBEC",
+   "okres": "Levoča",
+   "kraj": "Prešovský kraj",
+   "kod": "543179",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Jablonov",
+   "nejednoznacny_nazov": false,
+   "title": "OZNÁMENIE o začatí obstarávania územnoplánovacej dokumentácie",
+   "url": "https://cuet.slovensko.sk/en/dokument/c6c31adc-0ee4-4f0a-829b-2d619b605df9",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/3fda4a4d-2f2c-4452-a64a-e26334a900e3",
+    "https://cuet.slovensko.sk/en/priloha/uloz/c11c7c12-bfe8-4ff8-ac01-96678474f8d6"
+   ],
+   "zverejnene": "2026-12-04",
    "spis": "",
    "temy": [
     "Oplotenie",
+    "Park / oddych",
     "Turistická infraštruktúra"
-   ],
-   "typ": [
-    "Návrh VZN / zámer",
-    "Stavebný zámer / konanie"
-   ],
-   "projekcia": true,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…26/026441-0079871/2026-P001 ➢ Rešpektovať vymedzenú plochu miestneho biokoridoru – v tejto ploche nerealizovať žiadnu stavebnú činnosť, ani oplotenie, neumiestňovať technickú infraštruktúru a pod. ➢ Všetky dočasné skládky ornice, výkopového materiálu, resp. stavebného materiálu ako aj parkovanie vozidiel a s…",
-    "…/32. Ukončenie plynovodov bude na hranici pozemkov v skrini ROMZ prípadne dvoj skrini ROMZ s prístupom z verejného priestranstva, v prípade oplotenia pozemku budú skrine ako jeho súčasť. Nový plynovod bude spádovaný do SO 05. Plynovody sa budú odovzdávať a tlakovať ako jeden celok. Ukončenie signalizačného v…",
-    "…iestach priechodov pre chodcov budú obrubníky osadené bezbariérovo. Cyklistická doprava je riešenia podľa platného územného plánu a rozvoja cyklotrás v území. Umiestnenie navrhovanej činnosti rešpektuje súčasné cyklotrasy vedené v jej okolí. Spolu vedú obcou Nová Lesná 3 trasy, ktoré majú cca 8,0 km. Susedst…",
-    "…listická doprava je riešenia podľa platného územného plánu a rozvoja cyklotrás v území. Umiestnenie navrhovanej činnosti rešpektuje súčasné cyklotrasy vedené v jej okolí. Spolu vedú obcou Nová Lesná 3 trasy, ktoré majú cca 8,0 km. Susedstvom stavby (cesta 9 11 OU-PP-OSZP-2026/026441-0079871/2026-P001 III/3080…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Ľubica",
-   "statut": "OBEC",
-   "okres": "Kežmarok",
-   "kraj": "Prešovský kraj",
-   "kod": "523682",
-   "institucia_cuet": "Obec Ľubica (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Stavebne povolenie Csadiova Rekonstrukcia RD",
-   "url": "https://cuet.slovensko.sk/en/dokument/aa96edae-7cdc-4b3b-8423-df9f0ce8fec1",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/10e046bc-9ffd-4b98-aaff-8acf57703baf"
-   ],
-   "zverejnene": "2026-12-03",
-   "spis": "10012/588/2026/JLu",
-   "temy": [
-    "Oplotenie",
-    "Park / oddych"
    ],
    "typ": [
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer",
-    "Stavebný zámer / konanie",
     "Objednávka PD / štúdie"
    ],
    "projekcia": true,
    "firmy": [],
-   "sumy_eur": [
-    150000.0
-   ],
-   "ukazky": [
-    "…588/2026/JLu v zmysle vyhl. č. 364/2012 Z.z. (príloha č. 3, tab. A) do A0, - dažďové vody zviesť na vlastný pozemok, - v prípade realizácie oplotenia toto realizovať až po ohlásení drobnej stavby stavebnému úradu, - v priebehu realizácie prác neznečisťovať verejné komunikácie, - dodržať podmienky stanovené v…",
-    "…ovaný až do regulačno-meracej zostavy, situovanej na fasáde objektu žiadateľa. Regulačno-meracia zostava musí byť otvárateľná a prístupná z verejného priestranstva. Výškové osadenie regulačno-meracej zostavy musí byť vyhotovené tak, aby bola zabezpečená bezproblémová montáž a demontáž HUP, RTP a meradla v zmysle TPP 609 0…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Holčíkovce",
-   "statut": "OBEC",
-   "okres": "Vranov nad Topľou",
-   "kraj": "Prešovský kraj",
-   "kod": "528731",
-   "institucia_cuet": "Zverejňovanie na CUET - Obec Holčíkovce",
-   "nejednoznacny_nazov": false,
-   "title": "Zasadnutie OZ dňa 9.12.2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/244dcf1d-38d7-4e1d-87bd-13256f749b03",
-   "prilohy": [],
-   "zverejnene": "2026-12-03",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…rok 2027 * Rozpočtové opatrenie č. 2/2026 * Dohoda na určenie spoločného školského obvodu pre povinne predprimárne vzdelávané deti * Výzva „Ihrisko pre každé dieťa 2027“ * Poskytnutie NFP v rámci výzvy: „Výstavba a modernizácia miestnych komunikácií v obciach do 1 000 obyvateľov“ – podanie žiadosti a reali…",
-    "…rok 2027 * Rozpočtové opatrenie č. 2/2026 * Dohoda na určenie spoločného školského obvodu pre povinne predprimárne vzdelávané deti * Výzva „Ihrisko pre každé dieťa 2027“ * Poskytnutie NFP v rámci výzvy: „Výstavba a modernizácia miestnych komunikácií v obciach do 1 000 obyvateľov“ – podanie žiadosti a realizácia projektu *…"
+    "…zdroje a VDJ sú nad obcou. Rómska osada je zásobovaná samostatným vodovodným systémom – záchyt nad osadou, ktorý navrhujeme zrekonštruovať. Oplotený vodný zdroj s OP 2° pod obcou slúži pre zásobovanie VDJ pre Spišskú Kapitulu. Je dotovaný aj zdrojmi z Lúčky, ktorých potrubie je vedené pozdĺž cesty. Celoobec…",
+    "…udovaná kategórie MZ 6/40 (red. MZ 8/40) so šírkou vozovky 6,0m. V smere jazdy na obec Lúčky je pozdĺž komunikácie líniový pás zelene medzi oplotením rodinnej zástavby a vozovkou, po pravej strane je koryto Vavrincovho potoka. Pozdĺž komunikácie nie je vybudovaný peší chodník. Na III/018174 nie sú známe údaj…",
+    "… potrebné udržiavať v doterajšom stave, resp. zabezpečiť intenzívnejšie využívanie kvôli primeranému odstraňovaniu biomasy. Aspoň minimálne revitalizačné opatrenia vyžaduje regulovaná časť prítoku Klčovského potoka – oživenie by znamenala výstavba nenáročných prehrádzok z miestneho materiálu kvôli zdržaniu vody …",
+    "…ntraviláne. Osobitnú pozornosť je treba venovať nelegálnym skládkam odpadu. Do tejto oblasti je možné začleniť návrhy na budovanie náučných turistických trás v rámci rozvíjania nestatického cestovného ruchu, turistického a rekreačného využívania krajiny. V žiadnom prípade by však nemali byť na úkor prírodných hodnôt…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Šarišská Poruba",
+   "obec": "Záborské",
    "statut": "OBEC",
    "okres": "Prešov",
    "kraj": "Prešovský kraj",
-   "kod": "525189",
-   "institucia_cuet": "Obec Šarišská Poruba",
+   "kod": "525448",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Záborské",
    "nejednoznacny_nazov": false,
-   "title": "Zverejnenie zámeru predaja pozemkov 732,732/1",
-   "url": "https://cuet.slovensko.sk/en/dokument/15d0c8c0-fc7d-44e1-9869-29a2417fd675",
+   "title": "Návrh viacročného rozpočtu obce Záborské na rok 2027 - 2029 - príjmy",
+   "url": "https://cuet.slovensko.sk/en/dokument/528028d9-f48f-407a-9c1b-1d19cd396fd3",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/ef2f905d-7c82-40b0-8604-ef3ac277b8c8"
+    "https://cuet.slovensko.sk/en/priloha/uloz/e2252705-93e4-4e9d-9276-23f30b8a5879"
    ],
-   "zverejnene": "2026-12-03",
+   "zverejnene": "2026-12-04",
    "spis": "",
    "temy": [
-    "Dotácia / výzva"
+    "Park / oddych"
    ],
    "typ": [
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…ensko.sk are not legally binding. Provider and webmaster of the portal is Národná agentúra pre sieťové a elektronické služby . [príloha] ba Spolufinancovaný k ÚRAD VLÁDY Európskou úniou 1 SLOVENSKO SLOVENSKEJ REPUBLIKY Národný projekt „Asistencia obciam s prítomnosť ou marginalizovaných rómskych komunít pri usporia…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Štrba",
-   "statut": "OBEC",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "523933",
-   "institucia_cuet": "Obec Štrba (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Pozvánka na OZ - 9. 12. 2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/15474ef8-90ad-44ee-9c22-7b6bba5c2287",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/c345b106-ea1f-4732-a7f1-41f619cc8ee7"
-   ],
-   "zverejnene": "2026-12-03",
-   "spis": "/7639/2026-LLe",
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "projekcia": false,
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…ie obce Štrba č. 5/2022 o miestnych daniach a miestnom poplatku za komunálny odpad a drobné stavebné odpady v znení neskorších predpisov 7. Žiadosti o poskytnutie dotácií z rozpočtu obce Štrba pre občianske združenia na verejnoprospešné účely pre rok 2027 8. Návrh Programového rozpočtu obce Štrba na rok 2027 s výhľadom n…"
+    "…000 280 000 280 000 300 Granty a transfery 371 000 333 000 333 000 BEŽNÉ PRíJMY 1 402 100 1 310 700 1 300 700 322 001 Granty Polder 400 000 Revitalizácia zelene 120 000 300 Granty 520 000 0 0 KAPITÁLOVÉ PRíJMY 520 000 0 0 453 000 Prostriedky z predchádzajúceho roka 200 000 453 000 Enviromentálny fond (Energ. zho…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Rákoš",
+   "obec": "Záborské",
    "statut": "OBEC",
-   "okres": "Košice",
-   "kraj": "Košický kraj",
-   "kod": "521906",
-   "institucia_cuet": "Obec Rákoš - Zverejňovanie na CUET",
+   "okres": "Prešov",
+   "kraj": "Prešovský kraj",
+   "kod": "525448",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Záborské",
    "nejednoznacny_nazov": false,
-   "title": "VZN 1/2026 Všeobecne záväzné nariadenie č. 1/2026 o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady",
-   "url": "https://cuet.slovensko.sk/en/dokument/aa1a6ed4-ac7a-4da8-acd0-119a5505d2a9",
+   "title": "Návrh viacročného rozpočtu obce Záborské na rok 2027 - 2029 - výdavky",
+   "url": "https://cuet.slovensko.sk/en/dokument/662eb6bb-dbd6-4a1f-b310-3c5c98d44dbd",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/48ffb23b-7133-432b-a594-1fd1e247212f"
+    "https://cuet.slovensko.sk/en/priloha/uloz/363343b6-8614-42ad-8d87-9ced0f7a43ff"
    ],
-   "zverejnene": "2026-12-03",
-   "spis": "OcÚRák-336/2026-001",
+   "zverejnene": "2026-12-04",
+   "spis": "",
+   "temy": [
+    "Park / oddych"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…Staroba 93 700 93 200 92 700 BEŽNÉ VÝDAVKY 1 258 962 1 268 196 1 258 196 04.5.1 717002 Miestne komunikácie a chodníky 200 000 06.2.0 717001 Revitalizácia zelene 115 000 06.2.0 717 002 Energetické zhodnotenie budovy OcU 497 100 06.2.0 717002 Polder 400 000 08.4.0 717001 Kaplnka 20 000 KAPITÁLOVÉ VÝDAVKY 1 232 100…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Vranov Nad Topľou",
+   "statut": "MESTO",
+   "okres": "Vranov nad Topľou",
+   "kraj": "Prešovský kraj",
+   "kod": "544051",
+   "institucia_cuet": "Mesto Vranov nad Topľou (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Vyhláška 1162/2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/35d7f139-5417-49a8-a30b-923034d29013",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/adc3bac7-bfca-4e77-9e56-cbdfa24e3e08"
+   ],
+   "zverejnene": "2026-12-04",
+   "spis": "",
+   "temy": [
+    "Oplotenie",
+    "Park / oddych"
+   ],
+   "typ": [
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…x50 mrn2, v úseku pod miestnou komunikáciou bude kábel uložený v chráničke typu HDPE s priemerom 90 mm. Trasa kábla povedie popred betónový plot areálu. RIS bude umiestnená na začiatku radu parkovacích miest, v polohe s dobrým prístupom pre údržbu a obsluhu, pričom je zabezpečené, že nebude brániť vjazd…",
+    "…ezpečené pred vstupom cudzích osôb na miesta, kde môže dôjsť k ohrozeniu života alebo zdravia ľudí, a to prípadne aj úplným ohradením alebo oplotením, ● byť označené ako stavenisko s uvedením základných údajov o stavbe a účastníkoch výstavby, ● mať zriadený vjazd a výjazd z verejnej komunikácie alebo z účelo…",
+    "…správcov a zabezpečiť ich ochranu v súlade s STN 73 6005 – Priestorová úprava technického vybavenia. 9. Skladovanie stavebného materiálu na verejných priestranstvách je možné len so súhlasom Mesta Vranov nad Topľou. Zakazuje sa skladovanie stavebného materiálu na komunikácii. 10. Pri vjazde na stavenisko a výjazde z neho, a…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Doľany",
+   "statut": "OBEC",
+   "okres": "Levoča",
+   "kraj": "Prešovský kraj",
+   "kod": "526461",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Doľany",
+   "nejednoznacny_nazov": false,
+   "title": "VZN č. 3/2026 o miestnom poplatku za komunálne odpady a drobné stavebné odpady",
+   "url": "https://cuet.slovensko.sk/en/dokument/499705f3-3587-46e7-8388-7c632afa0428",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/af508679-7db7-4686-954d-a3ffd3c1fa13"
+   ],
+   "zverejnene": "2026-12-04",
+   "spis": "",
    "temy": [
     "Park / oddych"
    ],
@@ -333,8 +283,42 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…tastrálnom území Rákoš“. 2. Obec Rákoš na svojom území ukladá tieto miestne dane: a) daň z nehnuteľností, b) daň za psa, c) daň za užívanie verejného priestranstva, d) daň za predajné automaty, e) daň za nevýherné hracie prístroje. 3. Obec Rákoš na svojom území ukladá miestny poplatok za komunálne odpady a drobné stavebné…",
-    "…ške 8,00 € za jedného psa a kalendárny rok. Sadzba dane platí za každého ďalšieho psa u toho istého daňovníka. Článok VIII. DAŇ ZA UŽÍVANIE VEREJNÉHO PRIESTRANSTVA 1. Verejným priestranstvom na účely tohto VZN sú verejnosti prístupné pozemky vo vlastníctve obce Rákoš. Verejným priestranstvom na účely tohto VZN nie sú poze…"
+    "…ach a v mieste podnikania fyzickej osoby podnikateľa/právnickej osoby a priemerné množstvo komunálnych odpadov na poplatníka vzniknutých na verejných priestranstvách obce. Ak zbernú nádobu užíva viac poplatníkov, ktorí nemajú určeného zástupcu, obec vyrubí preddavok každému z nich do výšky jeho podielu na preddavku z celkov…",
+    "…ho komunálneho odpadu vrátane obsluhy zberných nádob, náklady na jeho zhodnotenie alebo zneškodnenie, náklady na odpad zo zberných nádob na verejných priestranstvách, náklady na biologicky rozložiteľný komunálny odpad, objemný odpad a zložky komunálneho odpadu, na ktoré sa nevzťahuje rozšírená zodpovednosť výrobcov. Zahrnú …"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Vranov Nad Topľou",
+   "statut": "MESTO",
+   "okres": "Vranov nad Topľou",
+   "kraj": "Prešovský kraj",
+   "kod": "544051",
+   "institucia_cuet": "Mesto Vranov nad Topľou (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Vyhláška 1062/2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/9ae2b0ce-a73f-47be-8841-d85bc746dc5a",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/8d7bce6d-6261-43b7-a220-23ff1a879d10"
+   ],
+   "zverejnene": "2026-12-04",
+   "spis": "",
+   "temy": [
+    "Oplotenie",
+    "Park / oddych"
+   ],
+   "typ": [
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…x50 mrn2, v úseku pod miestnou komunikáciou bude kábel uložený v chráničke typu HDPE s priemerom 90 mm. Trasa kábla povedie popred betónový plot areálu. RIS bude umiestnená na začiatku radu parkovacích miest, v polohe s dobrým prístupom pre údržbu a obsluhu, pričom je zabezpečené, že nebude brániť vjazd…",
+    "…ezpečené pred vstupom cudzích osôb na miesta, kde môže dôjsť k ohrozeniu života alebo zdravia ľudí, a to prípadne aj úplným ohradením alebo oplotením, ● byť označené ako stavenisko s uvedením základných údajov o stavbe a účastníkoch výstavby, ● mať zriadený vjazd a výjazd z verejnej komunikácie alebo z účelo…",
+    "…správcov a zabezpečiť ich ochranu v súlade s STN 73 6005 – Priestorová úprava technického vybavenia. 9. Skladovanie stavebného materiálu na verejných priestranstvách je možné len so súhlasom Mesta Vranov nad Topľou. Zakazuje sa skladovanie stavebného materiálu na komunikácii. 10. Pri vjazde na stavenisko a výjazde z neho, a…"
    ]
   }
  ]

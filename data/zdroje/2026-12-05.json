@@ -1,0 +1,27 @@
+{
+ "datum": "2026-12-05",
+ "obstaravania": [],
+ "prepojenia": [],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "MIRRI odmieta účelové útoky Slovensko.Digital. Odbornosť rady sa ukáže na výsledkoch",
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "url": "https://mirri.gov.sk/aktuality/digitalna-agenda/mirri-odmieta-ucelove-utoky-slovensko-digital-odbornost-rady-sa-ukaze-na-vysledkoch/",
+   "zdroj": "MIRRI – regionálny rozvoj",
+   "zhoda_tem": true
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na pokročilé výrobné technológie fotovoltiky (2026) Táto výzva financuje inovačné opatrenia zamerané na vývoj vysokoúčinných solárnych článkov a modulov a demonštráciu automatizovaných výrobných liniek pripravených na multi‑MWp, vrátane digitalizovaného a bezchybného v… Výška dotáci",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-pokrocile-vyrobne-technologie-fotovoltiky-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": []
+}
