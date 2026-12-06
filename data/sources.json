@@ -12607,8 +12607,12 @@
   "status": "ok"
  },
  "526525": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.harakovce.sk/",
+  "discovered": "2026-12-06",
+  "pages": [
+   "https://www.harakovce.sk/"
+  ],
+  "status": "ok"
  },
  "526533": {
   "base": "https://www.harichovce.sk/",
@@ -20482,8 +20486,26 @@
   "status": "ok"
  },
  "VUC-KSK": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.kosickazupa.sk",
+  "discovered": "2026-12-06",
+  "pages": [
+   "https://www.kosickazupa.sk/uradna-tabula/projekty/projekty-a-zamery-rok-2024",
+   "https://www.kosickazupa.sk/uradna-tabula/projekty",
+   "https://www.kosickazupa.sk/uradna-tabula/financie/rozpocet",
+   "https://www.kosickazupa.sk/uradna-tabula/projekty/po-2021-2027",
+   "https://www.kosickazupa.sk/uradna-tabula/projekty/po-2014-2020",
+   "https://www.kosickazupa.sk/uradna-tabula/projekty/po-2007-2013",
+   "https://www.kosickazupa.sk/uradna-tabula/projekty/ukoncene-projekty-rok-2023",
+   "https://www.kosickazupa.sk/uradna-tabula/projekty/tabacka",
+   "https://www.kosickazupa.sk/uradna-tabula/rozvoj-regionu",
+   "https://www.kosickazupa.sk/uradna-tabula/povinne-informacie/dotacie",
+   "https://www.kosickazupa.sk/uradna-tabula/povinne-informacie/verejne-obstaravanie",
+   "https://www.kosickazupa.sk/uradna-tabula/povinne-informacie/objednavky",
+   "https://www.kosickazupa.sk/uradna-tabula/povinne-informacie/zmluvy",
+   "https://www.kosickazupa.sk/uradna-tabula/povinne-informacie/faktury",
+   "https://www.kosickazupa.sk"
+  ],
+  "status": "ok"
  },
  "VUC-PSK": {
   "base": "https://psk.sk/",
