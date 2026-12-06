@@ -1,0 +1,50 @@
+[
+ {
+  "who": "Obec Nižný Mirošov (Anna Hrešková, starostka, +421 907 977 496)",
+  "task": "Zavolať starostke a transparentne ponúknuť technický opis, situáciu a položkový rozpočet inkluzívneho ihriska k žiadosti MPSVR 2027.",
+  "deal": "PO-Z-132, uzn. OZ č. 10/2026 z 18. 11. 2026: obec hľadá odborného dodávateľa podkladov, spolufinancovanie min. 10 %.",
+  "typ": "Zavolať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Odorín (Ing. Mária Goduľová, starostka, +421 917 109 728)",
+  "task": "Pred OZ zavolať starostke a ponúknuť technický list a orientačný rozpočet detského ihriska pri škole k žiadosti MPSVR.",
+  "deal": "KE-Z-164, OZ 10. 12. 2026 bod 7: žiadosť o dotáciu a spoluúčasť na detské ihrisko v areáli školy.",
+  "typ": "Zavolať",
+  "term": "2026-12-09",
+  "druh": "uloha"
+ },
+ {
+  "who": "AKRA STUDIO s.r.o., Prešov (projektant)",
+  "task": "Transparentne poslať projektantovi technické listy prvkov, povrchov a oplotenia pre PD multifunkčného ihriska Bretejovce.",
+  "deal": "PO-Z-043, uzn. OZ Bretejovce č. 15/2026 z 26. 11. 2026: PD multifunkčného ihriska za 2 500 €.",
+  "typ": "Poslať",
+  "term": "",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Slovenská Kajňa (Mgr. Marek Kačmár, starosta)",
+  "task": "Overiť v CRZ alebo na webe obce, či workout a detské ihrisko MPSVR 2026 už má zmluvu o dielo.",
+  "deal": "PO-Z-133, dotácia MPSVR 40 400 € + spoluúčasť 4 489 €, dodávateľ nezistený.",
+  "typ": "Iné",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Betlanovce (obecný úrad, +421 53 449 0215)",
+  "task": "Zistiť, aké športovisko je za položkou 26 500 € v rozpočte 2027 a či má dodávateľa.",
+  "deal": "KE-Z-163, rozpočet 2027 schválený OZ 1. 12. 2026 (uzn. 25/12/2026).",
+  "typ": "Zavolať",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ },
+ {
+  "who": "Mesto Sabinov (msu@sabinov.sk, +421 51 4880 422)",
+  "task": "Po MsZ overiť, či schválilo žiadosť o NFP na náučný chodník zbojníka Džandžura a z akej výzvy.",
+  "deal": "PO-Z-134, pozvánka na 2. zasadnutie MsZ zo 4. 12. 2026; náučné tabule a mobiliár.",
+  "typ": "Iné",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ }
+]
