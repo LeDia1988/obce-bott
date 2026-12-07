@@ -75,7 +75,7 @@
  },
  "513857": {
   "base": "https://www.budahaza.eu/",
-  "discovered": "2026-11-30",
+  "discovered": "2026-12-07",
   "pages": [
    "https://www.budahaza.eu/samosprava/",
    "https://www.budahaza.eu/novinky/",
@@ -206,7 +206,7 @@
  },
  "518590": {
   "base": "https://www.obeclubotice.sk/",
-  "discovered": "2026-11-30",
+  "discovered": "2026-12-07",
   "pages": [
    "https://www.obeclubotice.sk/zverejnovanie/1684/uradna-tabula",
    "https://www.obeclubotice.sk/novinky/17231/zasadnutia-obecneho-zastupitelstva",
@@ -218,10 +218,10 @@
    "https://www.obeclubotice.sk/29733/projekty-v-obci",
    "https://www.obeclubotice.sk/16379/investicie",
    "https://www.obeclubotice.sk/novinky/16339/aktuality",
+   "https://www.obeclubotice.sk/novinka/144592/oznam-kniznica",
    "https://www.obeclubotice.sk/novinka/144539/e-faktura-od-1-januara-2027",
    "https://www.obeclubotice.sk/novinka/143335/slovenska-posta-oznamenie-trvalej-zmeny-hodin-pre-verejnost-od-1112026",
    "https://www.obeclubotice.sk/novinka/142317/elektronicka-fakturacia-zakladne-informacie",
-   "https://www.obeclubotice.sk/novinka/140333/zoznam-zaregistrovanych-kandidatov-pre-volby-predsedu-a-poslancov-psk-24102026",
    "https://www.obeclubotice.sk/"
   ],
   "status": "ok"
@@ -1981,7 +1981,7 @@
  },
  "520004": {
   "base": "https://www.humenne.sk/",
-  "discovered": "2026-11-30",
+  "discovered": "2026-12-07",
   "pages": [
    "https://www.humenne.sk/forward.php?adr=aHR0cHM6Ly9lZ292Lmh1bWVubmUuc2svZGVmYXVsdC5hc3B4P05hdmlnYXRpb25TdGF0ZT02MTA6MDo=&page=s03&go1=7&go2=1369",
    "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/Komisie-MsZ/Register-dotacii-schvalenych-komisiami-MsZ/",
@@ -1991,12 +1991,12 @@
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/eFaktura-od-1-januara-2027-Zistite-koho-sa-tyka-a-ako-sa-pripravit/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/",
    "https://www.humenne.sk/Podnikatel/Zamer-mesta-Humenne/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/HUMENSKE-VIANOCNE-TRHY-2026-Jedlicka-svieti-punc-vyzbieral-511-55-eur/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/HUMENSKE-VIANOCNE-TRHY-2026-Primatorsky-punc-hrial/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Date-si-vianocny-punc-Styri-DREVENE-STANKY-na-3-MIESTACH/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Humenne-je-pod-snehom-sypace-a-pluhy-na-cestach-AKTUALIZOVANE/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/TENISOVA-OBNOVA-Uz-aj-treningova-stena/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Oslobodenie-mesta-Humenne-82-vyrocie/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/29-HUMENSKE-VIANOCNE-TRHY-uzavru-casti-ulic-Mierova-a-Gorkeho/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/VYLUKA-Hanusovce-n-Top-Lipniky-na-trati-Humenne-Presov-spat-25-11/",
    "https://www.humenne.sk/"
   ],
   "status": "ok"
@@ -20509,14 +20509,14 @@
  },
  "VUC-PSK": {
   "base": "https://psk.sk/",
-  "discovered": "2026-11-30",
+  "discovered": "2026-12-07",
   "pages": [
    "https://psk.sk/samostatny-odborny-referent-ka-oddelenia-investicii-odbor-majetku-investicii-uradu-psk/",
-   "https://psk.sk/nadacia-psk-podava-pomocnu-ruku-charite-na-vystavbu-noveho-utulku-v-presove-darovala-150-tisic-eur/",
-   "https://psk.sk/navrh-vzn-psk-c-xxx-2026-o-poskytovani-dotacii-z-vlastnych-prijmov-presovskeho-samospravneho-kraja/",
-   "https://psk.sk/samostatny-odborny-referent-ka-strategicky-rozvoj-oddelenie-uzemneho-planovania-zivotneho-prostredia/",
    "https://psk.sk/domov/samosprava/",
    "https://psk.sk/domov/aktuality",
+   "https://psk.sk/zimna-vyzva-5-pozyva-turistov-objavovat-presovsky-kraj-jubilejny-piaty-rocnik-turistickej-sutaze-prinasa-12-sutaznych-lokalit/",
+   "https://psk.sk/webove-sidlo-psk-je-druhe-najlepsie-na-slovensku/",
+   "https://psk.sk/generalny-riaditel-ka-spravy-udrzby-ciest-psk-01122026/",
    "https://psk.sk/"
   ],
   "status": "ok"
