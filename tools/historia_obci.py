@@ -15,7 +15,7 @@ ROOT = os.path.dirname(DATA)
 MOJE = {"Košice I", "Košice II", "Košice III", "Košice IV", "Košice-okolie", "Michalovce", "Sobrance", "Trebišov",
         "Stropkov", "Medzilaborce", "Humenné", "Snina", "Vranov nad Topľou"}
 TODAY = datetime.date.today()
-OD_ROK = TODAY.year - 2 if TODAY.month < 12 else TODAY.year - 1   # posledné 3 roky vrátane bežného
+OD_ROK = TODAY.year - 2   # posledné 3 roky vrátane bežného
 LIMIT = os.environ.get("HISTORIA_LIMIT")   # na test: menej strán
 
 extra = set()
@@ -106,7 +106,7 @@ for skr, meno in GRANTORI:
                 druha = z["dodavatel"] if norm(meno)[:20] in norm(z["objednavatel"]) else z["objednavatel"]
                 o = match_obec(druha)
                 n = norm(z["nazov"])
-                if not o or SKIP_GRANT.search(n):
+                if not o or SKIP_GRANT.search(n) or re.match(r"\W*dodatok", n):   # dodatky by zdvojili sumy
                     continue
                 add(o, {"z": skr, "t": "dotácia", "k": kat(z["nazov"]), "n": z["nazov"][:180], "s": suma(z["suma"]),
                         "d": z["datum"], "r": rok(z["datum"]), "u": z["url"]})
@@ -127,7 +127,7 @@ for q in Q:
             if not o:
                 o = match_obec(z["dodavatel"])
                 firma = z["objednavatel"]
-            if not o:
+            if not o or re.match(r"\W*dodatok", norm(z["nazov"])):
                 continue
             grant = next((s for (s, m), g in zip(GRANTORI, GRANT_NAMES) if g in norm(firma)), "")
             add(o, {"z": grant or "CRZ", "t": "dotácia" if grant else "zmluva", "k": kat(z["nazov"]) or "ihrisko",
