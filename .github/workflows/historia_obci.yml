@@ -1,0 +1,27 @@
+name: História obcí (týždenne)
+on:
+  schedule:
+    - cron: "17 2 * * 0"   # nedeľa ráno
+  workflow_dispatch:
+    inputs:
+      limit: { description: "Max strán na dopyt (prázdne = všetko)", default: "" }
+permissions:
+  contents: write
+concurrency: obce-bot
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests beautifulsoup4 lxml
+      - run: python tools/historia_obci.py
+        env: { HISTORIA_LIMIT: "${{ github.event.inputs.limit }}" }
+      - run: |
+          git config user.name "obce-bot"
+          git config user.email "obce-bot@users.noreply.github.com"
+          git add data/historia_obci.json
+          git commit -m "História obcí $(date +%F)" || echo "bez zmien"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && break; sleep 5; done
