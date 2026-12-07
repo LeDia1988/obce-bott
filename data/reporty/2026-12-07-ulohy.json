@@ -1,0 +1,34 @@
+[
+ {
+  "who": "Obec Nová Polhora (obecný úrad, info@novapolhora.sk, +421 55 695 8348)",
+  "task": "Zavolať na obec, či sú outdoor fitness prvky z dotácie 2026 kúpené, a ponúknuť zostavu s dodaním do konca roka.",
+  "deal": "KE-Z-118, OZ 4. 11. a 24. 11. 2026 (uzn. 98/2026): dotácia na fitness prvky, suma nezistená.",
+  "typ": "Zavolať",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Bánovce nad Ondavou (obecný úrad, +421 56 649 5311)",
+  "task": "Overiť v ÚVO stav zákazky na multifunkčné ihrisko a obci ponúknuť riešenie oplotenia ihriska.",
+  "deal": "KE-Z-090, ÚVO 553509 z 28. 10. 2026, uzn. OZ 171 zo 16. 11. 2026 (oplotenie futbalového a MF ihriska).",
+  "typ": "Iné",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Ždaňa (obecný úrad, info@zdana.sk, +421 55 698 0021)",
+  "task": "Zavolať starostovi a zistiť termín súťaže na modernizáciu športového areálu ZŠ.",
+  "deal": "KE-Z-033, návrh rozpočtu 2027: 200 910 € na areál ZŠ (EÚ, ŠR, RF), schvaľovanie v decembri.",
+  "typ": "Zavolať",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Kysak (obecný úrad)",
+  "task": "Zistiť výšku príspevku FnPŠ a termín súťaže na multifunkčné ihrisko.",
+  "deal": "KE-Z-125, zmluva o príspevku FnPŠ (FNPS-2025/001) na OZ 12. 11. 2026, dodávateľ nezistený.",
+  "typ": "Zavolať",
+  "term": "2026-12-07",
+  "druh": "preverit"
+ }
+]
