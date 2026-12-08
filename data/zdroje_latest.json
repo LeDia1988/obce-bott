@@ -1,19 +1,114 @@
 {
- "datum": "2026-12-07",
- "obstaravania": [
+ "datum": "2026-12-08",
+ "obstaravania": [],
+ "prepojenia": [
   {
-   "datum": "2026-12-07",
-   "nazov": "Slovensko – Kontajnery a nádoby na odpad a odpadky – Dobšiná – zavedenie systému množstvového zberu",
-   "obec": "Dobšiná",
-   "obstaravatel": "Mesto Dobšiná",
-   "okres": "Rožňava",
-   "projekcia": false,
-   "url": "https://ted.europa.eu/sk/notice/-/detail/849962-2026",
-   "zdroj": "TED (EÚ)"
+   "datum": "8. December 2026",
+   "dodavatel": "ENJOY THE RIDE",
+   "firma": "ENJOY THE RIDE",
+   "nazov": "Zmluva o príspevku na projekt podpory športu č. Z-2025/002-113 FNPŠ-Z-2025/002-113",
+   "obec": "",
+   "objednavatel": "Fond na podporu športu",
+   "okres": "",
+   "relevantne": false,
+   "suma": "942 424,58 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13186077/"
+  },
+  {
+   "datum": "7. December 2026",
+   "dodavatel": "FUN & PLAY s. r. o.",
+   "firma": "Fun&Play",
+   "nazov": "Darovacia zmluva 00DZ",
+   "obec": "Zubné",
+   "objednavatel": "Obec Zubné",
+   "okres": "Humenné",
+   "relevantne": false,
+   "suma": "2 000,00 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13181671/"
   }
  ],
- "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [],
- "zmluvy": []
+ "vyzvy": [
+  {
+   "kategoria": "kraj",
+   "nazov": "7. 12. 2026 – Región Cyklisti sa vďaka integrovaným územným investíciám PSK dočkajú novej cyklotrasy v Slovenskej Vsi Rozvoj cyklodopravy v Prešovskom kraji napreduje aj vďaka integrovaným územným investíciám. Župné eurofondy vo výške 28 miliónov eur prinesú do územia 26 nových cyklistických projekt",
+   "temy": [
+    "Turistická infraštruktúra"
+   ],
+   "url": "https://psk.sk/cyklisti-sa-vdaka-integrovanym-uzemnym-investiciam-psk-dockaju-novej-cyklotrasy-v-slovenskej-vsi/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": true
+  },
+  {
+   "kategoria": "kraj",
+   "nazov": "7. 12. 2026 – Zdravotníctvo PSK v spolupráci s Mladými lekármi rozbehol program vzdelávania vedúcich sestier",
+   "temy": [],
+   "url": "https://psk.sk/psk-v-spolupraci-s-mladymi-lekarmi-rozbehol-program-vzdelavania-veducich-sestier/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "nadácia",
+   "nazov": "Rok 2026 v Nadácii Ekopolis – Za každým výsledkom sú ľudia",
+   "temy": [],
+   "url": "https://ekopolis.sk/2026/rok-2026-v-nadacii-ekopolis-za-kazdym-vysledkom-su-ludia/",
+   "zdroj": "Nadácia Ekopolis",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na podporu verejného zapojenia do výskumu a vedeckej gramotnosti v celej Európe (2026) Financovanie pre projekty, ktoré zapájajú občanov – najmä mládež – do výskumu a inovácií. Oprávnené aktivity zahŕňajú participatívne vedecké projekty zamerané na spoločenské výzvy a celoeurópske p",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-podporu-verejneho-zapojenia-do-vyskumu-a-vedeckej-gramotnosti-v-celej-europe-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Podpora inštitucionálnych politík otvoreného prístupu a zachovania autorských práv v výskumných organizáciách (2027) Táto výzva financuje siete výskumných organizácií na vypracovanie a zosúladenie politík otvoreného prístupu a zachovania práv. Môžete financovať aktivity, ako je vytváranie",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/podpora-institucionalnych-politik-otvoreneho-pristupu-a-zachovania-autorskych-prav-v-vyskumnych-organizaciach-2027",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Posilnenie nezávislých európskych poznatkov o čínskom systéme vedy, techniky a inovácií (2026) Táto výzva financuje výskumné projekty zamerané na budovanie komplexného rámca poznatkov o systéme vedy, techniky a inovácií v Číne a na vývoj inovatívnych interdisciplinárnych metód na posúdeni",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/posilnenie-nezavislych-europskych-poznatkov-o-cinskom-systeme-vedy-techniky-a-inovacii-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Podpora zapojenia občanov do vedy v európskych mestách (2026) Grant podporuje mestá a ich partnerov v rámci ročného programu „Science comes to town 2029“, vrátane organizácie vedeckých festivalov, súťaží EUCYS a EU TalentOn a participatívnych aktivít, ktoré prepájajú občanov so súčasným v",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/podpora-zapojenia-obcanov-do-vedy-v-europskych-mestach-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na podporu kariéry mladých výskumníkov (2026) Táto výzva podporuje koordinačné projekty zamerané na budovanie medziodvetvových talentových ekosystémov pre začínajúcich výskumníkov, vrátane mapovania výziev, vypracovania akčných plánov pre Chartu výskumníkov a vytvá… Výška dotácie 4 ",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-podporu-kariery-mladych-vyskumnikov-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": [
+  {
+   "datum": "7. December 2026",
+   "dodavatel": "Služby Šarišské Čierne s.r.o., R.S.P",
+   "nazov": "Zmluva o dielo \"Historicko-rekreačný park I. svetovej vojny v obci Nižná Polianka 4.12.2026",
+   "obec": "Nižná Polianka",
+   "objednavatel": "Obec Nižná Polianka",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "suma": "98 187,02 €",
+   "url": "https://www.crz.gov.sk/zmluva/13185142/"
+  }
+ ]
 }
