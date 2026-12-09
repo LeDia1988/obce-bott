@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-09",
+ "obstaravania": [
+  {
+   "datum": "2026-12-09",
+   "nazov": "Slovensko – Nábytok – DNS - Nábytok",
+   "obec": "",
+   "obstaravatel": "Univerzita Pavla Jozefa Šafárika v Košiciach",
+   "okres": "",
+   "projekcia": false,
+   "url": "https://ted.europa.eu/sk/notice/-/detail/855162-2026",
+   "zdroj": "TED (EÚ)"
+  }
+ ],
+ "prepojenia": [],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "T. Drucker: Školy získajú adresnejšiu podporu, učitelia a deti väčšiu ochranu a riaditelia jasnejšie kompetencie",
+   "temy": [],
+   "url": "https://www.minedu.sk/t-drucker-skoly-ziskaju-adresnejsiu-podporu-ucitelia-a-deti-vacsiu-ochranu-a-riaditelia-jasnejsie-kompetencie/",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": [
+  {
+   "datum": "9. December 2026",
+   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+   "nazov": "Zmluva o poskytnutí regionálneho príspevku - Oplotenie cintorína Kysta 2026/28",
+   "obec": "Kysta",
+   "objednavatel": "Obec Kysta",
+   "okres": "Trebišov",
+   "projekcia": false,
+   "suma": "28 000,00 €",
+   "url": "https://www.crz.gov.sk/zmluva/13191922/"
+  }
+ ]
+}
