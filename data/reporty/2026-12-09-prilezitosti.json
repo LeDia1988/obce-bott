@@ -1,0 +1,70 @@
+{
+ "datum": "2026-12-09",
+ "hlavny_bod": "Dnes bez nových príležitostí. Dnes o 23:59 končí lehota ponúk v súťaži Michalovce Hrádok II. (IS EVO). Zajtra 10. 12. o 18:00 rieši OZ Kysta spolufinancovanie žiadosti Ihrisko pre každé dieťa 2027.",
+ "vysledok": "0 nových zámerov s obchodným krokom, 0 nových otvorených zákaziek, 0 podstatných zmien, 0 nových príležitostí A",
+ "polozky": [
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., lehota dnes 23:59",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "843 832,91 € bez DPH, PHZ celej zákazky",
+   "lehota": "2026-12-09",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk, +421 905 289 212 (z oznámenia)",
+   "text": "Súťaž Revitalizácia lokality Hrádok II. etapa beží v IS EVO. Oznámenie 16593-WYP vyšlo vo Vestníku 237/2026 20. 11. 2026. Lehota ponúk je dnes 9. 12. 2026 o 23:59. Otváranie je 10. 12. o 10:00. Zákazka nie je rozdelená na časti.",
+   "odporucanie": "Over, či je ponuka alebo subdodávka mobiliáru uzavretá a podaná. Otázky len cez EVO.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-001",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Košice-Nad jazerom – ihrisko RL Jazero, výsledok súťaže",
+   "obec": "Košice-Nad jazerom",
+   "okres": "Košice IV",
+   "kraj": "KE",
+   "suma": "321 402 € COV celého projektu",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Lehota ponúk na Revitalizáciu ihriska v RL Jazero bola 19. 10. 2026. Výsledok vyhodnotenia stále nepoznáme. Projekt má podpísanú zmluvu o NFP z UMR.",
+   "odporucanie": "Over stav vyhodnotenia v systéme súťaže. Pri neúspechu zisti víťaza a cenu.",
+   "zdroje": [
+    {
+     "nazov": "TASR 14. 4. 2026",
+     "url": "https://www.teraz.sk/najnovsie/v-kosickej-casti-nad-jazerom-pribudne/955110-clanok.html"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-033",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Ždaňa – športový areál ZŠ, rozpočet 2027",
+   "obec": "Ždaňa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "200 910 € príjem v návrhu rozpočtu 2027",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Návrh rozpočtu 2027 až 2029 bol zverejnený na CUET 7. 12. 2026. Počíta s príjmom 200 910 € na modernizáciu areálu ZŠ. Termín schválenia rozpočtu a súťaže nepoznáme.",
+   "odporucanie": "Zisti na obci, kedy OZ schvaľuje rozpočet 2027 a kedy bude súťaž na areál.",
+   "zdroje": [
+    {
+     "nazov": "CUET – Návrh rozpočtu 2027-2029",
+     "url": "https://cuet.slovensko.sk/en/dokument/26e7549c-01ec-4cfd-8e37-3640fd05e932"
+    }
+   ]
+  }
+ ]
+}
