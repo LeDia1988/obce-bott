@@ -14551,8 +14551,12 @@
   "status": "ok"
  },
  "527670": {
-  "pages": [],
-  "status": "web nedostupný: ConnectionError"
+  "base": "https://nicsell.com/en/domain/www.niznyorlik.eu",
+  "discovered": "2026-12-10",
+  "pages": [
+   "https://nicsell.com/en/domain/www.niznyorlik.eu"
+  ],
+  "status": "ok"
  },
  "527688": {
   "pages": [],

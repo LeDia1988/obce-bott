@@ -1,0 +1,56 @@
+{
+ "datum": "2026-12-10",
+ "obstaravania": [
+  {
+   "cpv": "",
+   "datum": "10.12.2026",
+   "nazov": "Historicko-rekreačný park I. svetovej vojny v obci Nižná Polianka",
+   "nuts": "",
+   "obec": "Nižná Polianka",
+   "obstaravatel": "Obec Nižná Polianka",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/569039?cHash=319e5142f12d1d8a83d76f800b5c0c35",
+   "zdroj": "ÚVO"
+  },
+  {
+   "datum": "2026-12-10",
+   "nazov": "Slovensko – Stavebné práce na stavbe plôch pre záhrady – Záhrada umenia, Kmeťovo stromoradie, Prešov - stavebné činnosti",
+   "obec": "Prešov",
+   "obstaravatel": "Mesto Prešov",
+   "okres": "Prešov",
+   "projekcia": false,
+   "url": "https://ted.europa.eu/sk/notice/-/detail/859873-2026",
+   "zdroj": "TED (EÚ)"
+  }
+ ],
+ "prepojenia": [],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "kraj",
+   "nazov": "10.12.2026 Zlatá vareška Košického kraja 2026 putuje na Spiš: Víťazom je reštaurácia Zbrojnoš Projekt pomáha objavovať podniky, ktoré svojou prácou rozvíjajú miestne tradície, podporujú cestovný ruch a robia z Košického kraja atraktívnu gastronomickú destináciu.",
+   "temy": [],
+   "url": "https://www.kosickazupa.sk/smart-region/aktuality/zlata-vareska-kosickeho-kraja-2026-putuje-na-spis-vitazom-je-restauracia-zbrojnos-a22-16438",
+   "zdroj": "Košický samosprávny kraj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Dotácia na folklórne projekty detí a mládeže (2027) Dotácia podporuje umelecké aktivity detských a mládežníckych telies v oblasti tradičnej ľudovej kultúry a folklóru, vrátane predstavení, vydania nahrávok a nákupu krojov. Výška dotácie 15 000 € 15 000 € 15 000 € 15 000 € Miera dotácie 90",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/vyzva-c-52027-podprogram-86-podpora-deti-a-mladeze-tradicna-ludova-kultura-a-folklor",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Dotácia na výtvarné umenie pre deti a mládež (2027) Dotácia podporuje tvorbu a verejnú prezentáciu výtvarného a vizuálneho umenia detí a mládeže vrátane organizovania a realizácie výstav. Určená je organizáciám pôsobiacim v oblasti umeleckej tvorby a vzdelávania. Výška dotácie 15 000 € 15",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/84-podpora-deti-a-mladeze-vytvarne-a-vizualne-umenie",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": []
+}

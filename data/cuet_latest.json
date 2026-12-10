@@ -1,104 +1,169 @@
 {
- "datum": "2026-12-09",
- "vygenerovane": "2026-12-09T12:35:28",
- "obdobie_od": "2026-12-06",
+ "datum": "2026-12-10",
+ "vygenerovane": "2026-12-10T15:46:06",
+ "obdobie_od": "2026-12-07",
  "prvy_beh": false,
  "strany": 80,
  "dokumenty": 800,
- "nasich": 95,
+ "nasich": 37,
  "chyby": [],
- "fulltext_ihrisko": 29,
- "fulltext_ihriska": 30,
- "fulltext_workout": 1,
- "fulltext_multifunkčné": 3,
- "fulltext_oplotenie": 34,
- "fulltext_mobiliár": 1,
- "fulltext_lavičky": 6,
- "fulltext_zastávka": 8,
- "fulltext_revitalizácia": 13,
+ "fulltext_ihrisko": 50,
+ "fulltext_ihriska": 47,
+ "fulltext_workout": 2,
+ "fulltext_multifunkčné": 10,
+ "fulltext_oplotenie": 49,
+ "fulltext_mobiliár": 3,
+ "fulltext_lavičky": 7,
+ "fulltext_zastávka": 14,
+ "fulltext_revitalizácia": 20,
  "fulltext_oddychová zóna": 50,
- "fulltext_náučný chodník": 37,
+ "fulltext_náučný chodník": 50,
  "fulltext_pumptrack": 0,
  "fulltext_stavebný zámer": 50,
  "fulltext_dopadová plocha": 50,
  "nezaradene_ukazka": [
   "Okresný súd Banská Bystrica",
-  "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
-  "Mesto Martin (OVM)",
-  "Mesto Žilina (OVM)",
+  "Okresný súd Trebišov",
   "Mestský súd Bratislava IV",
+  "Okresný súd Trenčín",
   "Mestský súd Košice",
-  "Obec Turie - Zverejňovanie na CUET",
-  "Mesto Považská Bystrica (OVM)",
+  "Okresný súd Galanta",
+  "Mesto Prievidza (OVM)",
+  "Okresný súd Komárno",
+  "Okresný súd Spišská Nová Ves",
+  "Mesto Liptovský Mikuláš (OVM)",
+  "Mesto Trnava",
+  "Okresný súd Vranov nad Topľou",
+  "Mesto Púchov (OVM)",
+  "Mestská časť Bratislava - Rača (OVM)",
+  "Okresný súd Rožňava",
+  "Okresný súd Michalovce",
+  "Okresný súd Trnava",
+  "Mesto Košice (OVM)",
+  "Obec Horná Ves, okres Prievidza (OVM)",
+  "Obec Sklabiňa",
+  "Mestská časť Bratislava - Nové Mesto (OVM)",
+  "Zverejňovanie na CUET - obec Unín",
+  "Okresný úrad Rimavská Sobota",
   "Mesto Trenčín (OVM)",
-  "Mesto Veľký Meder (OVM)",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Košice",
-  "Mesto Zlaté Moravce - Zverejňovanie na CUET",
-  "CÚET – Obec Kunova Teplica(NEDORUČOVAŤ)",
-  "Okresný súd Pezinok",
-  "Mesto Zvolen",
-  "Obec Zborov nad Bystricou (OVM)",
-  "Mestská časť Bratislava - Ružinov (OVM)",
-  "Obec Veľké Zálužie",
-  "Hlavné mesto SR Bratislava",
-  "Mestská časť Bratislava - Vajnory (OVM)",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Pezinok",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Bratislava",
-  "Zverejňovanie na CUET - obec Poruba",
-  "Mesto Dunajská Streda (OVM)",
-  "Okresný súd Trnava"
+  "Zverejňovanie na CUET - Obec Kráľová pri Senci"
  ],
  "rss_en": 0,
  "nalezy": [
   {
    "zdroj": "CUET",
-   "obec": "Margecany",
-   "statut": "OBEC",
-   "okres": "Gelnica",
+   "obec": "Rožňava",
+   "statut": "MESTO",
+   "okres": "Rožňava",
    "kraj": "Košický kraj",
-   "kod": "543322",
-   "institucia_cuet": "Zverejňovanie na CUET - Obec Margecany",
+   "kod": "525529",
+   "institucia_cuet": "Mesto Rožňava (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "VZN č. 5/2026 o poskytovaní sociálnych služieb sociálnoprávnej ochrane detí a o sociálnej pomoci",
-   "url": "https://cuet.slovensko.sk/en/dokument/32d0b48a-539f-4a9d-8e30-6e5ce59c82f4",
+   "title": "Rozpočet mesta Rožňava",
+   "url": "https://cuet.slovensko.sk/en/dokument/0ccb3d74-d877-45fe-abbd-92845e6899c9",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/fa83e9f7-000f-4fa5-9f89-02c3257b0653"
+    "https://cuet.slovensko.sk/en/priloha/uloz/e1745e84-b657-41a1-a5ab-f1ea5d9c1f93"
    ],
-   "zverejnene": "2026-12-09",
+   "zverejnene": "2026-12-10",
    "spis": "",
    "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Mobiliár",
+    "Park / oddych"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Verejné obstarávanie",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [
+    2888360.0,
+    1766777.0,
+    1455000.0,
+    1265818.0,
+    1132000.0
+   ],
+   "ukazky": [
+    "…abezpečovať strojovo kosačkami 2x Farmtrack, Kubota GZD, Starjet, John Deere X950 R. John Deere – vretenová kosačka prioritne na futbalovom ihrisku a 8 sezónnymi zamestnancami s krovinorezmi Stihl 410,411 v predpokladanom termíne 15.04.- 15.11.2027 13 Technické služby mesta Rožňava v roku 2027 nepočítajú n…",
+    "…čtu v roku 2026 došlo takisto k zvýšeniu. • Na Šport a voľný čas plánuje mesto v roku 2027 vynaložiť sumu 173 000 € - výdavky na využívanie multifunkčnej telocvične, príspevky pre športové organizácie a kluby a športové podujatia organizované mestom. Výška výdavkov na šport je približne na úrovni roka 2026. • Ús…",
+    "…m hlavne kancelárskeho materiálu, uličných a úradných tabúľ, čistiacich prostriedkov, pracovných a ochranných pomôcok, výpočtovej techniky, lavičiek, tonerov, materiálu na opravu a údržbu), cestovné (výdavky spojené s cestovným), energie (výdavky za tepelnú energiu, elektrickú energiu, vodné, stočné, intern…",
+    "… politika a k zvýšeniu došlo aj v príspevku pre príspevkovú organizáciu Technické služby mesta Rožňava. • Prostredie pre život – výdavky na revitalizáciu zelene a veterinárnu oblasť v sume 77 000 €. Oproti schválenému rozpočtu minulého roka prišlo k zvýšeniu očakávaných výdavkov o 23 000 € a to najmä z dôvodu vy…",
+    "…oka prišlo k zvýšeniu očakávaných výdavkov o 23 000 € a to najmä z dôvodu vyšších predpokladaných výdavkov na opravu útulku 8 a výdavkov na revitalizáciu verejnej zelene. • Sociálne služby zahŕňajú výdavky (mzdy, poistné, tovary a služby, transfery) na zabezpečenie činnosti Denného centra, Komunitného centra, op…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Ložín",
+   "statut": "OBEC",
+   "okres": "Michalovce",
+   "kraj": "Košický kraj",
+   "kod": "522732",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Ložín",
+   "nejednoznacny_nazov": false,
+   "title": "Individuálna výročná správa Obce Ložín za rok 2025",
+   "url": "https://cuet.slovensko.sk/en/dokument/46118fe6-d9d5-4ea9-be08-6328116266ba",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/e97c06c0-0758-4931-850b-f52547417cab"
+   ],
+   "zverejnene": "2026-12-10",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Oplotenie",
+    "Mobiliár",
+    "Zastávka",
+    "Park / oddych",
     "Dotácia / výzva"
    ],
    "typ": [
     "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
    ],
-   "projekcia": false,
+   "projekcia": true,
    "firmy": [],
-   "sumy_eur": [],
+   "sumy_eur": [
+    236571.05,
+    70000.0,
+    49200.0,
+    36386.41,
+    13374.67
+   ],
    "ukazky": [
-    "…nie príspevku nie je účelné, rodičia neprejavujú skutočný záujem o dieťa a návštevy nevedú k úprave vzťahov s dieťaťom, môže Obec Margecany žiadosť o poskytnutie príspevku na dopravu zamietnuť. Článok 16 Príspevok na úpravu a obnovu rodinného prostredia 1) Na úpravu a obnovu rodinných, bytových a sociálnych pomerov dieť…",
-    "…ým pobytom v obci Margecany, ktoré sa s občanom v hmotnej núdzi spoločne posudzujú, a ktorým sa poskytuje pomoc v hmotnej núdzi na základe „Žiadosti o poskytnutie sociálnej pomoci” ktorá je prílohou č. 3 tohto VZN, a to najmä na: a) úhradu mimoriadnych výdavkov na nevyhnutné ošatenie, b) základné vybavenie domácnosti, c)…"
+    "…ek a didaktických pomôcok. Deti majú vhodne upravený priestor na hru, pohybové aktivity a pracovné činnosti. Exteriér materskej školy tvorí detské ihrisko s kolotočom, hojdačkami, preliezačka, šmýkačkou, altánkom na posedenie a zatrávnená plocha. Na základe analýzy doterajšieho vývoja možno očakávať, že rozvoj vz…",
+    "…rozvoj športu v našej obci je aj realizácia Oddychovej zóny v obecnom parku Ložín v roku 2021, súčasťou ktorej bola výstavba multifunkčného ihriska a detského ihriska. Tento areál začal oficiálne slúžiť občanom obce od januára 2022 nakoľko až do decembra sa tam ešte robili terénne úpravy. Avšak už od jesen…",
+    "…m prínosom pre rozvoj športu v našej obci je aj realizácia Oddychovej zóny v obecnom parku Ložín v roku 2021, súčasťou ktorej bola výstavba multifunkčného ihriska a detského ihriska. Tento areál začal oficiálne slúžiť občanom obce od januára 2022 nakoľko až do decembra sa tam ešte robili terénne úpravy. Avšak už …",
+    "…lúžiť občanom obce od januára 2022 nakoľko až do decembra sa tam ešte robili terénne úpravy. Avšak už od jesene 2021 občania obce využívali multifunkčné i detské ihrisko na športovú a relaxačnú činnosť. Tento projekt bol financovaný na základe Zmluvy o poskytnutí nenávratného finančného príspevku Pôdohospodársk…",
+    "…zácii obce a zvyšovaní kvality života pre všetky generácie. Projektov, do ktorých sme v roku 2025 zapojili bolo veľa. Realizovala sa výmena oplotenia miestneho cintorína z poskytnutej dotácie výjazdového rokovania vlády. Zapojili sme sa do projektu Mikroregiónu Poondavie, v ktorom sa budú meniť autobusové za…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Medzev",
-   "statut": "MESTO",
-   "okres": "Košice",
+   "obec": "Pavlovce Nad Uhom",
+   "statut": "OBEC",
+   "okres": "Michalovce",
    "kraj": "Košický kraj",
-   "kod": "521671",
-   "institucia_cuet": "Zverejňovanie na CUET - Mesto Medzev",
+   "kod": "522872",
+   "institucia_cuet": "Obec Pavlovce nad Uhom - Zverejňovanie na CUET",
    "nejednoznacny_nazov": false,
-   "title": "Verejný vyhláška: Rozhodnutie o stavebnom zámere stavby: „Medzev, Chatová oblasť Šugov – 36x RCH“",
-   "url": "https://cuet.slovensko.sk/en/dokument/a6f0649d-10bd-4d4f-95b9-2b24cacaab3f",
+   "title": "verejna_vyhlaska_OCUPA-S2026_183_SU_OZN",
+   "url": "https://cuet.slovensko.sk/en/dokument/8e409511-0119-428f-9472-beb54744b77b",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/0bbf11bb-310a-42d7-ace0-70c4da244101"
+    "https://cuet.slovensko.sk/en/priloha/uloz/5efbce71-74b9-449d-9ca1-850139ee85fb"
    ],
-   "zverejnene": "2026-12-09",
-   "spis": "",
+   "zverejnene": "2026-12-10",
+   "spis": "R2026/003206",
    "temy": [
+    "Detské ihrisko",
+    "Workout / fitness",
+    "Oplotenie",
+    "Mobiliár",
     "Park / oddych"
    ],
    "typ": [
@@ -110,383 +175,259 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…nikáciu je stavebník povinní vopred požiadať správcu komunikácie o súhlas na križovanie, prekopanie alebo pretlačenie komunikácie, či iného verejného priestranstva a vydanie povolenia na zvláštne užívanie komunikácie. 21. V prípade realizácie terénnych úprav, ktorými by sa zmenil vzhľad prostredia alebo odtokové pomery je…"
+    "…O 02 parkoviská SO 03 spevnené plochy – mlátový chodník a zo zámkovej dlažby SO 04 prístrešok – pregola a edukačný altánok SO 05 workoutové ihrisko SO 06 mobiliár – lavičky, koše, ohnisko SO 07 sadové úpravy SO 08 prvky detského ihriska SO 09 oplotenie Miesto stavby: Vysoká nad Uhom Stavebné pozemky : parc…",
+    "…04 prístrešok – pregola a edukačný altánok SO 05 workoutové ihrisko SO 06 mobiliár – lavičky, koše, ohnisko SO 07 sadové úpravy SO 08 prvky detského ihriska SO 09 oplotenie Miesto stavby: Vysoká nad Uhom Stavebné pozemky : parcela C KN č. 688/1(zastavaná plocha a nádvorie),LV 871,k.ú. Vysoká nad Uhom parcela C KN č…",
+    "…munikácia SO 02 parkoviská SO 03 spevnené plochy – mlátový chodník a zo zámkovej dlažby SO 04 prístrešok – pregola a edukačný altánok SO 05 workoutové ihrisko SO 06 mobiliár – lavičky, koše, ohnisko SO 07 sadové úpravy SO 08 prvky detského ihriska SO 09 oplotenie Miesto stavby: Vysoká nad Uhom Stavebné pozemk…",
+    "…6 m Zastavaná plocha: 12,96 m2 Pergola 5,0 x 5,0 m Zastavaná plocha: 25,00 m2 Edukačný altánok 5,0 x 5,0 m Zastavaná plocha: 72,00 m2 SO 05 workoutové ihrisko Plocha ihriska: 264,00 m2 Vybavenie ihriska: • Workout zostava na cvičenie s vlastnou váhou • Fit stroj Tlaky a príťahy v sede • Fit stroj Odtláčanie n…",
+    "… a edukačný altánok SO 05 workoutové ihrisko SO 06 mobiliár – lavičky, koše, ohnisko SO 07 sadové úpravy SO 08 prvky detského ihriska SO 09 oplotenie Miesto stavby: Vysoká nad Uhom Stavebné pozemky : parcela C KN č. 688/1(zastavaná plocha a nádvorie),LV 871,k.ú. Vysoká nad Uhom parcela C KN č. 703/1 (zastava…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Batizovce",
+   "obec": "Závada",
    "statut": "OBEC",
-   "okres": "Poprad",
+   "okres": "Humenné",
    "kraj": "Prešovský kraj",
-   "kod": "523402",
-   "institucia_cuet": "Obec Batizovce (OVM)",
+   "kod": "529273",
+   "institucia_cuet": "Obec Závada - Zverejňovanie na CUET",
    "nejednoznacny_nazov": false,
-   "title": "VZN č. 2/2026 o o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady",
-   "url": "https://cuet.slovensko.sk/en/dokument/3b66456d-3b09-4822-b937-be4b9a8d9e32",
+   "title": "Pozvánka na 2.zasadnutie OcZ",
+   "url": "https://cuet.slovensko.sk/en/dokument/82b63fb2-37e9-47b2-8666-f414e43a8fa6",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/9de40f28-f2cd-4461-9c54-2c3af668ec10"
+    "https://cuet.slovensko.sk/en/priloha/uloz/db6eaf8d-e26e-4a35-962f-be38467f9c48"
+   ],
+   "zverejnene": "2026-12-10",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…avebné odpady na území obce Závada 8. Návrh VZN č. 3/2026 o dani z nehnuteľnosti na území obce Závada na r. 2027 a ďalšie roky. 9. Projekt „Ihrisko pre každé dieťa 2027“ – zapojenie sa do výzvy 10. Projekt „Chodník pre peších v obci Závada“ – zapojenie sa do výzvy 11. Rôzne. 12. Záver. S pozdravom Ing. Len…",
+    "…zasadnutia 2. Určenie zapisovateľa zápisnice, overovateľov a voľba návrhovej komisie 3. Kontrola plnenia uznesenia 4. Úprava rozpočtu RO 5. Žiadosti o dotáciu na rok 2027 z rozpočtu obce Závada: - Jednota dôchodcov na Slovensku základná organizácia Závada - Obecný športový klub v Závade - Dobrovoľný hasičský zbor Záv…",
+    "…avebné odpady na území obce Závada 8. Návrh VZN č. 3/2026 o dani z nehnuteľnosti na území obce Závada na r. 2027 a ďalšie roky. 9. Projekt „Ihrisko pre každé dieťa 2027“ – zapojenie sa do výzvy 10. Projekt „Chodník pre peších v obci Závada“ – zapojenie sa do výzvy 11. Rôzne. 12. Záver. S pozdravom Ing. Lenka Prosnanová st…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Sečovská Polianka",
+   "statut": "OBEC",
+   "okres": "Vranov nad Topľou",
+   "kraj": "Prešovský kraj",
+   "kod": "529133",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Sečovská Polianka",
+   "nejednoznacny_nazov": false,
+   "title": "Pozvánka OcZ 14.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/29084d85-92da-403d-a2df-36e2471a7bee",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/d3e8becb-d290-4dd1-afb6-79f1cb754f7b"
    ],
    "zverejnene": "2026-12-09",
    "spis": "",
    "temy": [
-    "Mobiliár"
+    "Detské ihrisko",
+    "Dotácia / výzva"
    ],
    "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "… Sečovská Polianka č. 4/2026, o miestnom poplatku za komunálne odpady a drobné stavebné odpady na území obce Sečovská Polianka 13. Projekt „Ihrisko pre každé dieťa“ žiadosť o dotáciu a spolufinancovanie projektu 14. Zverenie majetku obce do správy ZŠ 15. Rozpočtové opatrenia 16. Rôzne 17. Záver Michal Urba…",
+    "… Sečovská Polianka č. 4/2026, o miestnom poplatku za komunálne odpady a drobné stavebné odpady na území obce Sečovská Polianka 13. Projekt „Ihrisko pre každé dieťa“ žiadosť o dotáciu a spolufinancovanie projektu 14. Zverenie majetku obce do správy ZŠ 15. Rozpočtové opatrenia 16. Rôzne 17. Záver Michal Urban starosta obce…",
+    "…026, o miestnom poplatku za komunálne odpady a drobné stavebné odpady na území obce Sečovská Polianka 13. Projekt „Ihrisko pre každé dieťa“ žiadosť o dotáciu a spolufinancovanie projektu 14. Zverenie majetku obce do správy ZŠ 15. Rozpočtové opatrenia 16. Rôzne 17. Záver Michal Urban starosta obce…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Petrovany",
+   "statut": "OBEC",
+   "okres": "Prešov",
+   "kraj": "Prešovský kraj",
+   "kod": "525014",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Petrovany",
+   "nejednoznacny_nazov": false,
+   "title": "Pozvánka na 2. zasadnutie OZ dňa 14.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/bb3ed27e-e8f1-4f1d-8da4-8d03494c5d7f",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/b4a301d6-788d-4a9d-9715-77af2a58e6c6"
+   ],
+   "zverejnene": "2026-12-09",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "… hlavnej kontrolórky na I. polrok 2027 11. Určenie členov jednotlivých komisií obecného zastupiteľstva 12. Zapojenie sa do výzvy MPSVR SR – Ihrisko pre každé dieťa 2027 13. Rôzne 14. Diskusia 15. Záver Mgr. Peter Hatok starosta obce…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Malý Slavkov",
+   "statut": "OBEC",
+   "okres": "Kežmarok",
+   "kraj": "Prešovský kraj",
+   "kod": "581241",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Malý Slavkov",
+   "nejednoznacny_nazov": false,
+   "title": "Uznesenia z 1. zasadania OZ, 8.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/e297e787-9586-4e4c-be5f-bb720fbbf1e3",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/0ff278b0-9334-47ce-a324-943076b37a6a"
+   ],
+   "zverejnene": "2026-12-09",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Inkluzívne / bezbariérové",
+    "Mobiliár",
+    "Edukačné tabule",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "projekcia": false,
    "firmy": [],
    "sumy_eur": [
-    1000.0
+    63827.8,
+    50000.0,
+    13827.8
    ],
    "ukazky": [
-    "…čnenú nájomcami, ak to považuje za potrebné, odstrániť. Nájomcovia hrobových miest nesmú zasahovať do zelene vysadenej prevádzkovateľom. 6. Lavičky možno na pohrebisku umiestňovať len s písomným súhlasom prevádzkovateľa pohrebiska, ktorý môže určiť rozmery i tvar lavičky, prípadne spôsob ich upevnenia (prí…",
-    "…dzkovateľom. 6. Lavičky možno na pohrebisku umiestňovať len s písomným súhlasom prevádzkovateľa pohrebiska, ktorý môže určiť rozmery i tvar lavičky, prípadne spôsob ich upevnenia (príloha č. 3). 7. Prevádzkovateľ pohrebiska nezodpovedá za poškodenie alebo odcudzenie príslušenstva hrobového miesta nájomcu. …"
+    "…Uznesenie č. 244 zo dňa 20.1.2026 (Ľ. Svocák, Ľ. Vilk) 11. Žiadosť o odkúpenie pozemku M. Tomaškovičová 12. Rôzne (Výsledok OVS, Inkluzívne ihrisko v obci Malý Slavkov) 13. Diskusia 14. Záver Hlasovanie: Počet Mená poslancov 7 Anatolij Dejneka, Igor Kroták, Ing. Petra Šavelová, Mgr. Za: Matúš Šimonov, Bc. …",
+    "…ia z 1. zasadnutia Obecného zastupiteľstva v Malom Slavkove, 8. 12. 2026, č. 7 – č. 17 13 Uznesenie č. 17 K bodu 12. Rôzne ( Inkluzívne ihrisko v obci Malý Slavkov ) ------------------------------------------------------------------------------------- Obecné zastupiteľstvo obce Malý Slavkov A/ schvaľuje 1.…",
+    "…0. Opravné Uznesenie č. 244 zo dňa 20.1.2026 (Ľ. Svocák, Ľ. Vilk) 11. Žiadosť o odkúpenie pozemku M. Tomaškovičová 12. Rôzne (Výsledok OVS, Inkluzívne ihrisko v obci Malý Slavkov) 13. Diskusia 14. Záver Hlasovanie: Počet Mená poslancov 7 Anatolij Dejneka, Igor Kroták, Ing. Petra Šavelová, Mgr. Za: Matúš Šimonov, Bc. …",
+    "…bce Uznesenia z 1. zasadnutia Obecného zastupiteľstva v Malom Slavkove, 8. 12. 2026, č. 7 – č. 17 13 Uznesenie č. 17 K bodu 12. Rôzne ( Inkluzívne ihrisko v obci Malý Slavkov ) ------------------------------------------------------------------------------------- Obecné zastupiteľstvo obce Malý Slavkov A/ schvaľuje 1.…",
+    "…ovanie projektu z vlastných zdrojov obce vo výške 13 827,80 € (najmenej 10 % celkových výdavkov), ako aj úhradu výdavkov mimo projektu (mobiliár, informačná tabuľa, kontroly) a prípadných neoprávnených výdavkov, 4. zabezpečenie udržateľnosti projektu najmenej 5 rokov od jeho ukončenia. B/ poveruje starostu …"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Batizovce",
+   "obec": "Brzotín",
    "statut": "OBEC",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "523402",
-   "institucia_cuet": "Obec Batizovce (OVM)",
+   "okres": "Rožňava",
+   "kraj": "Košický kraj",
+   "kod": "560022",
+   "institucia_cuet": "Obec Brzotín (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "VZN č. 4/2026 ktorým sa vydáva Prevádzkový poriadok pohrebiska obce Batizovce",
-   "url": "https://cuet.slovensko.sk/en/dokument/26bc1b7d-a1f5-478a-9ac4-2a0d1cbdb030",
+   "title": "Pozvánka na I. zasadnutie OZ Brzotín 14.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/61979235-fcae-42ea-bc10-555cb0a77400",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/2346169e-0adb-4c1d-9280-74898c423b50"
+    "https://cuet.slovensko.sk/en/priloha/uloz/ee08f504-48cf-4cfd-bd1b-5f9eefbf272c"
    ],
-   "zverejnene": "2026-12-09",
+   "zverejnene": "2026-12-10",
    "spis": "",
    "temy": [
-    "Mobiliár"
+    "Detské ihrisko"
    ],
    "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "projekcia": false,
    "firmy": [],
-   "sumy_eur": [
-    1000.0
-   ],
+   "sumy_eur": [],
    "ukazky": [
-    "…čnenú nájomcami, ak to považuje za potrebné, odstrániť. Nájomcovia hrobových miest nesmú zasahovať do zelene vysadenej prevádzkovateľom. 6. Lavičky možno na pohrebisku umiestňovať len s písomným súhlasom prevádzkovateľa pohrebiska, ktorý môže určiť rozmery i tvar lavičky, prípadne spôsob ich upevnenia (prí…",
-    "…dzkovateľom. 6. Lavičky možno na pohrebisku umiestňovať len s písomným súhlasom prevádzkovateľa pohrebiska, ktorý môže určiť rozmery i tvar lavičky, prípadne spôsob ich upevnenia (príloha č. 3). 7. Prevádzkovateľ pohrebiska nezodpovedá za poškodenie alebo odcudzenie príslušenstva hrobového miesta nájomcu. …"
+    "…dosti v rámci Dotácie na podporu plnenia funkcií rodiny – Výstavba detského inkluzívneho s bezbariérovým prístupom pre všetky deti a rodiny Ihriska pre každé dieťa, sprostredkovateľský orgán Ministerstvo práce, sociálnych vecí a rodiny SR, Bratislava 18. Nájomné sociálne byty vo vlastníctve obce Brzotín: a…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Batizovce",
+   "obec": "Nižný Hrušov",
    "statut": "OBEC",
-   "okres": "Poprad",
+   "okres": "Vranov nad Topľou",
    "kraj": "Prešovský kraj",
-   "kod": "523402",
-   "institucia_cuet": "Obec Batizovce (OVM)",
+   "kod": "528919",
+   "institucia_cuet": "Obec Nižný Hrušov",
    "nejednoznacny_nazov": false,
-   "title": "Programový rozpočet na roky 2027 - 2029",
-   "url": "https://cuet.slovensko.sk/en/dokument/83a68311-ae2b-4d25-96f6-13e72fab689b",
+   "title": "Zápisnica z 29. zasadnutia OZ 7.10.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/adc39ff4-0f94-4833-8bbe-6dea9c57b9f2",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/2c24b9e8-8ce0-46a8-936f-48e916ddb380"
+    "https://cuet.slovensko.sk/en/priloha/uloz/c301d208-cb07-4a58-8a18-0ec43f8bfae5"
    ],
-   "zverejnene": "2026-12-09",
+   "zverejnene": "2026-12-10",
    "spis": "",
    "temy": [
     "Detské ihrisko",
     "Športovisko",
-    "Park / oddych"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [
-    2886662.0,
-    2746662.0,
-    2010500.0,
-    1870500.0,
-    140000.0
-   ],
-   "ukazky": [
-    "…známok pre psa, vyhlásenie v miestnom rozhlase, príjem za predaj TKO nádob, príjem za knižnicu, príjem zo vstupného, príjem za multifunkčné ihrisko, príjem za stravné, cintorínsky poplatok, stočné, príjem za opatrovateľskú službu a iné). Schválený Upravený Očakávaná Skutočnosť Skutočnosť Rozpočet Rozpočet …",
-    "…upky, predaj známok pre psa, vyhlásenie v miestnom rozhlase, príjem za predaj TKO nádob, príjem za knižnicu, príjem zo vstupného, príjem za multifunkčné ihrisko, príjem za stravné, cintorínsky poplatok, stočné, príjem za opatrovateľskú službu a iné). Schválený Upravený Očakávaná Skutočnosť Skutočnosť Rozpočet R…",
-    "…ka 130) Ostatné miestne dane: ❖ daň za psa, ❖ daň za ubytovanie, ❖ poplatok za komunálne odpady a drobné stavebné odpady, ❖ daň za užívanie verejného priestranstva, ❖ poplatok za rozvoj, daň za dobývací priestor. Schválený Upravený Očakávaná Skutočnosť Skutočnosť Rozpočet Rozpočet Rozpočet Druh rozpočet rozpočet skutočnos…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Mlynky",
-   "statut": "OBEC",
-   "okres": "Spišská Nová Ves",
-   "kraj": "Košický kraj",
-   "kod": "543357",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Mlynky",
-   "nejednoznacny_nazov": false,
-   "title": "Pozvánka na zasadnutie 1. OZ",
-   "url": "https://cuet.slovensko.sk/en/dokument/a508db6e-15a0-42db-a9f6-0473c39bf9ad",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/239e7dd6-e00c-4e60-89cb-716a11cd442a"
-   ],
-   "zverejnene": "2026-12-09",
-   "spis": "",
-   "temy": [
+    "Oplotenie",
+    "Park / oddych",
     "Dotácia / výzva"
    ],
    "typ": [
     "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…skeho rozvoja a sociálneho rozvoja obce Mlynky na roky 2026 - 2030 13. Schválenie zadania územného plánu obce Mlynky 14. Schválenie podania žiadosti o poskytnutie dotácie na spracovanie územného plánu obce Mlynky 15. Schválenie použitia rezervného fondu 16. Návrh rozpočtu obce Mlynky na rok 2027 - Odborné stanovisko hlav…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Staré",
-   "statut": "OBEC",
-   "okres": "Michalovce",
-   "kraj": "Košický kraj",
-   "kod": "523097",
-   "institucia_cuet": "Obec Staré (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Zasadnutie OZ",
-   "url": "https://cuet.slovensko.sk/en/dokument/b942ec29-b361-4c84-b33d-e1f9725a4e1b",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/41e6ac12-f43a-49b9-b85f-fa235321f8cf",
-    "https://cuet.slovensko.sk/en/priloha/uloz/489ef3f3-52d8-4e7c-8908-b784f709643e",
-    "https://cuet.slovensko.sk/en/priloha/uloz/258d08ec-a271-441b-aedd-b4e6b16723bf"
-   ],
-   "zverejnene": "2026-12-09",
-   "spis": "",
-   "temy": [
-    "Park / oddych"
-   ],
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…d 01. 01. 2027 na území obce Staré: a) daň z nehnuteľností, ktorá zahŕňa daň z pozemkov a daň zo stavieb, b) daň za psa, c) daň za užívanie verejného priestranstva, d) daň za predajné automaty, e) daň za nevýherné hracie prístroje, f) poplatok za komunálne odpady a drobné stavebné odpady. 3. Predmetom tohto VZN je určenie…",
-    "…e 2. TRETIA ČASŤ DAŇ ZA PSA Článok 4 1. Správca dane určuje sadzbu dane 10,00 € za jedného psa a kalendárny rok ŠTVRTÁ ČASŤ DAŇ ZA UŽÍVANIE VEREJNÉHO PRIESTRANSTVA Článok 5 1. Predmetom dane je osobitné užívanie verejného priestranstva. 2/6 Návrh - VŠEOBECNE ZÁVAZNÉ NARIADENIE OBCE STARÉ č. 3/2026 o miestnych daniach a mi…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Kežmarok",
-   "statut": "MESTO",
-   "okres": "Kežmarok",
-   "kraj": "Prešovský kraj",
-   "kod": "523585",
-   "institucia_cuet": "Mesto Kežmarok (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Výsledok vybavenia petície č. 1/2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/15d2ccaf-0100-43a2-898d-0ce17f5529dc",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/e018cf39-fa3d-48ce-8752-2d6a9483d1f2"
-   ],
-   "zverejnene": "2026-12-09",
-   "spis": "MsÚ-2026/28189-Prav",
-   "temy": [
-    "Mobiliár",
-    "Park / oddych"
-   ],
-   "typ": [],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…Výsledok vybavenia petície č. 1/2026 Výsledok vybavenia petície č. 1/2026 - altánok Možiarska Central official electronic board - document Enter beta.slovensko.sk Change the contrast Main Page About Portal Help Contact Slovensky RSS CUET Publi…",
-    "…nt: Výsledok vybavenia petície č. 1/2026 Document type: Iný elektronický dokument Document abstract: Výsledok vybavenia petície č. 1/2026 - altánok Možiarska Checksum of request Checksum is calculated using SHA512 and can be used to verify a downloaded attachment. A canonicalization of the XML document mus…",
-    "…etícia č. 1/2026 V Kežmarku, 27.11.2026 Vec: Výsledok vybavenia petície Dňa 23. 7. 2026 bola mestu Kežmarok doručená „Petícia za zachovanie oddychovej zóny a altánku“, ku ktorej boli priložené podpisové hárky obsahujúce podpisy obyvateľov mesta Kežmarok. Podpísaní obyvatelia prejavili vôľu, aby sa zachovala oddych…",
-    "…u ktorej boli priložené podpisové hárky obsahujúce podpisy obyvateľov mesta Kežmarok. Podpísaní obyvatelia prejavili vôľu, aby sa zachovala oddychová zóna a altánok, ktorú si vlastnoručne vybudovali na území v Kežmarku, ulica Možiarska 7,9,11, nakoľko táto oddychová zóna slúži obyvateľom všetkých vekových kategór…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Stráňany",
-   "statut": "OBEC",
-   "okres": "Stará Ľubovňa",
-   "kraj": "Prešovský kraj",
-   "kod": "527017",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Stráňany",
-   "nejednoznacny_nazov": false,
-   "title": "Návrh rozpočtu príjmov a výdavkov na rok 2027 a roky 2028-2029.",
-   "url": "https://cuet.slovensko.sk/en/dokument/3a6da7ea-d187-483d-9ff3-d4d84a40063a",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/c1d2aeae-f50b-4e55-b010-88cbbd96493f",
-    "https://cuet.slovensko.sk/en/priloha/uloz/603f809a-b326-45aa-b2d0-3f4db429d1e1"
-   ],
-   "zverejnene": "2026-12-08",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Zastávka",
-    "Park / oddych",
-    "Turistická infraštruktúra"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "… 0510 637 SLUŽBY 5 510,- 5 510,- 7 450,- 7 550,- 7 550,- 0510 Nakladanie s odpadmi 5 710,- 5 710,- 7 650,- 7 750,- 7 750,- 41 R 0620 637004 IHRISKO Všeobecné služby 161,- 161,- 161,- 161,- 161,- 0620 637 SLUŽBY 161,- 161,- 161,- 161,- 161,- 0620 Rozvoj obcí 161,- 161,- 161,- 161,- 161,- 41 R 0640 632001 En…",
-    "…3 R 233001 233001 Predaj pozemkov 233 *** PRÍJEM Z PREDAJA POZEMKOV A NEHMOTNÝCH A 2 Časť I. Kapitálový rozpočet 131P R 453 PRIS Turistické prístrešky 3AR1 R 453 LES DOT Dot. na lesnicko-env.a kl.sl. 6 069,- 3AR2 R 453 LES DOT Dot. na lesnicko-env.a kl.sl. 3 414,- 41 R 453 SF Sociálny fond 270,- 270,- 350,- 3…",
-    "…OV 270,- 270,- 9 833,- 350,- 350,- 453 *** PROSTRIEDKY Z PREDCHÁDZAJÚCICH ROKOV 270,- 270,- 9 833,- 350,- 350,- 46 R 454001 PRIS Turistické prístrešky 5 000,- 5 000,- 454001 Z rezervného fondu obce a rezervného fon 5 000,- 5 000,- 454 *** PREVOD PROSTRIEDKOV Z PEŇAŽNÝCH FONDOV 5 000,- 5 000,- 3 Časť II. Finan…",
-    "…1 360,- 360,- 360,- 420,- 420,- 133001 Dan za psa 360,- 360,- 360,- 420,- 420,- 41 R 133012 20,- 20,- 20,- 20,- 20,- 133012 Dan za uzivanie verejneho priestranstva 20,- 20,- 20,- 20,- 20,- 41 R 133013 4 200,- 4 200,- 5 000,- 5 000,- 5 000,- 41 R 133013 VREC Vývoz vrecový 100,- 100,- 100,- 100,- 100,- 133013 Dan za komunal…",
-    "… 96 393,- 43 R 233001 233001 Predaj pozemkov 233 *** PRÍJEM Z PREDAJA POZEMKOV A NEHMOTNÝCH A 2 Časť I. Kapitálový rozpočet 131P R 453 PRIS Turistické prístrešky 3AR1 R 453 LES DOT Dot. na lesnicko-env.a kl.sl. 6 069,- 3AR2 R 453 LES DOT Dot. na lesnicko-env.a kl.sl. 3 414,- 41 R 453 SF Sociálny fond 270,- 270,- 350,- 3…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Slovinky",
-   "statut": "OBEC",
-   "okres": "Spišská Nová Ves",
-   "kraj": "Košický kraj",
-   "kod": "543535",
-   "institucia_cuet": "Obec Slovinky (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Cestovné poriadky Eurobus",
-   "url": "https://cuet.slovensko.sk/en/dokument/665a3e7b-ccfd-4c73-a5f7-c43b21804a95",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/7e9d2a28-9974-45e8-adb8-8e61746733b3",
-    "https://cuet.slovensko.sk/en/priloha/uloz/a69979fe-e029-4992-8aed-468951115f79"
-   ],
-   "zverejnene": "2026-12-08",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Zastávka"
-   ],
-   "typ": [],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…............. ... ... < ... 641 ... < < ... < ... < ... < ... < < ... < ... < ... < < ... < ... < ... < 821 32 Hrabkov, ihrisko .................................. ... ... < ... 644 ... < < ... < ... < ... < ... < < ... < ... < ... < < ... < ... < ... < 821 33 Hrabkov, park .................................…",
-    "…. < ... ... ... 652 ... < ... < ... < ... < ... < ... < ... < ... < ... < ... < ... < 821 32 Hrabkov, ihrisko .................................. ... < ... < ... ... ... 653 ... < ... < ... < ... < ... < ... < ... < ... < ... < ... < ... < 821 31 Ovčie,potraviny ................................... ... < ...…",
-    "… ... 1210 ... 1240 ... 1240 ... 1340 1440 ... 1540 ... 1640 ... 1640 1940 ... 1940 ... 2240 ... 2240 © TransData Všetky zastávky sú na znamenie, s výnimkou východiskovej a cieľovej zastávky spoja. …-premáva v pracovných dňoch –-spoj 4 počká na zastávke linky Krompachy, žel.st. príchod spoja 7800 linky 180 n…",
-    "….. 1640 1940 ... 1940 ... 2240 ... 2240 © TransData Všetky zastávky sú na znamenie, s výnimkou východiskovej a cieľovej zastávky spoja. …-premáva v pracovných dňoch –-spoj 4 počká na zastávke linky Krompachy, žel.st. príchod spoja 7800 linky 180 najviac 2 minút »-premáva v nedeľu a v ďalších dňoch pracovnéh…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Vysoké Tatry",
-   "statut": "MESTO",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "560103",
-   "institucia_cuet": "Mesto Vysoké Tatry - Zverejňovanie na CUET",
-   "nejednoznacny_nazov": false,
-   "title": "Materiál k bodu č. 4.4 zasadania Mestského zastupiteľstva 15.12.2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/49ce8133-b4bc-470b-831f-ebd987f8444e",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/422803b8-91a0-474e-9dab-fe6439f4fb99"
-   ],
-   "zverejnene": "2026-12-08",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Park / oddych",
-    "Edukačné tabule"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…2 (lokalita Tatra); evid. č. 9c na pozemku KN-C parc. č. 231/1, 232 (lokalita Koliba); evid. č. 7c na pozemku KN-C parc. č. 379/7 (lokalita Ihrisko); evid. č. 13d na pozemku KN-C parc. č.307/1, 482/2 (lokalita Primo); • vymedzené úseky účelových ciest v k.ú. Starý Smokovec: na pozemku KN-C parc. č. 482/3 (…",
-    "…ov 1. Na účely tohto nariadenia sa rozumie: a) miestnymi cestami – sú všeobecne prístupné a užívané ulice, parkoviská vo vlastníctve obcí a verejné priestranstvá, ktoré slúžia miestnej doprave a sú zaradené do siete miestnych ciest.3) b) účelovými cestami – sú pozemné komunikácie, ktoré slúžia spojeniu jednotlivých výro…",
-    "…stredníctvom parkovacieho automatu, mobilnej parkovacej aplikácie (ďalej len „mobilnej aplikácie“) alebo QR kódu zverejneného na oficiálnej informačnej tabuli mesta vzťahujúcej sa na príslušnú zónu plateného dočasného parkovania a osoby ZŤP s platným parkovacím preukazom a vozidlá oprávnené zaparkovať podľa osobitnýc…",
-    "…vnými dopravnými značkami, v zmysle príslušných právnych a technických noriem. 3 4. Mesto v zóne plateného parkovania zabezpečí umiestnenie informačných tabúľ, obsahom ktorých sú podstatné informácie o parkovacom mieste, prípadne iné relevantné informácie. 5. Mesto Vysoké Tatry určuje zóny plateného parkovania, ich r…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Vysoké Tatry",
-   "statut": "MESTO",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "560103",
-   "institucia_cuet": "Mesto Vysoké Tatry - Zverejňovanie na CUET",
-   "nejednoznacny_nazov": false,
-   "title": "Materiál k bodu č. 10 zasadania Mestského zastupiteľstva 15.12.2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/c7da9a45-e199-4fb3-a58f-c4f5b1a7442b",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/dc952c7e-82be-47c8-b3e6-292d9925c4d5"
-   ],
-   "zverejnene": "2026-12-08",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Park / oddych",
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie",
+    "Objednávka PD / štúdie"
    ],
    "projekcia": true,
    "firmy": [],
    "sumy_eur": [
-    2235997.11,
-    1050000.0,
-    982099.82,
-    924753.03,
-    815102.05
+    143825.89
    ],
    "ukazky": [
-    "…šenie energetickej hospodárnosti a obnovy verejných budov - Základná škola v Tatranskej Lomnici - zmena stavby pred dokončením. Na výstavbu detského ihriska v T. Lomnici 55.296,36 EUR, Modernizácia vykurovacieho systému MŠ TL (116 904,64 EUR), modernizácia kotolne MŠ NS 93 625,59 EUR. Vypracovanie územnoplánovacej …",
-    "…00 52,17 Daň za predajné automaty 1 743,00 2 500 1 480,14 59,21 Daň za ubytovanie 2 139 181,60 2 745 000 2 263 869,00 82,47 Daň za užívanie verejného priestranstva 13 938,15 14 000 12 034,40 85,96 Poplatok za KO a drobné staveb.odpady 352 910,67 564 000 421 859,53 74,80 Poplatok za rozvoj 23 659,54 0 22 924,30 0,00 Daňové…",
-    "…6 904,64 EUR), modernizácia kotolne MŠ NS 93 625,59 EUR. Vypracovanie územnoplánovacej dokumentácie 26 718 EUR. Nákup mulčovacieho stroja z Envirofondu vo výške 2 349,30 EUR. Výstavba a modernizácia, asfaltovanie, rozšírenie MK SO 02 – Tatranská Lomnica v sume 139 150,66 EUR. Oprava chodníkov a ciest v meste V…"
+    "…pre kamenárske firmy, ktoré vykonávajú práce na cintoríne, keďže niektoré vozidlá majú pri prejazde súčasnou bránou problémy. – na pódiu na ihrisku je už nainštalovaná nová plachta, je ukotvená pomocou gumolana a háčikmi. Čo sa týka podlahy na pódiu, najvhodnejším riešením je výmena celej podlady. – je pot…",
+    "…aktoval p. Vargoviča a v súčasnosti prebiehajú prípravy v tejto veci. p. Kužma – informoval sa dokedy bude meteostanica umiestnená v areáli ihriska, starosta povedal, že 15.10.2026 bude meteostanica premiestnená do obce Hencovce. Ad. 11. Záver Starosta obce poďakoval prítomným za účasť a ukončil 29. zasadn…",
+    "…i o dotáciu pre DHZ Nižný Hrušov 6. Návrh projektového zámeru rozšírenie kamerového systému v obci 7. Návrh projektového zámeru vybudovanie športoviska pre atletické športy a prípravu členov DHZ 8. Informácie k rozpracovaným projektom a investíciám v obci 9. Informácie k spusteniu MBU liniek na úpravu komunáln…",
+    "… Lakatoš, Róbert Mikloš, Ing. Michal Švábik Za: Proti: 0 Zdržal sa: 0 1 Ján Králik Neprítomní: Ad. 6. Návrh projektového zámeru vybudovanie športoviska pre atletické športy a prípravu členov DHZ Príloha č. 4 – Dôvodová správa Príloha č. 5 – Predbežný rozpočet – atletické športovisko Nižný Hrušov Starosta predl…",
+    "… poškodenie vstupnej brány cintorína pri vstupe od p. Beňáka, do ktorej pravdepodobne narazilo motorové vozidlo. Poškodený je múrik aj časť oplotenia. Zároveň je potrebné natrieť obe vstupné brány. Navrhol tiež zvážiť rozšírenie brány od p. Beňáka, a to najmä z dôvodu zabezpečenia pohodlnejšieho prístupu pre…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Vysoké Tatry",
-   "statut": "MESTO",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "560103",
-   "institucia_cuet": "Mesto Vysoké Tatry - Zverejňovanie na CUET",
+   "obec": "Zemplínske Jastrabie",
+   "statut": "OBEC",
+   "okres": "Trebišov",
+   "kraj": "Košický kraj",
+   "kod": "544035",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Zemplínske Jastrabie",
    "nejednoznacny_nazov": false,
-   "title": "Materiál k bodu č. 4.3 zasadania Mestského zastupiteľstva 15.12.2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/1bdbfd0f-6419-4088-9256-5b46da05e667",
+   "title": "Pozvánka na zasadnutie OZ dňa 15.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/5672d6bc-69bf-4490-baaf-f73721c9f791",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/73d29393-f1e8-4d04-8cab-5c1c611027c9"
+    "https://cuet.slovensko.sk/en/priloha/uloz/12d362df-0a20-47e1-9bb1-295859573c34"
    ],
-   "zverejnene": "2026-12-08",
+   "zverejnene": "2026-12-10",
    "spis": "",
    "temy": [
-    "Zastávka",
-    "Park / oddych"
+    "Oplotenie",
+    "Dotácia / výzva"
    ],
    "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
@@ -494,10 +435,175 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…iestnenie predajného zariadenia slúžiaceho na poskytovanie tovarov a služieb - stánky, kiosky, pulty, stolíky, stojany, pojazdné predajne • prístrešky • umiestnenie stavebného zariadenia • umiestnenie skládky • trvalé parkovanie vozidla na vyhradenom parkovisku s vyznačeným dopravným značením, • trvalé parkov…",
-    "…ebo zariadenia slúžiaceho na poskytovanie ambulantného predaja alebo ambulantných služieb – iného než uvedeného v písm. a.) c.) 0,10 eur za prístrešky d.) 0,20 eur za stavebné lešenie e.) 4,00 eur za umiestnenie stavebného zariadenia a ostatných zariadení potrebných na uskutočnenie stavby, iných než je staveb…",
-    "…STSKÉ ZASTUPITEĽSTVO VO VYSOKÝCH TATRÁCH Dátum zasadnutia: 15.12.2026 Číslo materiálu: 4/3 Názov materiálu: VZN o miestnej dani za užívanie verejného priestranstva Predkladateľ: Ing. Lucia Dubielová, prednostka Spracovateľ: Miloš Toporcer, OKŠaCR Návrh na uznesenie č. : / Mestské zastupiteľstvo vo Vysokých Tatrách: Dôvodo…",
-    "…odal protest prokurátora proti Čl. 2 a Čl. 4 ods. 1 Všeobecne záväzného nariadenia mesta Vysoké Tatry č. 1/2016 o miestnej dani za užívanie verejného priestranstva. VZN je v časti napadnutej protestom v rozpore so zákonom, a to s ustanovením § 6 ods. 1 zákona č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov…"
+    "…ol na rok 2027 13. Stanovisko hlavného kontrolóra k návrhu rozpočtu obce na rok 2027 14. Schválenie návrhu rozpočtu na rok 2027 15. Projekt oplotenie cintorína- spolufinancovanie 16. Rôzne 17. Diskusia 18. Záver RNDr. Daniel Kenderka starosta obce Telefón E-mail Internet IČO 056/6681990 obec@zemplinskejastra…",
+    "…anovisko hlavného kontrolóra k návrhu rozpočtu obce na rok 2027 14. Schválenie návrhu rozpočtu na rok 2027 15. Projekt oplotenie cintorína- spolufinancovanie 16. Rôzne 17. Diskusia 18. Záver RNDr. Daniel Kenderka starosta obce Telefón E-mail Internet IČO 056/6681990 obec@zemplinskejastrabie.sk www.zemplinskejastrabi…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Michalovce",
+   "statut": "MESTO",
+   "okres": "Michalovce",
+   "kraj": "Košický kraj",
+   "kod": "522279",
+   "institucia_cuet": "Mesto Michalovce (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Stavebné konanie - ŽSR, Elektrifikácia trate Bánovce nad Ondavou - Humenné“ UČS 06 Strážske – Humenné",
+   "url": "https://cuet.slovensko.sk/en/dokument/fafa1df8-d810-4d64-b620-8a3ddd8eaaa4",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/0410e39d-b909-4db9-8f67-4589903bf4ad"
+   ],
+   "zverejnene": "2026-12-09",
+   "spis": "",
+   "temy": [
+    "Oplotenie",
+    "Zastávka"
+   ],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…prístrešok pre cestujúcich SO 06-34-05 Strážske – Humenné, KTM Humenné, základy pre kontajnery SO 06-34-06 Strážske – Humenné, KTM Humenné, oplotenie SO 06-34-07 Strážske – Humenné, KTM Humenné, anténny stožiar Trakčné vedenie a energetika SO 06-35-01 Strážske – Humenné, trakčné vedenie SO 06-35-02 Strážske …",
+    "…3 Strážske – Humenné, železničný zvršok, demontáž SO 06-32-04 Strážske – Humenné, káblová chráničková trasa SO 06-32-05 Strážske – Humenné, zastávka Brekov, nástupište SO 06-32-06 Strážske – Humenné, priecestie žkm 59,143, rekonštrukcia SO 06-32-09 Strážske – Humenné, priecestie žkm 61,378, rekonštrukcia SO…",
+    "…464, rekonštrukcia SO 06-33-07 Strážske – Humenné, železničný most žkm 62,628, rekonštrukcia Pozemné stavby SO 06-34-01 Strážske – Humenné, zastávka Brekov, prístrešok pre cestujúcich SO 06-34-05 Strážske – Humenné, KTM Humenné, základy pre kontajnery SO 06-34-06 Strážske – Humenné, KTM Humenné, oplotenie S…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Michalovce",
+   "statut": "MESTO",
+   "okres": "Michalovce",
+   "kraj": "Košický kraj",
+   "kod": "522279",
+   "institucia_cuet": "Mesto Michalovce (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Stavebné konanie - ŽSR, Elektrifikácia trate Bánovce nad Ondavou - Humenné“ UČS 07 ŽST Humenné",
+   "url": "https://cuet.slovensko.sk/en/dokument/fe9c040e-789b-4f8e-9b0b-8d20c6ab0fdc",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/cdf4897b-f501-41f1-b063-63593dde354c"
+   ],
+   "zverejnene": "2026-12-09",
+   "spis": "",
+   "temy": [
+    "Zastávka"
+   ],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…é, zastrešenie nástupišťa – odvodnenie SO 07-34-04 ŽST Humenné, kábeIovod SO 07-34-05 ŽST Humenné, anténny stožiar SO 07-34-08 ŽST Humenné, zastávka Humenné mesto, prístrešky pre cestujúcich Trakčné vedenie a energetika SO 07-35-01 ŽST Humenné, trakčné vedenie SO 07-35-01.1 ŽST Humenné, vratná stanica EOTV …",
+    "…a – odvodnenie SO 07-34-04 ŽST Humenné, kábeIovod SO 07-34-05 ŽST Humenné, anténny stožiar SO 07-34-08 ŽST Humenné, zastávka Humenné mesto, prístrešky pre cestujúcich Trakčné vedenie a energetika SO 07-35-01 ŽST Humenné, trakčné vedenie SO 07-35-01.1 ŽST Humenné, vratná stanica EOTV SO 07-35-02 ŽST Humenné, u…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Huncovce",
+   "statut": "OBEC",
+   "okres": "Kežmarok",
+   "kraj": "Prešovský kraj",
+   "kod": "523526",
+   "institucia_cuet": "Obec Huncovce",
+   "nejednoznacny_nazov": false,
+   "title": "VV - Stavebné povolenie na dopravnú stavbu stavebného objektu SO.01; PAT3, spol. s r.o.,",
+   "url": "https://cuet.slovensko.sk/en/dokument/f93e5a1f-520a-49b2-b7a0-2c265b83c9db",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/c55926f7-803e-487c-9043-1bf54f491037"
+   ],
+   "zverejnene": "2026-12-09",
+   "spis": "",
+   "temy": [
+    "Turistická infraštruktúra"
+   ],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie",
+    "Objednávka PD / štúdie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…ia), dopravné značenie a časť stavebného objektu oporného múra. Časť obslužná cesta OK1 je navrhnutá v kategórii MO3 7,5/40 s jednostranným cyklochodníkom (spoločná pešia a cyklistická komunikácia) šírky 3,0 m oddeleným od vozovky zvýšeným obrubníkom a deliacim zeleným pásom šírky 1,00 m. Je obojsmerná dvojpruhov…",
+    "… výstavby SR s ohľadom na predpokladanú nízku intenzitu chodcov a cyklistov v rekreačnej zóne je na OK1 a OK4 navrhnutá spoločná cestička – cyklochodník šírky 3,00 m. 2 Cesta v parametroch III. triedy, s opravou v celej časti dokumentácie s nesprávne uvedenou cestou III. triedy, je navrhnutá v kategórii C 7,5/4…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Huncovce",
+   "statut": "OBEC",
+   "okres": "Kežmarok",
+   "kraj": "Prešovský kraj",
+   "kod": "523526",
+   "institucia_cuet": "Obec Huncovce",
+   "nejednoznacny_nazov": false,
+   "title": "VV - Stavebné povolenie na dopravnú stavbu stavebného objektu SO.01; HG REAL, spol. s r.o.,",
+   "url": "https://cuet.slovensko.sk/en/dokument/0f877b14-be8f-4177-b04b-92819bfaffd6",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/8e5ad5dc-6952-471a-b3d5-354e50a37b5a"
+   ],
+   "zverejnene": "2026-12-09",
+   "spis": "",
+   "temy": [
+    "Turistická infraštruktúra"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie",
+    "Objednávka PD / štúdie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [
+    1000000.0,
+    500000.0,
+    2500.0,
+    1500.0,
+    1000.0
+   ],
+   "ukazky": [
+    "…tný stavebný objekt sadových úprav, ktorý nie je predmetom tohto povoľovacieho konania. Okružná križovatka a hlavná cesta vrátane súbežného cyklochodníka je predmetom stavby Rekreačná zóna – Huncovské drevenice – I. etapa, ktoré sú predmetom samostatného povoľovacieho konania. Úseky A, B, C – prístupové cesty k …"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Sady Nad Torysou",
+   "statut": "OBEC",
+   "okres": "Košice",
+   "kraj": "Košický kraj",
+   "kod": "521965",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Sady Nad Torysou",
+   "nejednoznacny_nazov": false,
+   "title": "VV - Rozhodnutie vodnej stavby \"Sady nad Torysou Byster -Rozšírenie vodovodu IBV Konopiská\"",
+   "url": "https://cuet.slovensko.sk/en/dokument/7b579aa1-30e7-44d6-be6f-86a6525dee34",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/523824e4-dbd4-4e4d-a284-fef0aa0ff905"
+   ],
+   "zverejnene": "2026-12-10",
+   "spis": "",
+   "temy": [
+    "Oplotenie",
+    "Park / oddych"
+   ],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie",
+    "Objednávka PD / štúdie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…trasované v komunikácii na parcele č. 957/1, ktorú bude križovať, odtiaľ bude trasa vedená v zatrávnenej pôde a spevnenej komunikácii popri oploteniach RD. Potrubie bude v mieste križovania pod komunikáciou uložené v chráničke HDPE PE100-RC DN/OD 200 x 18,2 mm PN10 SDR17 v dĺžke 4,2 m. Chránička sa po vložení …",
+    "…ojok riešiť elektrofúznym sedlom DN100/25, resp. DN80/25. - Zariadenia verejného vodovodu riešiť výlučne na parcelách, ktoré majú charakter verejného priestranstva a na týchto parcelách zriadiť vecné bremeno v prospech VVS, a.s. - V prípade, ak pred vypracovaním projektovej dokumentácie nebol vytýčený verejný vodovod príp…"
    ]
   },
   {
@@ -509,43 +615,45 @@
    "kod": "524140",
    "institucia_cuet": "Mesto Prešov (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Oznámenie o začatí stavebného konania",
-   "url": "https://cuet.slovensko.sk/en/dokument/cd189367-2b33-44a1-898f-0a6b728a34ff",
+   "title": "Rozhodnutie",
+   "url": "https://cuet.slovensko.sk/en/dokument/d40ef701-549a-423c-865c-03e977a7149c",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/93488218-70ae-4302-8c2b-b472f29d3e25"
+    "https://cuet.slovensko.sk/en/priloha/uloz/f6cbc79c-61ec-4de8-ab1a-b48eb93d1264"
    ],
-   "zverejnene": "2026-12-08",
+   "zverejnene": "2026-12-10",
    "spis": "OVS/185/173600/2026",
-   "temy": [],
+   "temy": [
+    "Oplotenie"
+   ],
    "typ": [
     "Návrh VZN / zámer",
     "Stavebný zámer / konanie"
    ],
-   "projekcia": false,
-   "firmy": [
-    "Stavoprojekt Prešov"
-   ],
+   "projekcia": true,
+   "firmy": [],
    "sumy_eur": [],
-   "ukazky": []
+   "ukazky": [
+    "… múr v km 0,039-0,269 a 0,337-0,538 vľavo a v km 0,375-0,535 vpravo SO 254-00 Protihluková stena vľavo v km 3,180-3,800 SO 316-00 Prekládky oplotení SO 401-00 Tunel Bikoš SO 401-00-01 Južný portál SO 401-00-011 Južný portál na razenie a HTÚ SO 401-00-012 Konečné terénne a vegetačné úpravy SO 401-00-02 Sever…",
+    "…-00 Protihluková stena vľavo v km 3,180-3,800 k.ú. Veľký Šariš KN-C: 2212/13, 2212/37, 5621/4, 2212/12, 2851/3, 2428/23 SO 316-00 Prekládky oplotení k.ú. Veľký Šariš KN-C: 2853/3, 2853/4, 2431/39 SO 401-00 Tunel Bikoš SO 401-00-01 Južný portál k.ú. Veľký Šariš KN-C: 3897/2, 2435/151 4 SO 401-00-011 Južný po…"
+   ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Nemešany",
+   "obec": "Ruskov",
    "statut": "OBEC",
-   "okres": "Levoča",
-   "kraj": "Prešovský kraj",
-   "kod": "543381",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Nemešany",
+   "okres": "Košice",
+   "kraj": "Košický kraj",
+   "kod": "521957",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Ruskov",
    "nejednoznacny_nazov": false,
-   "title": "Zápisnica z 26 zasadnutia OZ, 2026 konaného dňa 07.10.2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/50f3220f-ae8d-4dfb-8c78-55971e59c34b",
+   "title": "Pozvánka na zasadnutie OZ dňa 14.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/d46e4e08-6394-4dc6-838c-61eecfb7d568",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/683fffe3-bc46-4e08-a383-5cf2912381d9"
+    "https://cuet.slovensko.sk/en/priloha/uloz/fd2cb435-34d1-4fdf-833b-5cfaa418725b"
    ],
-   "zverejnene": "2026-12-08",
+   "zverejnene": "2026-12-10",
    "spis": "",
    "temy": [
-    "Detské ihrisko",
     "Dotácia / výzva"
    ],
    "typ": [
@@ -556,59 +664,40 @@
    ],
    "projekcia": false,
    "firmy": [],
-   "sumy_eur": [
-    1000000.0,
-    500000.0,
-    200000.0,
-    50000.0,
-    10000.0
-   ],
+   "sumy_eur": [],
    "ukazky": [
-    "…e obec tento kamerový systém ?p. starostka odpovedala - nie k tomu netreba človeka a sú problémové časti v obci ako cintorín plus máme nove ihrisko a dochádza k poškodeniu jednotlivých prvkov., - p. poslanec Gallovič - kvôli vandalizmu treba dať kamery Starostka obce predniesla návrh uznesenia: Obecné zast…",
-    "…eľa a overovateľov zápisnice 4. Kontrola plnenia uznesení 5. Plán hospodárskeho rozvoja obce a Komunitný plán sociálnych služieb 6. Podanie žiadosti o poskytnutie regionálneho príspevku pre prioritný okres Levoča 7. Úprava rozpočtu 8. Pripomienky občanov 9. Interpelácia poslancov 10. Rôzne – informácia o podaných žiadost…",
-    "…snice 4. Kontrola plnenia uznesení 5. Plán hospodárskeho rozvoja obce a Komunitný plán sociálnych služieb 6. Podanie žiadosti o poskytnutie regionálneho príspevku pre prioritný okres Levoča 7. Úprava rozpočtu 8. Pripomienky občanov 9. Interpelácia poslancov 10. Rôzne – informácia o podaných žiadostiach 11. Diskusia 12. Z…"
+    "…: 1. Otvorenie. 2. Schválenie programu zasadania, overovateľov zápisnice a menovanie zapisovateľa 3. Kontrola plnenia prijatých uznesení 4. Žiadosti o dotácie (ŽSS Olšava, o.z. Vlakopark Ruskov, TJ Lokomotíva Ruskov, DHZ Ruskov) 5. Žiadosť o finančný príspevok (DHZ, JDS) 6. Návrh rozpočtu obce Ruskov na roky 2027-202…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Helcmanovce",
+   "obec": "Hranovnica",
    "statut": "OBEC",
-   "okres": "Gelnica",
-   "kraj": "Košický kraj",
-   "kod": "526541",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Helcmanovce",
+   "okres": "Poprad",
+   "kraj": "Prešovský kraj",
+   "kod": "523518",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Hranovnica",
    "nejednoznacny_nazov": false,
-   "title": "Návrh- Rozpočet obce Helcmanovce 2027-2029",
-   "url": "https://cuet.slovensko.sk/en/dokument/bc46663e-45cf-464e-9d98-91fd2623411f",
+   "title": "Rozhodnutie o predĺžení platnosti stavebného povolenia a o zmene stavby pred dokončením – „Zberný dvor Spišské Bystré“ (verejná vyhláška)",
+   "url": "https://cuet.slovensko.sk/en/dokument/546d92ee-072c-44bf-8d0d-634efe909b33",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/b180baa9-5612-4081-84fb-64d3c0bab647"
+    "https://cuet.slovensko.sk/en/priloha/uloz/c0a2e1a2-aa96-4bea-bcc2-2a6b93304c6b"
    ],
-   "zverejnene": "2026-12-08",
+   "zverejnene": "2026-12-10",
    "spis": "",
    "temy": [
-    "Detské ihrisko",
-    "Športovisko",
-    "Park / oddych"
+    "Dotácia / výzva"
    ],
    "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
+    "Verejné obstarávanie",
+    "Stavebný zámer / konanie"
    ],
-   "projekcia": true,
+   "projekcia": false,
    "firmy": [],
-   "sumy_eur": [
-    2231056.0,
-    1124682.0,
-    925861.0,
-    823528.0,
-    642185.0
-   ],
+   "sumy_eur": [],
    "ukazky": [
-    "…ančné operácie......................................................... 280 254 € Prevod prostriedkov z peňažných fondov – z rezervného fondu 55 000 €. Zostatok z predchádzajúcich rokov vo výške 25 254 €, jedná sa o pravdepodobný prebytok roku 2026. Prijaté úvery............................................…",
-    "…229 Ďalšie administratívne poplatky a iné poplatky 0 0 0 0 0 0 0 0 0 0 005 Za znečisťovanie ovzdušia 0 0 230 Kapitálové príjmy 1 763 3 026 0 0 0 0 0 0 0 0 231 Príjem z predaja kapitálových aktív 233 Príjem z predaja pozemkov a nehmotných aktív 1 763 3 026 0 0 0 0 0 0 0 0 001 Z predaja urnových 429 001 Z preda…",
-    "…880 €.......................................................................... 5 2.1.4 Daň za užívanie verejného priestranstva ..………………………… 530 € ..................................................................... 5 2.1.5 Daň za ubytovanie ..………………………………………………….. 1 640 € ................................................…",
-    "…priestranstva ..………………………… 530 € - vychádza z návrhu všeobecné záväzného nariadenia obce Helcmanovce č.01/2026 o miestnych daniach na území obce Helcmanovce Sadzba dane za užívanie verejného priestranstva je za každý aj začatý m2 osobitne užívaného verejného priestranstva a za každý aj začatý deň: a) v prípade osobitného …"
+    "…vebného povolenia do 20.09.2028 a lehotu na dokončenie stavby do 31.12.2028. Žiadosť odôvodnil tým, že stavba je financovaná z prostriedkov nenávratného finančného príspevku a vzhľadom na administratívne prieťahy pri kontrole verejného obstarávania riadiacim orgánom sa nepodarí dodržať pôvodne plánovaný termín začatia výstavby. Kon…",
+    "…vody uvádzané stavebníkom – administratívne prieťahy pri kontrole verejného obstarávania riadiacim orgánom v rámci projektu financovaného z nenávratného finančného príspevku – považuje stavebný úrad za opodstatnené. Predĺžením lehôt nebudú ohrozené verejné záujmy ani neprimerane obmedzené alebo ohrozené práva a oprávnené záujmy úča…"
    ]
   }
  ]
