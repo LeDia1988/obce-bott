@@ -1,0 +1,42 @@
+[
+ {
+  "who": "Obec Kysta (Helena Borčíková, starostka)",
+  "task": "Zavolať starostke a ponúknuť cenovú ponuku na oplotenie cintorína z príspevku MIRRI.",
+  "deal": "KE-Z-168: regionálny príspevok MIRRI 28 000 €, zmluva v CRZ 9. 12. 2026, dodávateľ nezistený; tel. +421 56 679 4412.",
+  "typ": "Zavolať",
+  "term": "2026-12-11",
+  "druh": "uloha"
+ },
+ {
+  "who": "Mesto Michalovce (Miroslav Bočinec, kontakt zo súťaže)",
+  "task": "Po 10:00 pozrieť v IS EVO zápisnicu z otvárania ponúk Hrádok II. (uchádzači, ceny).",
+  "deal": "KE-Z-137: súťaž Revitalizácia lokality Hrádok II., PHZ 843 832,91 € bez DPH, ÚVO 568342, otváranie 10. 12. 10:00.",
+  "typ": "Iné",
+  "term": "2026-12-10",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Ložín (starostka)",
+  "task": "Zavolať starostke, či sú prvky na rozšírenie detského ihriska v parku už dodané, a ak nie, ponúknuť zostavu.",
+  "deal": "KE-Z-170: projekt na webe obce z 30. 9. 2026, suma a dodávateľ neoverené; tel. +421 902 918 700.",
+  "typ": "Zavolať",
+  "term": "2026-12-10",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Pakostov (obecný úrad)",
+  "task": "Otvoriť v ÚVO zákazku Multifunkčné ihrisko a zistiť, či beží lehota na ponuky.",
+  "deal": "PO-Z-080: zákazka zverejnená v ÚVO 12. 11. 2026, typ oznámenia a lehota neoverené.",
+  "typ": "Iné",
+  "term": "2026-12-10",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Leles (obecný úrad)",
+  "task": "Overiť na webe obce, či ihrisko MŠ z dotácie Ihrisko pre každé dieťa 2026 už má zmluvu o dielo.",
+  "deal": "KE-Z-069: dotácia MPSVR 50 000 €, PHSR uvádza ihrisko MŠ cca 90 000 €, ZoD nenájdená.",
+  "typ": "Iné",
+  "term": "2026-12-10",
+  "druh": "preverit"
+ }
+]

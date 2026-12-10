@@ -1,0 +1,200 @@
+{
+ "datum": "2026-12-10",
+ "hlavny_bod": "Kysta (Trebišov) dostala regionálny príspevok MIRRI 28 000 € na oplotenie cintorína. Zmluva je účinná od 10. 12. 2026 a dodávateľ zatiaľ nie je známy, takže je čas zavolať starostke Helene Borčíkovej (dnes večer má obec aj OZ k ihrisku IPKD 2027).",
+ "vysledok": "3 nové zámery (Kysta B, Ložín B, Slavkovce C), 0 nových otvorených zákaziek, 1 podstatná zmena (Tušická Nová Ves, naša zákazka), 0 nových príležitostí A",
+ "polozky": [
+  {
+   "id": "KE-Z-168",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Kysta – oplotenie cintorína, príspevok MIRRI 28 000 €",
+   "obec": "Kysta",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "28 000 € regionálny príspevok (max. výška, nie celý projekt)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Helena Borčíková, starostka, +421 56 679 4412, obeckysta@azet.sk (web obce)",
+   "text": "Obec Kysta podpísala s MIRRI zmluvu o regionálnom príspevku na projekt Oplotenie cintorína Kysta. Zmluva CEZ 2743/2026 je v CRZ od 9. 12. 2026 a účinná od 10. 12. 2026. Príspevok je najviac 28 000 €. Dodávateľ oplotenia zatiaľ nie je zverejnený.",
+   "odporucanie": "Zavolaj starostke a zisti dĺžku a typ oplotenia. Transparentne pošli cenovú ponuku na oplotenie s bránami.",
+   "zdroje": [
+    {
+     "nazov": "CRZ – Zmluva o poskytnutí regionálneho príspevku 2026/28",
+     "url": "https://www.crz.gov.sk/zmluva/13191922/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-170",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Ložín – rozšírenie detského ihriska v parku",
+   "obec": "Ložín",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "starostka obce, +421 902 918 700, starosta.lozin@gmail.com (web obce)",
+   "text": "Na webe obce je v sekcii Projekty článok Rozšírenie detského ihriska športovo-hracími prvkami v obecnom parku z 30. 9. 2026. Zdroj peňazí, suma ani dodávateľ sa dnes nedali overiť, stránka projektu nebola dostupná. Projekt v registri doteraz nebol.",
+   "odporucanie": "Zavolaj starostke a zisti, či sú prvky už dodané. Ak nie, ponúkni zostavu športovo-hracích prvkov s dopadovou plochou.",
+   "zdroje": [
+    {
+     "nazov": "Web obce Ložín – Projekty (30. 9. 2026)",
+     "url": "https://obeclozin.sk/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-171",
+   "sekcia": "zamery",
+   "priorita": "C",
+   "nazov": "Slavkovce – nová oddychová zóna, pokračuje 2027",
+   "obec": "Slavkovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "obecný úrad, slavkovce@minet.sk",
+   "text": "Obecné noviny Slavkovčan 2026 píšu o novej oddychovej zóne v rómskom sústredení. Pozemok obec čistí od septembra 2026 svojpomocne. Realizácia má pokračovať v roku 2027. Financovanie nie je uvedené.",
+   "odporucanie": "Po zverejnení rozpočtu 2027 pošli obci e-mailom ponuku mobiliáru a jednoduchých herných prvkov pre zónu.",
+   "zdroje": [
+    {
+     "nazov": "Slavkovčan 2026 (PDF)",
+     "url": "https://obecslavkovce.sk/wp-content/uploads/2026/12/SLAVKOVCAN_2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-091",
+   "sekcia": "nase",
+   "priorita": "A",
+   "nazov": "Tušická Nová Ves – oddychová zóna v rozpočte 2027",
+   "obec": "Tušická Nová Ves",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "26 730 € v rozpočte 2027 (EF 25 139 € + obec 1 591 €)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "Obec zverejnila 9. 12. 2026 schválený rozpočet 2027 až 2029. V kapitálových výdavkoch 2027 je Oddychová zóna pre obyvateľov obce 26 730 €. Ide o dotáciu Environmentálneho fondu 25 139 € a spoluúčasť obce 1 591 €. ZoD na zónu má Sociálny podnik Malčice (zverejnená 19. 11. 2026).",
+   "odporucanie": "Peniaze sú v schválenom rozpočte na rok 2027. Dohodni so Sociálnym podnikom Malčice a obcou termín realizácie.",
+   "zdroje": [
+    {
+     "nazov": "Schválený rozpočet 2027–2029 (PDF)",
+     "url": "https://www.tusickanovaves.sk/files/2026-12-09-120414-Schv__len___rozpo__et_2027-2028-2029.pdf"
+    },
+    {
+     "nazov": "ZoD Zelená oddychová zóna",
+     "url": "https://www.tusickanovaves.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=218791"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-169",
+   "sekcia": "nase",
+   "priorita": "B",
+   "nazov": "Višňov – oplotenie cintorína, príspevok MIRRI 20 000 €",
+   "obec": "Višňov",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "20 000 € regionálny príspevok MIRRI",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Marta Pejová, starostka, +421 56 678 3409, info@visnov.sk",
+   "text": "Obec Višňov uzavrela 9. 12. 2026 zmluvu o regionálnom príspevku č. 2738/2026 na Rekonštrukciu oplotenia cintorína. Príspevok je 20 000 €. Je to ďalší projekt popri oplotení ihriska (dotácia 3 482 €, KE-Z-111).",
+   "odporucanie": "Dohodni so starostkou dodávku oplotenia cintorína spolu s oplotením ihriska.",
+   "zdroje": [
+    {
+     "nazov": "Web obce – zmluva 2738/2026",
+     "url": "https://www.visnov.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=224466"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., otváranie ponúk dnes",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "843 832,91 € bez DPH, PHZ celej zákazky",
+   "lehota": "2026-12-10",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk, +421 905 289 212 (z oznámenia)",
+   "text": "Lehota ponúk v súťaži Revitalizácia lokality Hrádok II. etapa skončila 9. 12. 2026 o 23:59. Otváranie ponúk je dnes 10. 12. o 10:00 v IS EVO. Zákazka nie je rozdelená na časti.",
+   "odporucanie": "Po 10:00 pozri v IS EVO zápisnicu z otvárania ponúk. Zisti počet uchádzačov a ceny. Otázky len cez EVO.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-080",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Pakostov – multifunkčné ihrisko v ÚVO",
+   "obec": "Pakostov",
+   "okres": "Humenné",
+   "kraj": "PO",
+   "suma": "nezistená (úver 15 000 € na dokončovacie práce, OZ 24. 6. 2026)",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "Obecný úrad Pakostov",
+   "text": "Obec Pakostov zverejnila 12. 11. 2026 v ÚVO zákazku MULTIFUNKČNÉ IHRISKO. Typ oznámenia, hodnota ani lehota sa zatiaľ nedali overiť.",
+   "odporucanie": "Otvor zákazku v ÚVO a zisti, či je to výzva s lehotou alebo už výsledok. Ak beží, priprav ponuku cez oficiálny systém.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO – zákazky obce Pakostov",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/545926"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-069",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Leles – ihrisko MŠ (IPKD 2026), dodávateľ?",
+   "obec": "Leles",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "50 000 € dotácia MPSVR; ihrisko MŠ cca 90 000 € (PHSR)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Leles má schválenú dotáciu Ihrisko pre každé dieťa 2026 (50 000 €). Upravený PHSR z 27. 10. 2026 uvádza ihrisko MŠ za približne 90 000 € so spolufinancovaním obce. Zmluvu o dielo sa doteraz nepodarilo nájsť.",
+   "odporucanie": "Pozri zmluvy na webe obce Leles. Ak ZoD nie je, zavolaj na obec a zisti stav obstarávania.",
+   "zdroje": [
+    {
+     "nazov": "PHSR Leles 2024–2028 (PDF)",
+     "url": "https://www.obecleles.sk/files/2026-10-27-234936-PHSR_Leles_2024_2028_upravena_titulna_strana.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-033",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Ždaňa – športový areál ZŠ, schválenie rozpočtu 2027",
+   "obec": "Ždaňa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "200 910 € príjem v návrhu rozpočtu 2027 na areál ZŠ",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "obecný úrad, info@zdana.sk",
+   "text": "Návrh rozpočtu 2027 až 2029 počíta s príjmom 200 910 € na modernizáciu športovo-rekreačného areálu ZŠ. Termín schválenia rozpočtu a súťaže na zhotoviteľa zatiaľ nie je známy.",
+   "odporucanie": "Sleduj web obce, kedy OZ schváli rozpočet 2027. Potom sa spýtaj na termín súťaže na areál.",
+   "zdroje": [
+    {
+     "nazov": "CUET – Návrh rozpočtu 2027-2029",
+     "url": "https://cuet.slovensko.sk/en/dokument/26e7549c-01ec-4cfd-8e37-3640fd05e932"
+    }
+   ]
+  }
+ ]
+}
