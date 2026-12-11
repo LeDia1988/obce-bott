@@ -1,0 +1,66 @@
+[
+ {
+  "who": "Obec Belá nad Cirochou (starosta, +421 57 768 31 26)",
+  "task": "Zavolať starostovi a ponúknuť návrh detského multifunkčného ihriska v rozsahu dotácie 50 000 €.",
+  "deal": "PO-Z-136: dotácia MF SR 50 000 € (zmluva 2026/2635 z 9. 12. 2026), zhotoviteľ zatiaľ nie je.",
+  "typ": "Zavolať",
+  "term": "2026-12-11",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Sečovská Polianka (Michal Urban, starosta, +421 57 449 71 47)",
+  "task": "Zavolať pred OZ 14. 12. a ponúknuť návrh inkluzívneho ihriska do žiadosti IPKD.",
+  "deal": "PO-Z-137: OZ 14. 12. 2026 bod 13 schvaľuje žiadosť Ihrisko pre každé dieťa a spolufinancovanie (CUET).",
+  "typ": "Zavolať",
+  "term": "2026-12-11",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Zemplínske Jastrabie (RNDr. Daniel Kenderka, starosta, +421 56 668 19 90)",
+  "task": "Zavolať pred OZ 15. 12., zistiť rozsah oplotenia cintorína a ponúknuť cenovú ponuku.",
+  "deal": "KE-Z-173: OZ 15. 12. 2026 bod 15 spolufinancovanie projektu oplotenia cintorína; suma nezistená.",
+  "typ": "Zavolať",
+  "term": "2026-12-14",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Vysoká nad Uhom (projektant Ing. Tomáš Venhač, Ateliér 23 plus s.r.o., Snina)",
+  "task": "Osloviť projektanta a starostu, zistiť financovanie a termín obstarania parku s workoutom a detskými prvkami.",
+  "deal": "KE-Z-172: stavebný zámer s workoutom 264 m², detskými prvkami, mobiliárom a oplotením; pojednávanie 12. 1. 2027.",
+  "typ": "Zavolať",
+  "term": "2026-12-15",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Brzotín (obecný úrad, +421 58 733 12 02)",
+  "task": "Po OZ 14. 12. vyžiadať uznesenie k podaniu žiadosti IPKD.",
+  "deal": "KE-Z-176: naša obec, OZ 14. 12. 2026 bod 17 schvaľuje žiadosť Ihrisko pre každé dieťa.",
+  "typ": "Poslať",
+  "term": "2026-12-16",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Kechnec (starosta@kechnec.sk, +421 55 728 25 12)",
+  "task": "Overiť na webe obce, či ihrisko z IPKD 2026 už má zmluvu o dielo; ak nie, zavolať.",
+  "deal": "KE-Z-051: schválená dotácia IPKD 2026, ZoD v dátach CRZ nenájdená.",
+  "typ": "Iné",
+  "term": "2026-12-11",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Zboj (obec@zboj.sk, +421 57 769 41 16)",
+  "task": "Overiť na webe obce, či ihrisko z IPKD 2026 už má zmluvu o dielo; ak nie, zavolať.",
+  "deal": "PO-Z-024: schválená dotácia IPKD 2026, ZoD v dátach CRZ nenájdená.",
+  "typ": "Iné",
+  "term": "2026-12-11",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Vyšná Sitnica (obecný úrad)",
+  "task": "Nájsť kontakt na starostu a overiť, či ihrisko z IPKD 2026 už má zmluvu o dielo.",
+  "deal": "PO-Z-016: schválená dotácia IPKD 2026, ZoD v dátach CRZ nenájdená, kontakt chýba.",
+  "typ": "Iné",
+  "term": "2026-12-11",
+  "druh": "preverit"
+ }
+]
