@@ -1,78 +1,8 @@
 {
- "datum": "2026-12-11",
- "obstaravania": [
-  {
-   "cpv": "",
-   "datum": "11.12.2026",
-   "nazov": "Stavebné práce - Stavba Mestský cintorín - oplotenie",
-   "nuts": "",
-   "obec": "Bardejov",
-   "obstaravatel": "Mesto Bardejov",
-   "okres": "Bardejov",
-   "projekcia": false,
-   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/560746?cHash=f4cd269ff98ddd22713df417f1e7b161",
-   "zdroj": "ÚVO"
-  },
-  {
-   "datum": "2026-12-11",
-   "nazov": "Slovensko – Nábytok – DNS - Nábytok",
-   "obec": "",
-   "obstaravatel": "Univerzita Pavla Jozefa Šafárika v Košiciach",
-   "okres": "",
-   "projekcia": false,
-   "url": "https://ted.europa.eu/sk/notice/-/detail/863783-2026",
-   "zdroj": "TED (EÚ)"
-  }
- ],
- "prepojenia": [
-  {
-   "datum": "10. December 2026",
-   "dodavatel": "FUN & PLAY s. r. o.",
-   "firma": "Fun&Play",
-   "nazov": "ZMLUVA O DIELO ZMLUVA O DIELO § 536",
-   "obec": "Zboj",
-   "objednavatel": "Obec Zboj",
-   "okres": "Snina",
-   "relevantne": false,
-   "suma": "51 988,88 €",
-   "typ": "konkurencia",
-   "url": "https://www.crz.gov.sk/zmluva/13204040/"
-  }
- ],
+ "datum": "2026-12-12",
+ "obstaravania": [],
+ "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [
-  {
-   "kategoria": "fond",
-   "nazov": "Príprava výzvy na rok 2027, podpora pre TIPOSBET ARENA Košice i Osrblie",
-   "temy": [],
-   "url": "https://www.fnps.sk/aktuality/priprava-vyzvy-na-rok-2027-podpora-pre-tiposbet-arena-kosice-i-osrblie",
-   "zdroj": "Fond na podporu športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "agregátor",
-   "nazov": "Nová výzva Dotácia na hudobné projekty detí a mládeže (2027) Dotácia podporuje tvorbu a verejné uvedenie hudobných diel a koncerty detských a mládežníckych interpretov a zoskupení. Určená je organizáciám pôsobiacim v hudobnom umení a vo výchove a kultúrnom vzdelávaní detí a mládeže… Výška dotácie 15",
-   "temy": [],
-   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-hudobne-projekty-deti-a-mladeze-2027",
-   "zdroj": "GrantExpert – prehľad výziev",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "agregátor",
-   "nazov": "Nová výzva Dotácia na kultúru maďarskej a rómskej menšiny (2027) Výzva podporuje projekty a štipendiá pre maďarskú a rómsku národnostnú menšinu zamerané na zachovanie, ochranu a rozvoj identity a kultúrnych hodnôt a na výchovu a vzdelávanie k právam osôb patriacich k národnostným menšin… Výška dotác",
-   "temy": [],
-   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-kulturu-madarskej-a-romskej-mensiny-2027",
-   "zdroj": "GrantExpert – prehľad výziev",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "agregátor",
-   "nazov": "Nová výzva Dotácia na prehliadky a súťaže pre deti a mládež (2026) Dotácia podporuje organizovanie prehliadok, súťaží a festivalov prezentujúcich umelecké aktivity detí a mládeže v rôznych umeleckých oblastiach počas roka 2027. Výška dotácie 100 000 € Miera dotácie 90 % Ostáva dní 31 Od 8.12.2026 Do",
-   "temy": [],
-   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-prehliadky-a-sutaze-pre-deti-a-mladez-2026",
-   "zdroj": "GrantExpert – prehľad výziev",
-   "zhoda_tem": false
-  }
- ],
+ "vyzvy": [],
  "zmluvy": []
 }
