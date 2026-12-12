@@ -1,0 +1,196 @@
+{
+ "datum": "2026-12-12",
+ "hlavny_bod": "Cabov (Vranov nad Topľou) má na OZ 15. 12. 2026 žiadosť Ihrisko pre každé dieťa so spolufinancovaním (bod 11) aj modernizáciu autobusovej zastávky z výzvy Milión pre malé obce (bod 12). Zavolaj starostovi v pondelok 14. 12. a ponúkni návrh ihriska aj prístrešku.",
+ "vysledok": "4 nové zámery (Cabov B, Lastovce B, naše obce Bidovce a Závadka), 0 nových otvorených zákaziek, 3 podstatné zmeny (Zboj zadané konkurencii, Cabov zastávka, Snina rozpočet 2027), 0 nových príležitostí A",
+ "polozky": [
+  {
+   "id": "PO-Z-138",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Cabov – OZ 15. 12. žiadosť IPKD + zastávka",
+   "obec": "Cabov",
+   "okres": "Vranov nad Topľou",
+   "kraj": "PO",
+   "suma": "nezistená (žiadosť IPKD a spolufinancovanie)",
+   "lehota": "2026-12-15",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad Cabov, info@cabov.sk, +421 57 488 06 42",
+   "text": "Pozvánka na 2. zasadnutie OZ Cabov je z 10. 12. 2026. OZ bude 15. 12. 2026 o 17:30. Bod 11 je projekt Ihrisko pre každé dieťa, žiadosť o dotáciu a spolufinancovanie. Bod 12 je dotácia MIRRI z výzvy č. 1/2026/SRR Milión pre malé obce na modernizáciu autobusovej zastávky. Suma ani rozsah v pozvánke nie sú.",
+   "odporucanie": "Zavolaj starostovi v pondelok 14. 12. pred OZ. Ponúkni návrh inkluzívneho ihriska do žiadosti a prístrešok na zastávku (PO-Z-093).",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka na OZ 15. 12. 2026, body 11 a 12",
+     "url": "https://obec.dobraobec.sk/files/39/dokumenty/5ad91_Pozvánka na 2. zasadnutie OZ, ktoré sa uskutoční 15.12.2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-177",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Lastovce – OZ 13. 12. príprava žiadosti IPKD 2027",
+   "obec": "Lastovce",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "nezistená (spolufinancovanie IPKD 2027)",
+   "lehota": "2026-12-13",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad Lastovce, obeclastovce@gmail.com, +421 56 670 22 42",
+   "text": "Pozvánka na OZ Lastovce je zverejnená 10. 12. 2026. Zasadnutie je v nedeľu 13. 12. o 16:00 v ZŠ (v pozvánke je preklep rok 2023). Bod 26 je informácia o pripravovanej žiadosti Ihrisko pre každé dieťa 2027 a zabezpečenie spolufinancovania. Na tom istom OZ je aj návrh rozpočtu 2027 až 2029 (bod 25).",
+   "odporucanie": "Zavolaj na obec v pondelok 14. 12. a zisti, čo OZ k žiadosti schválilo. Ponúkni návrh inkluzívneho ihriska a podklady do žiadosti IPKD 2027.",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka na OZ 13. 12. 2026, bod 26",
+     "url": "https://obeclastovce.sk/files/2026-12-10-204703-Pozv__nka_na_OZ_1312.pdf"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-003",
+   "sekcia": "rozpocty",
+   "priorita": "B",
+   "nazov": "Snina – návrh rozpočtu 2027: ihriská a vnútroblok",
+   "obec": "Snina",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "62 421 € príjem 2027 na vnútroblok Kukučínova; výdavky podprogramu 12.7 neoverené",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Mestský úrad Snina (kontakt neoverený)",
+   "text": "Mesto Snina zverejnilo 11. 12. 2026 v CUET návrh rozpočtu na roky 2027 až 2029. Rozpočet je zatiaľ len návrh. Má samostatný podprogram 12.7 Detské a workoutové ihriská. Sumu podprogramu sme nevedeli overiť, príloha sa nedala stiahnuť. V príjmoch 2027 je 62 421 € na projekt Vodozádržné opatrenia vo vnútrobloku Kukučínova.",
+   "odporucanie": "Zavolaj na odbor výstavby mesta Snina a zisti, čo je v podprograme 12.7 na rok 2027. Opýtaj sa aj na termín obstarania vnútrobloku Kukučínova.",
+   "zdroje": [
+    {
+     "nazov": "CUET – Návrh rozpočtu mesta Snina 2027–2029",
+     "url": "https://cuet.slovensko.sk/en/dokument/5a73caf6-acd7-434f-b110-0e362f78046f"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-178",
+   "sekcia": "nase",
+   "priorita": "B",
+   "nazov": "Bidovce – OZ 16. 12. spolufinancovanie workout ihriska",
+   "obec": "Bidovce",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "nezistená (spoluúčasť obce)",
+   "lehota": "2026-12-16",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad Bidovce (kontakt v databáze chýba)",
+   "text": "Bidovce je naša obec. OZ bude v stredu 16. 12. 2026 o 16:30. Bod 8 je spolufinancovanie projektu Workout ihrisko v obci Bidovce. Pozvánka je v CUET od 10. 12. 2026.",
+   "odporucanie": "Po OZ 16. 12. si vyžiadaj uznesenie o spolufinancovaní. Priprav podklady k realizácii workoutu.",
+   "zdroje": [
+    {
+     "nazov": "CUET – Pozvánka na OZ Bidovce 16. 12. 2026, bod 8",
+     "url": "https://cuet.slovensko.sk/en/dokument/b44f9919-d9a8-401d-931b-5bd00ad7765a"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-179",
+   "sekcia": "nase",
+   "priorita": "B",
+   "nazov": "Závadka – MIRRI 9 999 € na obnovu zastávok",
+   "obec": "Závadka",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "9 999,06 € regionálny príspevok MIRRI",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Jana Dziaková, starostka, obeczavadka36@gmail.com, +421 905 193 368",
+   "text": "Závadka uzavrela 10. 12. 2026 s MIRRI zmluvu o regionálnom príspevku č. 2129/2026. Projekt je Obnova autobusových zastávok v obci Závadka. Príspevok je 9 999,06 €. Zmluva je na webe obce od 11. 12. 2026.",
+   "odporucanie": "Dohodni so starostkou termín dodávky zastávok. Priprav podklady k obstaraniu.",
+   "zdroje": [
+    {
+     "nazov": "Web obce – zmluva 2129/2026",
+     "url": "https://www.zavadkaprimichalovciach.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=224824"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-024",
+   "sekcia": "konkurencia",
+   "priorita": "C",
+   "nazov": "Zboj – IPKD ihrisko zadané FUN & PLAY",
+   "obec": "Zboj",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "51 988,88 € s DPH (42 275,51 € bez DPH)",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "",
+   "text": "Obec Zboj podpísala 20. 11. 2026 zmluvu o dielo Ihrisko pre každé dieťa v obci Zboj s FUN & PLAY s. r. o. zo Stropkova. Cena je 51 988,88 € s DPH. Zmluva je v CRZ od 10. 12. 2026.",
+   "odporucanie": "Zákazka je zadaná. Len na vedomie.",
+   "zdroje": [
+    {
+     "nazov": "CRZ – ZoD č. 13204040",
+     "url": "https://www.crz.gov.sk/zmluva/13204040/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-051",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Kechnec – ihrisko IPKD 2026, dodávateľ?",
+   "obec": "Kechnec",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "45 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "starosta@kechnec.sk, +421 55 728 25 12",
+   "text": "Kechnec má schválenú dotáciu Ihrisko pre každé dieťa 2026. Zmluvu o dielo sme v dátach CRZ ani dnes nenašli.",
+   "odporucanie": "Pozri zmluvy na webe obce. Ak ZoD nie je, zavolaj, či už vybrali dodávateľa.",
+   "zdroje": [
+    {
+     "nazov": "Web obce Kechnec",
+     "url": "https://www.kechnec.sk"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-016",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Vyšná Sitnica – ihrisko IPKD 2026, dodávateľ?",
+   "obec": "Vyšná Sitnica",
+   "okres": "Humenné",
+   "kraj": "PO",
+   "suma": "45 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "nezistený",
+   "text": "Vyšná Sitnica má schválenú dotáciu Ihrisko pre každé dieťa 2026. Zmluvu o dielo sme v dátach CRZ ani dnes nenašli. Kontakt na obec chýba.",
+   "odporucanie": "Nájdi telefón na starostu. Ak ZoD nie je, zavolaj a ponúkni zostavu.",
+   "zdroje": [
+    {
+     "nazov": "Register – databáza IPKD 2026",
+     "url": "https://www.crz.gov.sk"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., výsledok otvárania ponúk",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "PHZ 843 832,91 € bez DPH",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk (len cez IS EVO)",
+   "text": "Ponuky do súťaže Revitalizácia lokality Hrádok II. sa otvárali 10. 12. 2026. Zápisnicu z otvárania v dátach stále nemáme.",
+   "odporucanie": "Otvor zápisnicu v IS EVO a zapíš si uchádzačov a ceny.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO – zákazka 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  }
+ ]
+}

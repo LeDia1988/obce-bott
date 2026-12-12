@@ -1,0 +1,34 @@
+[
+ {
+  "who": "Obec Cabov (obecný úrad, +421 57 488 06 42)",
+  "task": "Zavolať starostovi pred OZ 15. 12. a ponúknuť návrh inkluzívneho ihriska do žiadosti IPKD a prístrešok na zastávku.",
+  "deal": "PO-Z-138 a PO-Z-093: OZ 15. 12. 2026 bod 11 žiadosť IPKD so spolufinancovaním, bod 12 zastávka z výzvy Milión pre malé obce; sumy nezistené.",
+  "typ": "Zavolať",
+  "term": "2026-12-14",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Lastovce (obecný úrad, +421 56 670 22 42)",
+  "task": "Zistiť, čo OZ 13. 12. schválilo k žiadosti IPKD 2027, a ponúknuť návrh ihriska a podklady.",
+  "deal": "KE-Z-177: OZ 13. 12. 2026 bod 26 pripravovaná žiadosť Ihrisko pre každé dieťa 2027 a spolufinancovanie.",
+  "typ": "Zavolať",
+  "term": "2026-12-14",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Bidovce (obecný úrad)",
+  "task": "Po OZ 16. 12. vyžiadať uznesenie o spolufinancovaní workout ihriska.",
+  "deal": "KE-Z-178: naša obec, OZ 16. 12. 2026 bod 8 spolufinancovanie projektu Workout ihrisko (CUET).",
+  "typ": "Poslať",
+  "term": "2026-12-18",
+  "druh": "uloha"
+ },
+ {
+  "who": "Mesto Michalovce (Miroslav Bočinec, VO)",
+  "task": "Otvoriť v IS EVO zápisnicu z otvárania ponúk Hrádok II. a zapísať uchádzačov a ceny.",
+  "deal": "KE-Z-137: Revitalizácia lokality Hrádok II., PHZ 843 832,91 € bez DPH, ÚVO 568342, ponuky otvárané 10. 12. 2026.",
+  "typ": "Iné",
+  "term": "2026-12-14",
+  "druh": "preverit"
+ }
+]
