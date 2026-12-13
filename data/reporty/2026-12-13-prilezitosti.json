@@ -1,0 +1,137 @@
+{
+ "datum": "2026-12-13",
+ "hlavny_bod": "Nová Polhora (Košice-okolie) zverejnila návrh rozpočtu 2027–2029. Over spoluúčasť na inkluzívne ihrisko MPSVR (do 50 000 €) a zavolaj starostovi ešte pred koncom roka.",
+ "vysledok": "1 nový zámer (Ťahanovce K park, C), 0 nových otvorených zákaziek, 1 podstatná zmena (Nová Polhora návrh rozpočtu 2027–2029), 0 nových príležitostí A",
+ "polozky": [
+  {
+   "id": "KE-Z-139",
+   "sekcia": "rozpocty",
+   "priorita": "B",
+   "nazov": "Nová Polhora – návrh rozpočtu 2027–2029",
+   "obec": "Nová Polhora",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "žiadosť MPSVR max. 50 000 €, spoluúčasť min. 10 %",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "František Kubizniak, starosta",
+   "text": "Obec zverejnila návrh programového rozpočtu na roky 2027 až 2029. Zachytili sme ho 12. 12. 2026. Položky sa nepodarilo otvoriť, sú neoverené. OZ 24. 11. 2026 uznesením č. 91/2026 schválilo žiadosť MPSVR na inkluzívne ihrisko pre rok 2027.",
+   "odporucanie": "Otvor návrh a nájdi spoluúčasť na inkluzívne ihrisko. Zavolaj starostovi a ponúkni návrh ihriska ako podklad k žiadosti.",
+   "zdroje": [
+    {
+     "nazov": "Návrh programového rozpočtu 2027–2029",
+     "url": "https://novapolhora.sk/dokument/navrh_programovy-rozpocet-obce-na-roky-2027-2029/"
+    },
+    {
+     "nazov": "Uznesenia OZ 24. 11. 2026",
+     "url": "https://novapolhora.sk/wp-content/uploads/dokumenty/zapisnice-a-uznesenia-zo-zasadnuti-oz/uznesenia_24.11.2026-4za4vz.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-180",
+   "sekcia": "zamery",
+   "priorita": "C",
+   "nazov": "Ťahanovce – športovo-oddychový areál K park",
+   "obec": "Košice-Sídlisko Ťahanovce",
+   "okres": "Košice I",
+   "kraj": "KE",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "Miestny úrad, mutah@tahanovce.sk",
+   "text": "Na úradnej tabuli MČ je výzva na prieskum trhu: Príprava plochy pre športovo-oddychový areál K park, búracie a dokončovacie práce. Zachytené 12. 12. 2026. Dátum výzvy a lehota sú neoverené. Môže ísť o starší dokument.",
+   "odporucanie": "Pozri na úradnej tabuli dátum výzvy. Ak je areál nový, zisti, či bude mať ihrisko alebo workout a kto ho projektuje.",
+   "zdroje": [
+    {
+     "nazov": "Úradná tabuľa MČ Ťahanovce",
+     "url": "https://tahanovce.sk/uradna-tabula/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-118",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Nová Polhora – outdoor fitness prvky",
+   "obec": "Nová Polhora",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "dotácia z rozpočtu obce 2 000 € (2027)",
+   "lehota": "2026-12-31",
+   "istota": "stredná",
+   "kontakt": "František Kubizniak, starosta",
+   "text": "OZ 4. 11. 2026 doplnilo účel dotácie 2026 o outdoorové fitness prvky. Uznesením č. 98/2026 schválilo na rok 2027 dotáciu 2 000 € aj na fitness prvky. Nie je overené, či sú prvky kúpené.",
+   "odporucanie": "Pri hovore o rozpočte sa spýtaj aj na fitness prvky. Ak nie sú kúpené, ponúkni zostavu.",
+   "zdroje": [
+    {
+     "nazov": "Uznesenia OZ 24. 11. 2026",
+     "url": "https://novapolhora.sk/wp-content/uploads/dokumenty/zapisnice-a-uznesenia-zo-zasadnuti-oz/uznesenia_24.11.2026-4za4vz.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Hrádok II., výsledok otvárania ponúk",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "PHZ 843 832,91 € bez DPH",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk, +421 905 289 212",
+   "text": "Lehota na ponuky bola 9. 12. 2026. Otváranie bolo 10. 12. 2026 o 10:00 v IS EVO. Uchádzači a ceny zatiaľ nie sú v registri.",
+   "odporucanie": "Pozri v IS EVO zápisnicu z otvárania ponúk a zapíš uchádzačov a ceny.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-080",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Pakostov – multifunkčné ihrisko v ÚVO",
+   "obec": "Pakostov",
+   "okres": "Humenné",
+   "kraj": "PO",
+   "suma": "nezistená (úver 15 000 € na dokončovacie práce)",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "Obecný úrad Pakostov",
+   "text": "V ÚVO je od 12. 11. 2026 zákazka Multifunkčné ihrisko. Typ oznámenia, hodnota a lehota nie sú overené.",
+   "odporucanie": "Otvor zákazku v ÚVO a zisti, či ešte beží lehota na ponuky.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 545926",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/545926"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-136",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Belá nad Cirochou – detské multifunkčné ihrisko",
+   "obec": "Belá nad Cirochou",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "50 000 € dotácia MF SR (zmluva č. 2026/2635)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "starosta obce",
+   "text": "Obec uzavrela s MF SR zmluvu o dotácii č. 2026/2635, zverejnenú 9. 12. 2026. Zhotoviteľ ešte nie je obstaraný. Termín obstarania nie je známy.",
+   "odporucanie": "Ak si ešte nevolal starostovi, zavolaj a ponúkni návrh ihriska v rozsahu dotácie.",
+   "zdroje": [
+    {
+     "nazov": "Web obce – zmluvy",
+     "url": "https://www.belanadcirochou.sk/zverejnovanie/archiv-zmluv-faktur-a-objednavok"
+    }
+   ]
+  }
+ ]
+}
