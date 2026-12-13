@@ -1,22 +1,22 @@
 {
- "datum": "2026-12-12",
- "vygenerovane": "2026-12-12T15:56:27",
- "obdobie_od": "2026-12-09",
+ "datum": "2026-12-13",
+ "vygenerovane": "2026-12-13T14:43:26",
+ "obdobie_od": "2026-12-10",
  "prvy_beh": false,
  "strany": 80,
  "dokumenty": 800,
- "nasich": 6,
+ "nasich": 10,
  "chyby": [],
- "fulltext_ihrisko": 50,
- "fulltext_ihriska": 50,
+ "fulltext_ihrisko": 48,
+ "fulltext_ihriska": 44,
  "fulltext_workout": 2,
- "fulltext_multifunkčné": 17,
- "fulltext_oplotenie": 37,
- "fulltext_mobiliár": 9,
- "fulltext_lavičky": 13,
- "fulltext_zastávka": 10,
- "fulltext_revitalizácia": 23,
- "fulltext_oddychová zóna": 50,
+ "fulltext_multifunkčné": 15,
+ "fulltext_oplotenie": 25,
+ "fulltext_mobiliár": 8,
+ "fulltext_lavičky": 11,
+ "fulltext_zastávka": 6,
+ "fulltext_revitalizácia": 21,
+ "fulltext_oddychová zóna": 37,
  "fulltext_náučný chodník": 50,
  "fulltext_pumptrack": 0,
  "fulltext_stavebný zámer": 50,
@@ -26,8 +26,10 @@
   "Mestský súd Bratislava IV",
   "Okresný súd Žilina",
   "Okresný súd Trnava",
+  "Obec Brestovany",
   "Okresný súd Michalovce",
   "Okresný súd Dunajská Streda",
+  "Zverejňovanie na CUET - Mestská časť Bratislava-Devínska Nová Ves",
   "Mestský súd Košice",
   "Mestský súd Bratislava II",
   "Okresný súd Rimavská Sobota",
@@ -43,64 +45,97 @@
   "Okresný súd Nové Zámky",
   "Okresný súd Pezinok",
   "Obec Vysoká nad Kysucou (OVM)",
-  "Okresný súd Zvolen",
-  "Mestský súd Bratislava III",
-  "Okresný súd Vranov nad Topľou",
-  "Krajský súd, Prešov"
+  "Technická schránka - Obec Pečeňady",
+  "CÚET – Obec Michalok(NEDORUČOVAŤ)"
  ],
  "rss_en": 0,
  "nalezy": [
   {
    "zdroj": "CUET",
-   "obec": "Spišská Belá",
-   "statut": "MESTO",
-   "okres": "Kežmarok",
+   "obec": "Chmeľov",
+   "statut": "OBEC",
+   "okres": "Prešov",
    "kraj": "Prešovský kraj",
-   "kod": "523828",
-   "institucia_cuet": "Mesto Spišská Belá (OVM)",
+   "kod": "524506",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Chmeľov",
    "nejednoznacny_nazov": false,
-   "title": "VZN 3/2026 o miestnych daniach a poplatku za TKO",
-   "url": "https://cuet.slovensko.sk/en/dokument/1f136192-e81a-4364-a935-cd31eed3b674",
+   "title": "VŠEOBECNE ZÁVÄZNÉ NARIADENIE OBCE CHMEĽOV O NAKLADANÍ S KOMUNÁLNYM ODPADOM A DROBNÝM STAVEBNÝM ODPADOM NA ÚZEMÍ OBCE CHMEĽOV",
+   "url": "https://cuet.slovensko.sk/en/dokument/b291f4ad-c9cb-4034-8b2c-eeb6c279e005",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/c3440d40-020e-457e-ad5f-7d85b9b20a56"
+    "https://cuet.slovensko.sk/en/priloha/uloz/b8ffe16e-e0fb-4954-965f-497964398d3e"
    ],
-   "zverejnene": "2026-12-12",
+   "zverejnene": "2026-12-13",
    "spis": "",
    "temy": [
-    "Park / oddych"
+    "Detské ihrisko",
+    "Oplotenie",
+    "Park / oddych",
+    "Edukačné tabule"
    ],
    "typ": [
-    "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "projekcia": false,
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…pišská Belá. 2. Mesto Spišská Belá (ďalej len „mesto“) ukladá tieto miestne dane: a) daň z nehnuteľností, b) daň za psa, c) daň za užívanie verejného priestranstva, d) daň za ubytovanie, e) daň za predajné automaty, f) daň za nevýherné hracie prístroje. 3. Mesto Spišská Belá (ďalej len „mesto“) ukladá miestny poplatok za …",
-    "… na poľovnícke účely, d) záchranárske psy. Vzor tlačiva na evidenciu psov mesta Spišská Belá je v prílohe č. 1. ŠTVRTÁ ČASŤ DAŇ ZA UŽÍVANIE VEREJNÉHO PRIESTRANSTVA §9 Sadzba dane Správca dane určuje sadzbu dane za užívanie verejného priestranstva sa za každý aj začatý m2 osobitne užívaného verejného priestranstva a každý …"
+    "…l narušený vzhľad okolia a hygiena verejného priestranstva obce, c) zberné nádoby neboli umiestnené na náveternej strane v blízkosti okien, detských ihrísk, prevádzok obchodu a služieb, frekventovaných miest, d) zberné nádoby boli umiestnené na spevnenom podklade, e) zberné nádoby neboli umiestnené trvalo na miest…",
+    "…euservise, alebo distribútorovi pneumatík. § 22 Prevádzkovanie zberného dvora (1) Obec Chmeľov zriadila zberný dvor 3 na spevnenej ploche v oplotenom areáli pri poľnohospodárskom družstve na pozemku ktorého je obec Chmeľov výlučným vlastníkom vo výške 1/1 podielu, nachádzajúceho sa v okrese: Prešov, v obci: …",
+    "…ol zabezpečený bezpečný prístup a dostatočný priestor na vhodnú manipuláciu so zbernými nádobami, b) nebol narušený vzhľad okolia a hygiena verejného priestranstva obce, c) zberné nádoby neboli umiestnené na náveternej strane v blízkosti okien, detských ihrísk, prevádzok obchodu a služieb, frekventovaných miest, d) zberné…",
+    "…ých domoch určí vlastník, správca, alebo nájomca nehnuteľnosti po prerokovaní s obcou prostredníctvom zodpovedného zamestnanca obce. (4) Na verejnom priestranstve na území obce, na chodníkoch, parkoviskách a miestnych cestách možno nádoby na zmesový komunálny odpad ponechať iba na dobu nevyhnutnú na ich vyprázdnenie a vý…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Spišská Belá",
-   "statut": "MESTO",
-   "okres": "Kežmarok",
+   "obec": "Gánovce",
+   "statut": "OBEC",
+   "okres": "Poprad",
    "kraj": "Prešovský kraj",
-   "kod": "523828",
-   "institucia_cuet": "Mesto Spišská Belá (OVM)",
+   "kod": "523437",
+   "institucia_cuet": "Obec Gánovce",
    "nejednoznacny_nazov": false,
-   "title": "VZN 5/2026 o poskytovaní sociálnych služieb",
-   "url": "https://cuet.slovensko.sk/en/dokument/5af2dd25-e683-4d6f-b345-63192532bda9",
+   "title": "Návrh VZN č. 3/2026 o miestnych daniach a miestnom",
+   "url": "https://cuet.slovensko.sk/en/dokument/e6b47fa7-a763-46fc-ba51-022e94f1fb5d",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/e808a1cc-5782-4c30-b376-a4a983ff9d96"
+    "https://cuet.slovensko.sk/en/priloha/uloz/fee7df7f-d9e4-48cd-a9cb-f0c058fabc22"
    ],
-   "zverejnene": "2026-12-12",
+   "zverejnene": "2026-12-11",
+   "spis": "",
+   "temy": [
+    "Športovisko"
+   ],
+   "typ": [
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…zemky : a) pozemky, na ktorých sú cintoríny, kolumbáriá, urnové háje a rozptylové lúky, b) pozemky verejne prístupných parkov, priestorov a športovísk, 2 c) pozemky v chránených areáloch, prírodných pamiatok a vo vyhlásených ochranných pásmach s tretím a štvrtým stupňom ochrany, d) pozemky funkčne spojené so …"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Hôrka",
+   "statut": "OBEC",
+   "okres": "Poprad",
+   "kraj": "Prešovský kraj",
+   "kod": "523488",
+   "institucia_cuet": "Obec Hôrka",
+   "nejednoznacny_nazov": false,
+   "title": "Pozvánka na zasadnutie obecného zastupiteľstva",
+   "url": "https://cuet.slovensko.sk/en/dokument/4a98c495-2a97-4429-a5f9-0ec7e4921dbe",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/5df6766a-1919-48fd-9b00-be1467e3c9a3"
+   ],
+   "zverejnene": "2026-12-11",
    "spis": "",
    "temy": [
     "Dotácia / výzva"
    ],
    "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
@@ -108,78 +143,7 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "… a na domácu opatrovateľskú službu podľa ods. 1 sa podáva spolu s potrebnými prílohami na príslušnom Úrade práce, sociálnych vecí a rodiny. Žiadosť o poskytnutie prepravnej služby, žiadosť o poskytnutie alebo zabezpečenie odľahčovacej služby, ako aj žiadosť o vydanie rozhodnutia o potrebe poskytovania sociálnej služby v…",
-    "…ods. 1 sa podáva spolu s potrebnými prílohami na príslušnom Úrade práce, sociálnych vecí a rodiny. Žiadosť o poskytnutie prepravnej služby, žiadosť o poskytnutie alebo zabezpečenie odľahčovacej služby, ako aj žiadosť o vydanie rozhodnutia o potrebe poskytovania sociálnej služby v zariadení pre seniorov z iných vážnych d…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Spišská Belá",
-   "statut": "MESTO",
-   "okres": "Kežmarok",
-   "kraj": "Prešovský kraj",
-   "kod": "523828",
-   "institucia_cuet": "Mesto Spišská Belá (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "VZN 2/2026 o niektorých podmienkach držania psov",
-   "url": "https://cuet.slovensko.sk/en/dokument/a90ea9d7-aef0-4cd9-a4e0-1f46fa89532a",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/8ad8dc00-e4b4-4010-bac0-ebadec573402"
-   ],
-   "zverejnene": "2026-12-12",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Športovisko",
-    "Park / oddych"
-   ],
-   "typ": [
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…ovej 4. Nad kaštieľom 5. Popradská §4 Zákaz vstupu so psom 1. Vstup so psom je zakázaný: a) do priestorov škôl a školských zariadení, b) na detské ihriská a pieskoviská, c) do priestorov úradných budov a zariadení, obchodov, divadiel, kina, výstavísk, múzeí, galérií a iných športových a kultúrnych zariadení, d) d…",
-    "…úradných budov a zariadení, obchodov, divadiel, kina, výstavísk, múzeí, galérií a iných športových a kultúrnych zariadení, d) do priestorov športových zariadení a športovísk, e) do budovy zdravotného strediska, f) do reštaurácií, kaviarní, pohostinstiev, vinární a iných stravovacích a ubytovacích zariadení, ak sa pre t…",
-    "…ení, obchodov, divadiel, kina, výstavísk, múzeí, galérií a iných športových a kultúrnych zariadení, d) do priestorov športových zariadení a športovísk, e) do budovy zdravotného strediska, f) do reštaurácií, kaviarní, pohostinstiev, vinární a iných stravovacích a ubytovacích zariadení, ak sa pre tento zákaz ro…",
-    "…šská Belá vydá držiteľovi psa náhradnú evidenčnú známku psa za úhradu vo výške 3,00 EUR. §3 Voľný pohyb psa Voľný pohyb psa (bez vôdzky) na verejnom priestranstve v meste Spišská Belá je zakázaný na nižšie uvedených častiach územia mesta: 1. 1. mája 12. Ladislava Novomeského 23. Slnečná 2. Agátová 13. Letná 24. Slov. Nár…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Gemerská Poloma",
-   "statut": "OBEC",
-   "okres": "Rožňava",
-   "kraj": "Košický kraj",
-   "kod": "525669",
-   "institucia_cuet": "Obec Gemerská Poloma (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Všeobecne záväzné nariadenie č. 3/2026 o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady",
-   "url": "https://cuet.slovensko.sk/en/dokument/48ada84a-e094-4c9d-b546-5de8fc3b2a6b",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/b3149562-4763-44e2-86d7-fbfcae30942d"
-   ],
-   "zverejnene": "2026-12-11",
-   "spis": "",
-   "temy": [
-    "Oplotenie",
-    "Park / oddych"
-   ],
-   "typ": [
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [
-    1370.0
-   ],
-   "ukazky": [
-    "…a na poskytovanie služieb, b) umiestnenie stavebného zariadenia alebo zabezpečenie oblasti pracoviska počas stavebných prác, napr. lešenie, oplotenie, stavebné mechanizmy, c) umiestnenie predajného zariadenia alebo zariadenia na prezentáciu tovaru a služieb a vystavenie tovaru pred prevádzkou, d) umiestnenie…",
-    "…právca dane (ďalej len „správca dane“) ukladá na svojom území tieto miestne dane: a) daň z nehnuteľností, b) daň za psa, c) daň za užívanie verejného priestranstva, d) daň za ubytovanie, e) daň za predajné automaty, f) daň za nevýherné hracie prístroje. 2. Obec Gemerská Poloma na svojom území ukladá miestny poplatok za ko…",
-    "…. Časť III. Daň za psa § 10 Sadzba dane Správca dane určuje sadzbu dane 10,00 EUR za jedného psa a kalendárny rok. Časť IV. Daň za užívanie verejného priestranstva § 11 Vymedzenie predmetu dane 1. Predmetom dane za užívanie verejného priestranstva je osobitné užívanie verejného priestranstva. 2. Verejným priestranstvom na…"
+    "…znesení 4. Rozpočtové opatrenia č. 8 a 9 5. Návrh na schválenie Ústrednej inventarizačnej komisii a čiastkových inventarizačných komisií 6. Žiadosti o poskytnutie dotácie z rozpočtu obce na rok 2027 7. Stanovisko hlavného kontrolóra k návrhu rozpočtu Obce Hôrka na rok 2027 s výhľadom na roky 2028 – 2029 8. Návrh programo…"
    ]
   }
  ]
