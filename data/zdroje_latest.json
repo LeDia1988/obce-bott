@@ -1,8 +1,42 @@
 {
- "datum": "2026-12-13",
- "obstaravania": [],
+ "datum": "2026-12-14",
+ "obstaravania": [
+  {
+   "cpv": "",
+   "datum": "14.12.2026",
+   "nazov": "Ihrisko pre každé dieťa v obci Zboj",
+   "nuts": "",
+   "obec": "Zboj",
+   "obstaravatel": "Obec Zboj",
+   "okres": "Snina",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568006?cHash=1239003af3935d2f8a73c1513cb69e72",
+   "zdroj": "ÚVO"
+  }
+ ],
  "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [],
- "zmluvy": []
+ "vyzvy": [
+  {
+   "kategoria": "agregátor",
+   "nazov": "TOP Dotácia na digitálne inovácie pre firmy na Slovensku (2026) Výzva podporuje projekty digitálnej transformácie zamerané na vývoj a aplikáciu inovatívnych riešení, praktické využitie výskumu a vývoja a zvyšovanie konkurencieschopnosti podnikov. Výška dotácie 900 000 € Miera dotácie 85 % Ostáva dní",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-digitalne-inovacie-pre-firmy-na-slovensku-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": [
+  {
+   "datum": "14. December 2026",
+   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+   "nazov": "ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362 - Múzeum športových hrdinov v stredisku Dobrá, nábrežná promenáda, vrátane športovísk 40682026 ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362",
+   "obec": "Kvakovce",
+   "objednavatel": "Obec Kvakovce",
+   "okres": "Vranov nad Topľou",
+   "projekcia": false,
+   "suma": "0,00 €",
+   "url": "https://www.crz.gov.sk/zmluva/13208722/"
+  }
+ ]
 }

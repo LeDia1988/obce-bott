@@ -75,7 +75,7 @@
  },
  "513857": {
   "base": "https://www.budahaza.eu/",
-  "discovered": "2026-12-07",
+  "discovered": "2026-12-14",
   "pages": [
    "https://www.budahaza.eu/samosprava/",
    "https://www.budahaza.eu/novinky/",
@@ -206,11 +206,10 @@
  },
  "518590": {
   "base": "https://www.obeclubotice.sk/",
-  "discovered": "2026-12-07",
+  "discovered": "2026-12-14",
   "pages": [
    "https://www.obeclubotice.sk/zverejnovanie/1684/uradna-tabula",
    "https://www.obeclubotice.sk/novinky/17231/zasadnutia-obecneho-zastupitelstva",
-   "https://www.obeclubotice.sk/novinka/139730/zoznam-zaregistrovanych-kandidatov-pre-volby-starostu-obce-lubotice-a-pre-volby-do-obecneho-zastupitelstva-obce-lubotice-24102026",
    "https://www.obeclubotice.sk/novinka/143947/ustanovujuce-zasadnutie-obecneho-zastupitelstva",
    "https://www.obeclubotice.sk/novinka/142296/9-zasadnutie-ocz-dna-19102026",
    "https://www.obeclubotice.sk/novinka/141628/pozvanka-medzigeneracne-dialogy-5",
@@ -218,6 +217,7 @@
    "https://www.obeclubotice.sk/29733/projekty-v-obci",
    "https://www.obeclubotice.sk/16379/investicie",
    "https://www.obeclubotice.sk/novinky/16339/aktuality",
+   "https://www.obeclubotice.sk/novinka/144902/oznam-v-pripade-snezenia",
    "https://www.obeclubotice.sk/novinka/144592/oznam-kniznica",
    "https://www.obeclubotice.sk/novinka/144539/e-faktura-od-1-januara-2027",
    "https://www.obeclubotice.sk/novinka/143335/slovenska-posta-oznamenie-trvalej-zmeny-hodin-pre-verejnost-od-1112026",
@@ -1977,22 +1977,22 @@
  },
  "520004": {
   "base": "https://www.humenne.sk/",
-  "discovered": "2026-12-07",
+  "discovered": "2026-12-14",
   "pages": [
    "https://www.humenne.sk/forward.php?adr=aHR0cHM6Ly9lZ292Lmh1bWVubmUuc2svZGVmYXVsdC5hc3B4P05hdmlnYXRpb25TdGF0ZT02MTA6MDo=&page=s03&go1=7&go2=1369",
    "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/Komisie-MsZ/Register-dotacii-schvalenych-komisiami-MsZ/",
    "https://www.humenne.sk/Samosprava-mesta/Projekty-financovane-EU-a-dotacie/Infrastruktura-pre-pohybove-a-volnocasove-aktivity-v-Humennom/",
    "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/",
    "https://www.humenne.sk/Samosprava-mesta/Projekty-financovane-EU-a-dotacie/Modernizacia-kryteho-plaveckeho-bazena-v-Humennom/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/eFaktura-od-1-januara-2027-Zistite-koho-sa-tyka-a-ako-sa-pripravit/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Zasadnutie-MsZ-v-Humennom-15-12-2026/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/",
    "https://www.humenne.sk/Podnikatel/Zamer-mesta-Humenne/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/POSTA-1-uz-vyuziva-aj-BEZBARIEROVY-VSTUP/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Mikulas-v-troch-materskych-skolach/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Vysledky-hospodarenia-mesta-k-30-11-2026/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Skuska-siren-11-12/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Prerusenie-distribucie-elektriny-Namestie-slobody-11-12/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/HUMENSKE-VIANOCNE-TRHY-2026-Jedlicka-svieti-punc-vyzbieral-511-55-eur/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/HUMENSKE-VIANOCNE-TRHY-2026-Primatorsky-punc-hrial/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Date-si-vianocny-punc-Styri-DREVENE-STANKY-na-3-MIESTACH/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Humenne-je-pod-snehom-sypace-a-pluhy-na-cestach-AKTUALIZOVANE/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/TENISOVA-OBNOVA-Uz-aj-treningova-stena/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Oslobodenie-mesta-Humenne-82-vyrocie/",
    "https://www.humenne.sk/"
   ],
   "status": "ok"
@@ -20159,14 +20159,11 @@
  },
  "VUC-PSK": {
   "base": "https://psk.sk/",
-  "discovered": "2026-12-07",
+  "discovered": "2026-12-14",
   "pages": [
-   "https://psk.sk/samostatny-odborny-referent-ka-oddelenia-investicii-odbor-majetku-investicii-uradu-psk/",
+   "https://psk.sk/presovsky-samospravny-kraj-ma-schvaleny-rozpocet-na-rok-2027-hospodarit-bude-s-takmer-376-milionmi-eur/",
    "https://psk.sk/domov/samosprava/",
    "https://psk.sk/domov/aktuality",
-   "https://psk.sk/zimna-vyzva-5-pozyva-turistov-objavovat-presovsky-kraj-jubilejny-piaty-rocnik-turistickej-sutaze-prinasa-12-sutaznych-lokalit/",
-   "https://psk.sk/webove-sidlo-psk-je-druhe-najlepsie-na-slovensku/",
-   "https://psk.sk/generalny-riaditel-ka-spravy-udrzby-ciest-psk-01122026/",
    "https://psk.sk/"
   ],
   "status": "ok"
