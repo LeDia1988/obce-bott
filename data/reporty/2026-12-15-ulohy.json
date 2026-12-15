@@ -1,0 +1,18 @@
+[
+ {
+  "who": "Obec Kvakovce (obecný úrad, +421 918 513 324)",
+  "task": "Zavolať na obec, zistiť rozsah športovísk na promenáde Dobrá, projektanta a stav VO a ponúknuť technické podklady.",
+  "deal": "PO-Z-139: zmluva o NFP 401501D362 podpísaná 14. 12. 2026, VO treba začať do 15. 3. 2027 (CRZ 13208722).",
+  "typ": "Zavolať",
+  "term": "2026-12-17",
+  "druh": "uloha"
+ },
+ {
+  "who": "Mesto Košice-Juh (miestny úrad)",
+  "task": "Otvoriť prílohu č. 1 návrhu rozpočtu MČ Juh 2027 a nájsť kapitálové investície na ihriská.",
+  "deal": "KE-Z-023: návrh rozpočtu 2027 zverejnený 14. 12. 2026, kapitálové výdavky 4 757 100 €, podprogramy Športové a Detské ihriská.",
+  "typ": "Iné",
+  "term": "2026-12-15",
+  "druh": "preverit"
+ }
+]
