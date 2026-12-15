@@ -1,27 +1,182 @@
 {
- "datum": "2026-12-14",
- "obstaravania": [
+ "datum": "2026-12-15",
+ "obstaravania": [],
+ "prepojenia": [
   {
-   "cpv": "",
-   "datum": "14.12.2026",
-   "nazov": "Ihrisko pre každé dieťa v obci Zboj",
-   "nuts": "",
-   "obec": "Zboj",
-   "obstaravatel": "Obec Zboj",
-   "okres": "Snina",
-   "projekcia": false,
-   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568006?cHash=1239003af3935d2f8a73c1513cb69e72",
-   "zdroj": "ÚVO"
+   "datum": "14. December 2026",
+   "dodavatel": "OCTAGO CORPORATION, j.s.a.",
+   "firma": "Octago",
+   "nazov": "Zmluva o dielo Ocago Corporation, j.s.a. Ihrisko pre každé dieťa v obci Kapušany ZOD_023/2026",
+   "obec": "Kapušany",
+   "objednavatel": "Obec Kapušany",
+   "okres": "Prešov",
+   "relevantne": true,
+   "suma": "55 599,16 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13215909/"
+  },
+  {
+   "datum": "15. December 2026",
+   "dodavatel": "Stavoprojekt Prešov s.r.o.",
+   "firma": "Stavoprojekt Prešov",
+   "nazov": "Zmluva o výkone autorského dozoru 134/2026",
+   "obec": "Štrba",
+   "objednavatel": "Obec Štrba",
+   "okres": "Poprad",
+   "relevantne": false,
+   "suma": "0,00 €",
+   "typ": "projektant",
+   "url": "https://www.crz.gov.sk/zmluva/13224019/"
+  },
+  {
+   "datum": "15. December 2026",
+   "dodavatel": "Zerozero, s.r.o.",
+   "firma": "zerozero",
+   "nazov": "Dodatok číslo 1 k Zmluve o nájme nebytových priestorov číslo 2247 D č. 1 kZoNNP č. 2247",
+   "obec": "",
+   "objednavatel": "PREŠOV REAL, s.r.o.",
+   "okres": "",
+   "relevantne": false,
+   "suma": "0,00 €",
+   "typ": "projektant",
+   "url": "https://www.crz.gov.sk/zmluva/13218851/"
   }
  ],
- "prepojenia": [],
  "prvy_beh": false,
  "vyzvy": [
   {
-   "kategoria": "agregátor",
-   "nazov": "TOP Dotácia na digitálne inovácie pre firmy na Slovensku (2026) Výzva podporuje projekty digitálnej transformácie zamerané na vývoj a aplikáciu inovatívnych riešení, praktické využitie výskumu a vývoja a zvyšovanie konkurencieschopnosti podnikov. Výška dotácie 900 000 € Miera dotácie 85 % Ostáva dní",
+   "kategoria": "ministerstvo",
+   "nazov": "Malé projekty, veľké priateľstvá: fond prepája Slovensko a Česko a mení pohraničie",
    "temy": [],
-   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-digitalne-inovacie-pre-firmy-na-slovensku-2026",
+   "url": "https://mirri.gov.sk/aktuality/interreg/male-projekty-velke-priatelstva-fond-prepaja-slovensko-a-cesko-a-meni-pohranicie/",
+   "zdroj": "MIRRI – regionálny rozvoj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "fond",
+   "nazov": "Výzva MoF – 8/2026 („EE v podnikoch“)",
+   "temy": [],
+   "url": "https://envirofond.sk/2026/12/15/vyzva-mof-8-2026-ee-v-podnikoch-4/",
+   "zdroj": "Environmentálny fond",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "fond",
+   "nazov": "Výzva MoF – 3/2025 („Výroba energie z OZE“)",
+   "temy": [],
+   "url": "https://envirofond.sk/2026/12/15/vyzva-mof-3-2025-vyroba-energie-z-oze-9/",
+   "zdroj": "Environmentálny fond",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "fond",
+   "nazov": "Výzva MoF – 3/2025 od 1. hodnotiaceho kola („Výroba energie z OZE“)",
+   "temy": [],
+   "url": "https://envirofond.sk/2026/12/15/vyzva-mof-3-2025-od-1-hodnotiaceho-kola-vyroba-energie-z-oze/",
+   "zdroj": "Environmentálny fond",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "fond",
+   "nazov": "Zmluva o poskytnutí podpory z Environmentálneho fondu formou dotácie z prostriedkov Modernizačného fondu",
+   "temy": [],
+   "url": "https://envirofond.sk/wp-content/uploads/2026/12/Zmluva-o-poskytnuti-podpory-z-Environmentalneho-fondu-formou-dotacie-z-prostriedkov-Modernizacneho-fondu.pdf",
+   "zdroj": "Environmentálny fond",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "fond",
+   "nazov": "Prehľad podporených a nepodporených žiadostí",
+   "temy": [],
+   "url": "https://envirofond.sk/wp-content/uploads/2026/12/Zoznam-podporenych-a-nepodporenych-ziadosti-MoF-8.pdf",
+   "zdroj": "Environmentálny fond",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Ďalší milión eur na vzdelávanie dospelých. Ministerstvo školstva zvyšuje príspevok až na 1 500 eur",
+   "temy": [],
+   "url": "https://www.minedu.sk/dalsi-milion-eur-na-vzdelavanie-dospelych-ministerstvo-skolstva-zvysuje-prispevok-az-na-1-500-eur/",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "kraj",
+   "nazov": "15. 12. 2026 – Sociálne Rehabilitácie, zdravotné pomôcky aj pomoc rodinám,krajská nadácia rozdelila takmer 40-tisíc eur Nadácia Prešovského samosprávneho kraja pre podporu rodiny schválila pomoc 97 žiadateľom v celkovej hodnote takmer 40-tisíc eur. Finančné príspevky získalo 94 jednotlivcov a rodín,",
+   "temy": [],
+   "url": "https://psk.sk/rehabilitacie-zdravotne-pomocky-aj-pomoc-rodinamkrajska-nadacia-rozdelila-takmer-40-tisic-eur/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Dotácia na demonštrácie autonómnych a diaľkovo ovládaných plavidiel v námornej a vnútrozemskej lodnej doprave Táto výzva financuje veľkorozsahové demonštrácie diaľkovo ovládaných a plne autonómnych plavidiel, vrátane pilotných projektov na krátke námorné prepravy a vnútrozemské vodné cest",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/dotacia-na-demonstracie-autonomnych-a-dialkovo-ovladanych-plavidiel-v-namornej-a-vnutrozemskej-lodnej-doprave",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na modulárne vysokonapäťové nabíjacie pohonné ústrojenstvá pre bezemisné ťažké úžitkové vozidlá (2026) Táto výzva financuje vývoj a demonštráciu modulárnych vysokonapäťových pohonných systémov pre ťažké elektrické vozidlá, vrátane rýchleho nabíjania kompatibilného so systémom Megawa",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-modularne-vysokonapaetove-nabijacie-pohonne-ustrojenstva-pre-bezemisne-tazke-uzitkove-vozidla-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Financovanie pre koncepty batérií novej generácie s využitím pokročilých materiálov (2026) Táto výzva financuje projekty výskumu a inovácií zamerané na vývoj a overovanie koncepcií batérií novej generácie, ako sú nízkonákladové chemické zloženia pre e‑mobilitu alebo vysokovýkonné a stacio",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/financovanie-pre-koncepty-baterii-novej-generacie-s-vyuzitim-pokrocilych-materialov-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Financovanie pre prelomové zníženie hluku v novej generácii mimoriadne efektívnych lietadiel (2027) Táto výzva financuje výskum a inovácie zamerané na vývoj a validáciu pokročilých aeroakustických metód a technológií znižovania hluku pre ultraefektívne lietadlá, vrátane nových konštrukcií",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/financovanie-pre-prelomove-znizenie-hluku-v-novej-generacii-mimoriadne-efektivnych-lietadiel-2027",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Financovanie bezpečnejších elektrických vozidiel: prevencia a zmierňovanie požiarov v uzavretých priestoroch Táto výzva financuje inovačné akcie zamerané na vývoj databáz rizika požiaru elektromobilov, pokročilých systémov detekcie a potláčania požiaru a hasičských protokolov pre uzavreté",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/financovanie-bezpecnejsich-elektrickych-vozidiel-prevencia-a-zmiernovanie-poziarov-v-uzavretych-priestoroch",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Pokročilá elektrická lodná doprava a batérie s dlhou životnosťou pre bezemisnú vodnú dopravu (2027) Táto výzva programu Horizon Europe financuje plnohodnotné demonštrácie plne elektrických plavidiel a pokročilých batériových systémov, vrátane rýchleho bezemisného nabíjania počas plavby a ",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/pokrocila-elektricka-lodna-doprava-a-baterie-s-dlhou-zivotnostou-pre-bezemisnu-vodnu-dopravu-2027",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Financovanie inovatívnych riešení na znižovanie environmentálneho vplyvu vodnej dopravy v morských a sladkovodných ekosystémoch Táto výzva financuje projekty v oblasti výskumu a inovácií, ktoré hodnotia a modelujú znečistenie spôsobené nízko- a bezuhlíkovou vodnou dopravou a vyvíjajú, dem",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/financovanie-inovativnych-rieseni-na-znizovanie-environmentalneho-vplyvu-vodnej-dopravy-v-morskych-a-sladkovodnych-ekosystemoch",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Financovanie na demonštráciu diaľkových bezemisných autobusov (2026) Táto výzva financuje projekty zamerané na vývoj a demonštráciu diaľkových autobusov a autokarov s nulovými emisiami, vrátane testovania nových podnikateľských modelov, spoločných nabíjacích centier a inovatívnych koncepc",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/financovanie-na-demonstraciu-dialkovych-bezemisnych-autobusov-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Grant na výskum vplyvu prevádzky letísk na kvalitu ovzdušia, vody a hluk v priľahlých komunitách (2026) Táto výzva financuje výskumné projekty zamerané na realizáciu meraní emisií a hluku na letiskách v reálnych podmienkach a pilotné testovanie na letiskách s cieľom posúdiť vplyvy na živo",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/grant-na-vyskum-vplyvu-prevadzky-letisk-na-kvalitu-ovzdusia-vody-a-hluk-v-prilahlych-komunitach-2026",
    "zdroj": "GrantExpert – prehľad výziev",
    "zhoda_tem": false
   }
@@ -29,14 +184,14 @@
  "zmluvy": [
   {
    "datum": "14. December 2026",
-   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
-   "nazov": "ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362 - Múzeum športových hrdinov v stredisku Dobrá, nábrežná promenáda, vrátane športovísk 40682026 ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362",
-   "obec": "Kvakovce",
-   "objednavatel": "Obec Kvakovce",
-   "okres": "Vranov nad Topľou",
+   "dodavatel": "OCTAGO CORPORATION, j.s.a.",
+   "nazov": "Zmluva o dielo Ocago Corporation, j.s.a. Ihrisko pre každé dieťa v obci Kapušany ZOD_023/2026",
+   "obec": "Kapušany",
+   "objednavatel": "Obec Kapušany",
+   "okres": "Prešov",
    "projekcia": false,
-   "suma": "0,00 €",
-   "url": "https://www.crz.gov.sk/zmluva/13208722/"
+   "suma": "55 599,16 €",
+   "url": "https://www.crz.gov.sk/zmluva/13215909/"
   }
  ]
 }
