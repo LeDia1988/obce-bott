@@ -10,9 +10,8 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from zdroje import crz_rows, norm, DATA
 
-Q = ["kontrola detsk", "kontrolu detsk", "kontroly detsk", "kontrola ihr", "kontrolu ihr", "kontroly ihr",
-     "kontrol ihr", "revízi", "revízn", "ročnej kontroly", "ročná kontrola", "prevádzkovej kontroly",
-     "detských ihrísk", "detského ihriska"]
+# CRZ hľadá po celých slovách alebo ich začiatku (jedno slovo), preto široké slová + filter nižšie
+Q = ["ihrisk", "ihrísk", "ihriska", "ihrisko", "ihriská", "ihriskách", "revízi", "telocvičn", "hracích"]
 KONTROLA = re.compile(r"kontrol|reviz|inspekc|prehliadk|posudz|certifik|audit bezpec")
 IHRISKO = re.compile(r"ihrisk|hracich prvkov|hracie prvky|zariadeni\w* detsk")
 NEG = re.compile(r"vystavb|dodavk\w* (a montaz|hrac|prvk)|zhotoven|rekonstrukc|realizaci|stavebn\w* dozor|"
@@ -33,7 +32,7 @@ rok = datetime.date.today().year
 for q in Q:
     for year in range(2019, rok + 1):
         got = crz_rows({"art_predmet": q, "art_datum_zverejnene_od": f"01.01.{year}",
-                        "art_datum_zverejnene_do": f"31.12.{year}"}, pages=40)
+                        "art_datum_zverejnene_do": f"31.12.{year}"}, pages=80)
         print(q, year, len(got), flush=True)
         for z in got:
             if z["url"] in seen:
