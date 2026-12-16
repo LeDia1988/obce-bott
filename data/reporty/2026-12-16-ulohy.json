@@ -1,0 +1,34 @@
+[
+ {
+  "who": "Obec Veľopolie (Bc. Radoslav Tovarňák, starosta)",
+  "task": "Zavolať starostovi pred podaním žiadosti IPKD a ponúknuť návrh inkluzívneho ihriska s technickými listami a rozpočtom.",
+  "deal": "PO-Z-140: OZ 12. 12. 2026 uzn. 13/2026 schválilo žiadosť MPSVR Ihrisko pre každé dieťa 55 556 € (50 000 € dotácia), podanie do 31. 12. 2026.",
+  "typ": "Zavolať",
+  "term": "2026-12-17",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Sečovská Polianka (Michal Urban, starosta, +421 57 449 71 47)",
+  "task": "Zavolať starostovi, zistiť kto robil projekt a rozpočet ihriska a ponúknuť technické listy prvkov a dopadových plôch.",
+  "deal": "PO-Z-137: OcZ 14. 12. 2026 uzn. 24/II/2026 schválilo žiadosť IPKD 50 167,06 € + 5 574,20 € spoluúčasť, ihrisko pri MŠ na parc. 1827/1.",
+  "typ": "Zavolať",
+  "term": "2026-12-18",
+  "druh": "uloha"
+ },
+ {
+  "who": "Mesto Košice-Šaca (miestny úrad)",
+  "task": "Otvoriť v ÚVO zákazku 564576 Modernizácia ihriska Medúlik a zistiť, či beží lehota alebo kto vyhral.",
+  "deal": "KE-Z-102: zákazka v ÚVO od 2. 11. 2026, hodnota a lehota neoverené.",
+  "typ": "Iné",
+  "term": "2026-12-16",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Bánovce nad Ondavou (obecný úrad)",
+  "task": "Otvoriť v ÚVO zákazku 553509 Multifunkčné ihrisko a zistiť lehotu a či je v nej aj oplotenie.",
+  "deal": "KE-Z-090: zákazka v ÚVO od 28. 10. 2026; OZ 16. 11. 2026 uzn. 171 riešilo oplotenie futbalového a multifunkčného ihriska.",
+  "typ": "Iné",
+  "term": "2026-12-16",
+  "druh": "preverit"
+ }
+]
