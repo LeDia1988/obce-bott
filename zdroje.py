@@ -306,8 +306,12 @@ def crz(seen):
                 continue
             seen.add(uid)
             o = match_obec(z["objednavatel"])
-            prepojenia.append({**z, "typ": f.get("typ", ""), "firma": f["nazov"], "obec": o["nazov"] if o else "",
-                               "okres": o["okres"] if o else "", "relevantne": bool(REL.search(norm(z["nazov"])))})
+            row = {**z, "typ": f.get("typ", ""), "firma": f["nazov"], "obec": o["nazov"] if o else "",
+                   "okres": o["okres"] if o else "", "relevantne": bool(REL.search(norm(z["nazov"])))}
+            if f.get("typ") == "partner":
+                # partner môže robiť s Danielom aj bez neho: nikdy nepovažovať za jeho, vždy sa opýtať
+                row["otazka"] = "Je to tvoje, alebo to robia bez teba?"
+            prepojenia.append(row)
         time.sleep(1)
     return zmluvy, prepojenia
 

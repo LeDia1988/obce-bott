@@ -54,3 +54,11 @@ nálezy z týchto textov. Staršie ako 14 dní sa mažú.
 - bot.py: nové typy dokumentov „Stavebný zámer / konanie“ a „Objednávka PD / štúdie“.
 - Denný beh presunutý na 0:23 UTC, aby dáta boli hotové pred ranným reportom.
 - `tools/diag.py` + workflow „Diagnostika zdrojov“: stiahne zadané URL do vetvy `diag-data` (ladenie parserov, overenie zdroja).
+
+## Zmeny 17. 12. 2026
+- `firmy.csv`: nový typ **partner** (Darien, Sociálny podnik Malčice, VVZ Group, SADEX). Partner môže robiť s Danielom aj bez neho,
+  preto jeho zmluva **nikdy nie je automaticky Danielova**: v `prepojenia` má pole `otazka` a ranný report sa má opýtať
+  „Je to tvoje, alebo to robia bez teba?“. Zákazky bez Daniela hlásiť v časti „Partneri bez teba“.
+- `tools/kontroly_ihrisk.py` + workflow „Kontroly ihrísk v CRZ“: celé Slovensko od 2019, kto si objednal kontrolu/revíziu
+  detských ihrísk, u koho a za koľko → `data/kontroly_ihrisk.csv` a súhrn `data/kontroly_ihrisk_dodavatelia.csv`
+  (pre oslovenie s Doktor Ihrisko). Beží 1. deň v mesiaci.

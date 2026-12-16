@@ -1,0 +1,26 @@
+name: Kontroly ihrísk v CRZ (celé Slovensko)
+on:
+  workflow_dispatch: {}
+  schedule: [{ cron: "40 1 1 * *" }]   # 1. deň v mesiaci
+  push:
+    branches: [kontroly-a-partneri]
+    paths: [tools/kontroly_ihrisk.py, .github/workflows/kontroly.yml]
+permissions: { contents: write }
+concurrency: obce-bot-kontroly
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests beautifulsoup4 lxml
+      - run: python tools/kontroly_ihrisk.py
+      - run: |
+          git config user.name "obce-bot"
+          git config user.email "obce-bot@users.noreply.github.com"
+          git add data/kontroly_ihrisk.csv data/kontroly_ihrisk_dodavatelia.csv
+          git commit -m "Kontroly ihrísk $(date +%F)" || echo "bez zmien"
+          B="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull -q --rebase origin "$B" && git push origin "HEAD:$B" && break; sleep 5; done
