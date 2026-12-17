@@ -82,7 +82,10 @@ def suma_z(t):
     vals = []
     for m in MONEY_RE.findall(t):
         try:
-            v = float(re.sub(r"[ \u00a0.]", "", m).replace(",", "."))
+            if "," not in m and re.search(r"\.\d{1,2}$", m):
+                v = float(re.sub(r"[ \u00a0]", "", m))
+            else:
+                v = float(re.sub(r"[ \u00a0.]", "", m).replace(",", "."))
             if 20 <= v <= 50000:
                 vals.append(v)
         except ValueError:
@@ -91,10 +94,13 @@ def suma_z(t):
 
 
 def datum_z(t):
-    for d, m, y in DATE_RE.findall(t):
+    ds = DATE_RE.findall(t)
+    for d, m, y in ds:
         if y in ROKY:
             return f"{int(d)}. {int(m)}. {y}", y
-    m = YEAR_LINK.search(t)
+    if ds:  # dátum mimo sledovaných rokov
+        return "", ds[0][2]
+    m = re.search(r"\b(20[0-2]\d)\b", t)
     return ("", m.group(1)) if m else ("", "")
 
 
@@ -177,7 +183,7 @@ def zaznamy_doc(text):
         n = norm(l)
         if IHRISKO.search(n) or re.search(r"workout|fitnes|pieskovisk|hojdac|smykl|preliezk|dopadov|zatravnovac", n) or firma_v(l):
             ctx = " ".join(" ".join(lines[max(0, i - 1):i + 2]).split())
-            out.append((ctx, [ctx]))
+            out.append((ctx, [l]))
     return out
 
 
@@ -247,7 +253,7 @@ def skenuj(obec):
         d_page = druh if druh != "iné" else druh_z(title, u)
         for txt, cells in zaznamy_html(ss):
             ps = posud(txt) if len(txt) < 700 else None
-            if ps and (d_page != "iné" or re.search(r"faktur|objednav|zmluv|€|eur", norm(txt))):
+            if ps and (d_page != "iné" or re.search(r"faktur|objednav|zmluv|€|\beur\b", norm(txt))):
                 dat, rok = datum_z(txt)
                 if rok and rok not in ROKY:
                     continue
@@ -271,12 +277,12 @@ def skenuj(obec):
                 if rok and rok not in ROKY:
                     continue
                 found.append({"druh": druh, "dodavatel": dodavatel_z(cells, txt), "predmet": txt[:300],
-                              "suma": suma_z(txt), "datum": dat, "rok": rok, "url": u,
+                              "suma": suma_z(cells[0]), "datum": dat, "rok": rok, "url": u,
                               "kategoria": ps[1], "skore": ps[0], "hlavna": int(ps[2])})
     # duplicity (rovnaký text na viacerých stránkach)
     uniq, keys = [], set()
     for f in found:
-        k = (norm(f["predmet"])[:120], f["datum"])
+        k = re.sub(r"[\d\W]+", " ", norm(f["predmet"]))[:80]
         if k not in keys:
             keys.add(k); uniq.append(f)
     return uniq, stat

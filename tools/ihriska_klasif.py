@@ -34,7 +34,7 @@ KOTVY = [(re.compile(p), w) for p, w in KOTVY]
 KATEG = [
     ("kontrola", r"kontrol|reviz|prehliad|inspekc|posud\w* (bezpec|stav)|audit bezpec|certifikac"),
     ("prevádzkový poriadok", r"prevadzkov\w* poriad|informacn\w* tabul\w* (ihrisk|s prevadz)"),
-    ("projekt", r"projektov\w* dokument|projekt (stavby|ihrisk|pre)|\bstud(ia|ie|iu)\b|architektonick|vizualizac|situacn\w* vykres|vypracovan\w* (pd|projekt|dokument)|inzinier"),
+    ("projekt", r"ziadost\w* o (dotaci|prispev|nfp)|priprav\w* (podklad|ziadost)|spracovan\w* ziadost|projektov\w* dokument|projekt (stavby|ihrisk|pre)|\bstud(ia|ie|iu)\b|architektonick|vizualizac|situacn\w* vykres|vypracovan\w* (pd|projekt|dokument)|inzinier"),
     ("oprava", r"oprav|vymen|servis|udrzb|udrziav|naterov|nater|renovac|sanac|obnov\w* (hrac|prvk|nater)|lan[ao]\b|lan |siet\w* (na|pre)|sedak|retaz|uchyt|nahradn\w* diel"),
     ("prvky a montáž", r"(dodani|dodavk|montaz|osaden|instalac)\w*.{0,60}(hraci\w* prvk|hern\w* prvk|hracie prvky|workout|fitnes)"),
     ("doplnenie", r"doplnen|rozsiren|doplnk|pridan\w* prvk|dalsi\w* prvk"),
@@ -54,7 +54,7 @@ NEG = [
     (r"futbalov\w* klub|telovychovn\w* jednot|\btj\b|\bofk\b|\bfk\b|sportov\w* klub|na cinnost|cinnost klubu|na prevadzku klubu|clenske|startovn|rozhodc|sudcov|transfer hrac|registrac\w* hrac", -6),
     (r"parkovisk|parkovac|chodnik(?!.*ihrisk)|komunikac|cest[ay]\b|most\b|kanaliz|vodovod|verejn\w* osvetlen", -5),
     (r"\bjasl|materinsk\w* centr(?!.*ihrisk)", -3),
-    (r"\bnajom|prenajom|vypozic|poisten|poistn|vecn\w* bremen|pravn\w* sluz|uver|leasing", -6),
+    (r"\bnajom|prenaj|vypozic|poisten|poistn|vecn\w* bremen|pravn\w* sluz|uver|leasing", -6),
     (r"stadion(?!.*ihrisk)|tribun|stravovan|catering|obcerstv|tombol|cen[ay] do sutaz|pohar\w* (pre|vitaz)|medail|dres|lopt\w* (pre klub)|autobus|doprav[ay] (ziakov|deti)", -5),
     (r"hasiac|komin|bleskozvod|vytah|kotol|tlakov|elektroinstal|revizi\w* elektr|revizi\w* plyn|ochrann\w* pomock|bozp|pozarn", -8),
     (r"skolsk\w* (stravovan|jedalen)|jedalen|kuchyn|uciteln|plat[y]? zamestn", -5),
