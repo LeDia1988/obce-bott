@@ -1,0 +1,34 @@
+[
+ {
+  "who": "Obec Remeniny (Marián Hirka, starosta)",
+  "task": "Zavolať starostovi pred podaním žiadosti IPKD 2027 a ponúknuť návrh ihriska s technickými listami a rozpočtom.",
+  "deal": "PO-Z-141: OZ 11. 12. 2026 uzn. č. 16/2026 schválilo podanie žiadosti Ihrisko pre každé dieťa 2027, suma neuvedená.",
+  "typ": "Zavolať",
+  "term": "2026-12-18",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Cabov (Viliam Popaďák, starosta)",
+  "task": "Vyžiadať uznesenie z OZ 16. 12. k IPKD a zastávke a ponúknuť návrh ihriska aj prístrešku.",
+  "deal": "PO-Z-138 a PO-Z-093: OZ presunuté na 16. 12. 2026, body 11 (IPKD) a 12 (MIRRI zastávka).",
+  "typ": "Zavolať",
+  "term": "2026-12-18",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Ždaňa (starosta)",
+  "task": "Overiť, či bol schválený rozpočet 2027 s modernizáciou areálu ZŠ a kedy bude VO.",
+  "deal": "KE-Z-033: návrh rozpočtu 2027 má 200 910 € na športovo-rekreačný areál ZŠ, dodávateľ v CRZ nenájdený.",
+  "typ": "Zavolať",
+  "term": "2026-12-17",
+  "druh": "preverit"
+ },
+ {
+  "who": "Mesto Sobrance (mestský úrad)",
+  "task": "Otvoriť v ÚVO zákazku Prírodovisko a zistiť lehotu, hodnotu a výsledok.",
+  "deal": "KE-Z-124: zákazka v ÚVO od 9. 11. 2026, lehota a hodnota neoverené.",
+  "typ": "Iné",
+  "term": "2026-12-17",
+  "druh": "preverit"
+ }
+]
