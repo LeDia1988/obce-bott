@@ -62,3 +62,18 @@ nálezy z týchto textov. Staršie ako 14 dní sa mažú.
 - `tools/kontroly_ihrisk.py` + workflow „Kontroly ihrísk v CRZ“: celé Slovensko od 2019, kto si objednal kontrolu/revíziu
   detských ihrísk, u koho a za koľko → `data/kontroly_ihrisk.csv` a súhrn `data/kontroly_ihrisk_dodavatelia.csv`
   (pre oslovenie s Doktor Ihrisko). Beží 1. deň v mesiaci.
+
+## Doklady obcí k ihriskám – `tools/kontroly_web.py` + `tools/kontroly_merge.py`
+Workflow „Doklady obcí k ihriskám (weby obcí + CRZ)“ (ručne, 3. deň v mesiaci; matrix KE + PO):
+- `kontroly_web.py` prejde weby obcí z `obce.csv` (stránky zmlúv, objednávok, faktúr vrátane stránkovania a rokov
+  2023–2026, aj prehľady v PDF/XLS) a zapíše doklady k ihriskám do `data/kontroly_web_ke.csv` a `_po.csv`.
+  Zoznam obcí sa dá vymeniť cez `--obce` (rozšírenie na celé Slovensko).
+- `ihriska_klasif.py` rozhoduje, či doklad súvisí s ihriskom (skóre, prah 5) a určí kategóriu: kontrola, prvky a montáž,
+  doplnenie, oprava, dopadová plocha, multifunkčné, oplotenie a mobiliár, projekt, prevádzkový poriadok, iné ihrisko.
+  Nesúvisiace (kosenie, energie, dotácie klubom, parkoviská, nájmy, revízie elektro/plyn, lanovky…) vyraďuje.
+- `kontroly_merge.py` spojí weby obcí s CRZ (`kontroly_ihrisk.csv`, `historia_crz.csv`, `historia_firmy.csv`,
+  `prepojenia.csv`, `ipkd_crz.csv`) do:
+  - `data/ihriska_doklady.csv` – všetky doklady (obec, okres, kód, rok, druh, kategória, dodávateľ, predmet, suma, dátum, url, skóre),
+  - `data/kontroly_obce.csv` – hlavná ročná kontrola podľa obce a roka (priorita zmluva > objednávka > faktúra),
+  - `data/kontroly_obce_posledna.json` – posledná kontrola každej obce (rok, dodávateľ, suma, zdroj, url).
+- Interné: CRZ, objednávky a faktúry obce vidí pridelený obchodník; Danielove poznámky len Daniel a Lucia.
