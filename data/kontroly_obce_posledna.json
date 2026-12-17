@@ -7,22 +7,6 @@
   "url": "https://www.obecardovo.sk/files/2026-09-30-115327-Fakt__ry_03-09-2026.pdf",
   "okres": "Rožňava"
  },
- "Bajany": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://bajany.sk/faktury?strana=9",
-  "okres": "Michalovce"
- },
- "Bajerov": {
-  "rok": "",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://www.bajerov.sk/files/dokumenty/presun-docs/faktury/2022-12-15-140711-FP_202211.pdf",
-  "okres": "Prešov"
- },
  "Belža": {
   "rok": "2024",
   "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
@@ -71,14 +55,6 @@
   "url": "https://www.dedinky.eu/urad/povinne-zverejnovanie/objednavky.html",
   "okres": "Rožňava"
  },
- "Družstevná Pri Hornáde": {
-  "rok": "",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "objednávka (web obce)",
-  "url": "https://www.druzstevna.sk/uradna-tabula/objednavky/2024/",
-  "okres": "Košice"
- },
  "Hankovce": {
   "rok": "2025",
   "dodavatel": "",
@@ -94,14 +70,6 @@
   "zdroj": "faktúra (web obce)",
   "url": "https://www.obechazlin.sk/Dokumenty/Faktury/Rok 2026/FA-9-2026.pdf",
   "okres": "Bardejov"
- },
- "Herľany": {
-  "rok": "",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "zmluva (web obce)",
-  "url": "https://www.herlany.sk/zverejnovanie/archiv",
-  "okres": "Košice"
  },
  "Hodkovce": {
   "rok": "2026",
@@ -135,14 +103,6 @@
   "url": "https://www.obecjablon.sk/wp-content/uploads/2026/12/FAKTURY-1-11-2026.pdf",
   "okres": "Humenné"
  },
- "Jablonov": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "zmluva (web obce)",
-  "url": "https://jablonov.sk/zmluvy?strana=5",
-  "okres": "Levoča"
- },
  "Jastrabie Pri Michalovciach": {
   "rok": "2023",
   "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
@@ -151,14 +111,6 @@
   "url": "https://www.jastrabieprimichalovciach.sk/files/2023-06-02-131852-IFOsoft2.pdf",
   "okres": "Michalovce"
  },
- "Karná": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "zmluva (web obce)",
-  "url": "https://karna.sk/zmluvy?strana=8",
-  "okres": "Humenné"
- },
  "Kečovo": {
   "rok": "2026",
   "dodavatel": "CSALA s.r.o.",
@@ -166,14 +118,6 @@
   "zdroj": "faktúra (web obce)",
   "url": "https://www.kecovo.sk/zverejnovanie/1094/faktury",
   "okres": "Rožňava"
- },
- "Klin Nad Bodrogom": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://www.klinnadbodrogom.sk/files/2022-11-23-faktury-10.2022.pdf",
-  "okres": "Trebišov"
  },
  "Koprivnica": {
   "rok": "2026",
@@ -191,14 +135,6 @@
   "url": "https://www.kosicesever.sk/miestny-urad/zmluvy-faktury-objednavky/zverejnene-zmluvy-faktury-a-objednavky-do-3172025/",
   "okres": "Košice"
  },
- "Košice - Sídlisko Kvp": {
-  "rok": "",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://www.mckvp.sk/mestska-cast/fungovanie-uradu/volne-pracovne-miesta",
-  "okres": "Košice"
- },
  "Košice - Sídlisko Ťahanovce": {
   "rok": "2026",
   "dodavatel": "MikyZábava, s.r.o.",
@@ -214,14 +150,6 @@
   "zdroj": "zmluva (CRZ)",
   "url": "https://www.crz.gov.sk/zmluva/12443340/",
   "okres": ""
- },
- "Kračúnovce": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://kracunovce.sk/faktury?strana=259",
-  "okres": "Svidník"
  },
  "Krásnohorská Dlhá Lúka": {
   "rok": "2023",
@@ -271,14 +199,6 @@
   "url": "https://obeclastomir.sk/wp-content/uploads/dokumenty/faktury/zoznam-doslych-faktur-4-2026-hm0217.pdf",
   "okres": "Michalovce"
  },
- "Lesnica": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://lesnica.eu/wp-content/uploads/dokumenty/faktury/fa-92026-d1m5sa.pdf",
-  "okres": "Stará Ľubovňa"
- },
  "Lipovce": {
   "rok": "2026",
   "dodavatel": "",
@@ -310,30 +230,6 @@
   "zdroj": "zmluva (CRZ)",
   "url": "https://www.crz.gov.sk/zmluva/13062384/",
   "okres": ""
- },
- "Michaľany": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://michalany.eu/wp-content/uploads/dokumenty/faktury/fa-09_2026-modek5.pdf",
-  "okres": "Trebišov"
- },
- "Miklušovce": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "198,03 €",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://www.miklusovce.sk/faktury",
-  "okres": "Prešov"
- },
- "Moldava Nad Bodvou": {
-  "rok": "",
-  "dodavatel": "CSALA s.r.o.",
-  "suma": "",
-  "zdroj": "zmluva (web obce)",
-  "url": "https://www.moldava.sk/mesto/ciste-mesto/",
-  "okres": "Košice"
  },
  "Moravany": {
   "rok": "2023",
@@ -399,14 +295,6 @@
   "url": "https://obecpetrova.sk/wp-content/uploads/dokumenty/faktury/zoznam_prij.fa_0925-1-5z3hyu.pdf",
   "okres": "Bardejov"
  },
- "Podhorany": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://podhorany.eu/faktury?strana=42",
-  "okres": "Prešov"
- },
  "Podolínec": {
   "rok": "2026",
   "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
@@ -414,14 +302,6 @@
   "zdroj": "objednávka (web obce)",
   "url": "https://www.podolinec.eu/register-odberatelskych-vztahov/",
   "okres": "Stará Ľubovňa"
- },
- "Rad": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://www.obecrad.sk/files/2017-04-03-163816-Zoznam_do__l__ch_fakt__r_obdobie_022017.pdf",
-  "okres": "Trebišov"
  },
  "Radvaň Nad Laborcom": {
   "rok": "2024",
@@ -446,22 +326,6 @@
   "zdroj": "faktúra (web obce)",
   "url": "https://obecruskov.sk/wp-content/uploads/dokumenty/faktury/kniha_df-8_2026-5v7nq8.pdf",
   "okres": "Košice"
- },
- "Skároš": {
-  "rok": "",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "zmluva (web obce)",
-  "url": "https://www.skaros.sk/data/fso/soubory/zmluva-o-poskytnuti-dotacie_2.pdf",
-  "okres": "Košice"
- },
- "Slatvina": {
-  "rok": "",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "zmluva (web obce)",
-  "url": "https://slatvina.eu/wp-content/uploads/dokumenty/zmluvy/7054263-jdm6ru.pdf",
-  "okres": "Spišská Nová Ves"
  },
  "Sokoľ": {
   "rok": "2026",
@@ -518,14 +382,6 @@
   "zdroj": "zmluva (CRZ)",
   "url": "https://www.crz.gov.sk/zmluva/11449042/",
   "okres": "Poprad"
- },
- "Záhor": {
-  "rok": "",
-  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://obeczahor.sk/faktury?strana=3",
-  "okres": "Sobrance"
  },
  "Základná škola Jána Palárika Majcichov": {
   "rok": "2025",
