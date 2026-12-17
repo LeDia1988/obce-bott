@@ -1,0 +1,53 @@
+name: Doklady obcí k ihriskám (weby obcí + CRZ)
+on:
+  workflow_dispatch:
+    inputs:
+      limit: { description: "Max. obcí na kraj (0 = všetky)", default: "0" }
+  push:
+    branches: [kontroly-a-partneri]
+    paths: [tools/kontroly_web.py, tools/ihriska_klasif.py, .github/workflows/ihriska_doklady.yml]
+  schedule: [{ cron: "10 2 3 * *" }]   # 3. deň v mesiaci
+permissions: { contents: write }
+concurrency: obce-bot-doklady
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        kraj: ["Košický kraj", "Prešovský kraj"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null || true
+      - run: pip install -q requests beautifulsoup4 lxml
+      - name: Prejsť weby obcí
+        run: |
+          L="${{ github.event.inputs.limit }}"; [ -z "$L" ] && L=$([ "${{ github.event_name }}" = "push" ] && echo 60 || echo 0)
+          K="${{ matrix.kraj }}"; S=$([ "$K" = "Košický kraj" ] && echo ke || echo po)
+          python tools/kontroly_web.py --kraj "$K" --limit "$L" --out "out/kontroly_web_$S.csv"
+      - uses: actions/upload-artifact@v4
+        with: { name: "web-${{ strategy.job-index }}", path: out/ }
+  merge:
+    needs: scan
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests beautifulsoup4 lxml
+      - uses: actions/download-artifact@v4
+        with: { path: art }
+      - run: |
+          cp art/*/kontroly_web_*.csv data/ 2>/dev/null || true
+          python tools/kontroly_merge.py
+      - run: |
+          git config user.name "obce-bot"
+          git config user.email "obce-bot@users.noreply.github.com"
+          git add data/kontroly_web_*.csv data/ihriska_doklady.csv data/kontroly_obce.csv data/kontroly_obce_posledna.json
+          git commit -m "Doklady k ihriskám $(date +%F)" || echo "bez zmien"
+          B="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull -q --rebase origin "$B" && git push origin "HEAD:$B" && break; sleep 5; done
