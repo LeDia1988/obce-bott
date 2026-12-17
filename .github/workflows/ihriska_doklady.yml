@@ -3,9 +3,6 @@ on:
   workflow_dispatch:
     inputs:
       limit: { description: "Max. obcí na kraj (0 = všetky)", default: "0" }
-  push:
-    branches: [kontroly-a-partneri]
-    paths: [tools/kontroly_web.py, tools/ihriska_klasif.py, .github/workflows/ihriska_doklady.yml]
   schedule: [{ cron: "10 2 3 * *" }]   # 3. deň v mesiaci
 permissions: { contents: write }
 concurrency: obce-bot-doklady
@@ -25,7 +22,7 @@ jobs:
       - run: pip install -q requests beautifulsoup4 lxml
       - name: Prejsť weby obcí
         run: |
-          L="${{ github.event.inputs.limit }}"; [ -z "$L" ] && L=$([ "${{ github.event_name }}" = "push" ] && echo 60 || echo 0)
+          L="${{ github.event.inputs.limit }}"; [ -z "$L" ] && L=0
           K="${{ matrix.kraj }}"; S=$([ "$K" = "Košický kraj" ] && echo ke || echo po)
           python tools/kontroly_web.py --kraj "$K" --limit "$L" --out "out/kontroly_web_$S.csv"
       - uses: actions/upload-artifact@v4
@@ -50,4 +47,5 @@ jobs:
           git add data/kontroly_web_*.csv data/ihriska_doklady.csv data/kontroly_obce.csv data/kontroly_obce_posledna.json
           git commit -m "Doklady k ihriskám $(date +%F)" || echo "bez zmien"
           B="${GITHUB_REF_NAME}"
-          for i in 1 2 3; do git pull -q --rebase origin "$B" && git push origin "HEAD:$B" && break; sleep 5; done
+          # výstupy sú generované: pri súbehu vyhrá tento beh (-X theirs = náš commit pri rebase)
+          for i in 1 2 3; do git fetch -q origin "$B" && git rebase -q -X theirs FETCH_HEAD && git push origin "HEAD:$B" && break; git rebase --abort 2>/dev/null; sleep 5; done
