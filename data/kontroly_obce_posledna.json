@@ -47,14 +47,6 @@
   "url": "https://cierna.eu/wp-content/uploads/dokumenty/faktury/fa-za-obd.4-6-2026-4agio1.pdf",
   "okres": "Trebišov"
  },
- "Dedinky": {
-  "rok": "2025",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "objednávka (web obce)",
-  "url": "https://www.dedinky.eu/urad/povinne-zverejnovanie/objednavky.html",
-  "okres": "Rožňava"
- },
  "Hankovce": {
   "rok": "2025",
   "dodavatel": "",
@@ -65,7 +57,7 @@
  },
  "Hažlín": {
   "rok": "2026",
-  "dodavatel": "12 DF2026/270 244.50 € 03.09.2026 PLAYSYSTEM SPORT s.r.o.",
+  "dodavatel": "PLAYSYSTEM SPORT s.r.o.",
   "suma": "",
   "zdroj": "faktúra (web obce)",
   "url": "https://www.obechazlin.sk/Dokumenty/Faktury/Rok 2026/FA-9-2026.pdf",
@@ -135,14 +127,6 @@
   "url": "https://www.kosicesever.sk/miestny-urad/zmluvy-faktury-objednavky/zverejnene-zmluvy-faktury-a-objednavky-do-3172025/",
   "okres": "Košice"
  },
- "Košice - Sídlisko Ťahanovce": {
-  "rok": "2026",
-  "dodavatel": "MikyZábava, s.r.o.",
-  "suma": "",
-  "zdroj": "objednávka (web obce)",
-  "url": "https://tahanovce.sk/dokumenty/povinne-zverejnovanie/objednavky/",
-  "okres": "Košice"
- },
  "Kosihy nad Ipľom": {
   "rok": "2026",
   "dodavatel": "Transportexpert, s.r.o.",
@@ -166,6 +150,14 @@
   "zdroj": "faktúra (web obce)",
   "url": "https://www.obeckrasnohorskepodhradie.sk/archiv-zmluv-faktur-a-objednavok",
   "okres": "Rožňava"
+ },
+ "Krčava": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "372,69 €",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://www.krcava.sk/faktury",
+  "okres": "Sobrance"
  },
  "Krivoklát": {
   "rok": "2023",
@@ -271,14 +263,6 @@
   "url": "https://www.crz.gov.sk/zmluva/10719981/",
   "okres": ""
  },
- "Ochtiná": {
-  "rok": "2023",
-  "dodavatel": "",
-  "suma": "",
-  "zdroj": "faktúra (web obce)",
-  "url": "https://www.obecochtina.sk/zverejnovanie/zmluvy-faktury-objednavky/objednavky.html",
-  "okres": "Rožňava"
- },
  "Oľšavka": {
   "rok": "2025",
   "dodavatel": "",
@@ -305,19 +289,11 @@
  },
  "Radvaň Nad Laborcom": {
   "rok": "2024",
-  "dodavatel": "F 51487608 B&B PZS s.r.o.",
+  "dodavatel": "B&B PZS s.r.o.",
   "suma": "",
   "zdroj": "faktúra (web obce)",
   "url": "https://www.obecradvan.sk/files/dokumenty/faktury/2024-10-11-092023-Zoznam_do__l__ch_fakt__r_092024.pdf",
   "okres": "Medzilaborce"
- },
- "Rozhanovce": {
-  "rok": "2024",
-  "dodavatel": "OBJ/0127/24 09.09.2024 SPORTESA s.r.o.",
-  "suma": "",
-  "zdroj": "objednávka (web obce)",
-  "url": "https://rozhanovce.com/wp-content/uploads/dokumenty/objednavky/objednavky-september-2024-aff99z.pdf",
-  "okres": "Košice"
  },
  "Ruskov": {
   "rok": "2026",
@@ -334,6 +310,14 @@
   "zdroj": "faktúra (web obce)",
   "url": "https://www.obecsokol.sk/files/2026-08-04-093708-Kniha_fakt__r_2026.pdf",
   "okres": "Košice"
+ },
+ "Spišská Teplica": {
+  "rok": "2026",
+  "dodavatel": "K O T E C spol. s r.o.",
+  "suma": "",
+  "zdroj": "objednávka (web obce)",
+  "url": "https://www.obecspisskateplica.sk/zverejnovanie-1/faktury-zmluvy-a-objednavky/objednavky.html",
+  "okres": "Poprad"
  },
  "Spojená materská škola, Alexyho 26, Nitra": {
   "rok": "2025",
