@@ -1,0 +1,202 @@
+{
+ "Belža": {
+  "rok": "2024",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "",
+  "zdroj": "objednávka (web obce)",
+  "url": "https://www.belza.dcom.sk/objednavky-2024",
+  "okres": "Košice"
+ },
+ "Družstevná Pri Hornáde": {
+  "rok": "",
+  "dodavatel": "",
+  "suma": "",
+  "zdroj": "objednávka (web obce)",
+  "url": "https://www.druzstevna.sk/uradna-tabula/objednavky/2024/",
+  "okres": "Košice"
+ },
+ "Hažlín": {
+  "rok": "2026",
+  "dodavatel": "12 DF2026/270 244.50 € 03.09.2026 PLAYSYSTEM SPORT s.r.o.",
+  "suma": "24450,00 €",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://www.obechazlin.sk/Dokumenty/Faktury/Rok 2026/FA-9-2026.pdf",
+  "okres": "Bardejov"
+ },
+ "Herľany": {
+  "rok": "",
+  "dodavatel": "",
+  "suma": "",
+  "zdroj": "zmluva (web obce)",
+  "url": "https://www.herlany.sk/zverejnovanie/archiv",
+  "okres": "Košice"
+ },
+ "Hodkovce": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://hodkovce.eu/wp-content/uploads/dokumenty/faktury/kniha-df-09-10_2026-pgbtx3.pdf",
+  "okres": "Košice"
+ },
+ "Hrabovec": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "165,60 €",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=faktury",
+  "okres": "Bardejov"
+ },
+ "Koprivnica": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "14883,00 €",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://www.koprivnica.sk/files/2026-11-27-094611-Koprivnica-_ZOZNAM_DF_k_30.9.2026.pdf",
+  "okres": "Bardejov"
+ },
+ "Kosihy nad Ipľom": {
+  "rok": "2026",
+  "dodavatel": "Transportexpert, s.r.o.",
+  "suma": "110,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/12443340/",
+  "okres": ""
+ },
+ "Krivoklát": {
+  "rok": "2023",
+  "dodavatel": "EKOTEC, spol. s.r.o.",
+  "suma": "0,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/8157959/",
+  "okres": ""
+ },
+ "Krškany": {
+  "rok": "2023",
+  "dodavatel": "EKOTEC, spol. s r.o.",
+  "suma": "322,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/7404943/",
+  "okres": ""
+ },
+ "Materská škola": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC - kontroly bezpečnosti ihrísk s. r. o.",
+  "suma": "0,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/13062384/",
+  "okres": ""
+ },
+ "Mníšek Nad Hnilcom": {
+  "rok": "",
+  "dodavatel": "",
+  "suma": "",
+  "zdroj": "zmluva (web obce)",
+  "url": "https://www3.mnisek.sk/samosprava/zverejnovanie-zmluvy.php",
+  "okres": "Gelnica"
+ },
+ "Nižná Polianka": {
+  "rok": "2023",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "300,00 €",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://obecniznapolianka.sk/wp-content/uploads/dokumenty/faktury/zoznam-faktur-2023-2ljplu.xlsx",
+  "okres": "Bardejov"
+ },
+ "Obchodná akadémia, Dlhá 256/10, Senica, Dlhá 256/10, Senica": {
+  "rok": "2025",
+  "dodavatel": "E K O T E C spol. s r.o.",
+  "suma": "386,40 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/10719981/",
+  "okres": ""
+ },
+ "Petrová": {
+  "rok": "2025",
+  "dodavatel": "EKOTEC – kontroly bezpečnosti ihrísk",
+  "suma": "16974,00 €",
+  "zdroj": "faktúra (web obce)",
+  "url": "https://obecpetrova.sk/wp-content/uploads/dokumenty/faktury/zoznam_prij.fa_0925-1-5z3hyu.pdf",
+  "okres": "Bardejov"
+ },
+ "Spojená materská škola, Alexyho 26, Nitra": {
+  "rok": "2025",
+  "dodavatel": "EKOTEC - kontroly bezpečnosti ihrísk s.r.o.",
+  "suma": "0,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/11293720/",
+  "okres": ""
+ },
+ "Viničné": {
+  "rok": "2024",
+  "dodavatel": "Kontroly s.r.o.",
+  "suma": "378,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/9711061/",
+  "okres": ""
+ },
+ "Vydrník": {
+  "rok": "2025",
+  "dodavatel": "EKOTEC - kontrola bezpečnosti ihrísk s.r.o.",
+  "suma": "0,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/11449042/",
+  "okres": "Poprad"
+ },
+ "Základná škola Jána Palárika Majcichov": {
+  "rok": "2025",
+  "dodavatel": "EKOTEC, spol.s.r.o.",
+  "suma": "161,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/10699438/",
+  "okres": ""
+ },
+ "Základná škola Nejedlého 8,": {
+  "rok": "2025",
+  "dodavatel": "EKOTEC, spol. s r.o.",
+  "suma": "230,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/10838981/",
+  "okres": ""
+ },
+ "Základná škola s materskou školou Odborárska": {
+  "rok": "2026",
+  "dodavatel": "Kontroly s.r.o.",
+  "suma": "225,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/12389263/",
+  "okres": ""
+ },
+ "Základná škola s materskou školou, Brodňanská 110/17, Žilina": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC - kontroly bezpečnosti ihrísk s.r.o.",
+  "suma": "480,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/12247594/",
+  "okres": ""
+ },
+ "Základná škola s materskou školou, Polgrúň 464, Olešná": {
+  "rok": "2026",
+  "dodavatel": "EKOTEC- kontrola bezpečnosti ihrísk s. r. o.",
+  "suma": "312,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/12272815/",
+  "okres": ""
+ },
+ "Základná škola Sološnica": {
+  "rok": "2025",
+  "dodavatel": "Ekotech",
+  "suma": "230,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/11001531/",
+  "okres": ""
+ },
+ "Zvolen": {
+  "rok": "2025",
+  "dodavatel": "RKDI, s.r.o.",
+  "suma": "0,00 €",
+  "zdroj": "zmluva (CRZ)",
+  "url": "https://www.crz.gov.sk/zmluva/11427358/",
+  "okres": ""
+ }
+}
