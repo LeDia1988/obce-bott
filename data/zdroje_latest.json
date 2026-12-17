@@ -1,19 +1,54 @@
 {
- "datum": "2026-12-16",
+ "datum": "2026-12-17",
  "obstaravania": [
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
+   "nazov": "Slovensko – Hodnotiace konzultačné služby – Vypracovanie a dodanie územnoplánovacieho podkladu s názvom „Krajinnoplánovacia štúdia Prešovského samosprávneho kraja“",
+   "obec": "Prešovský samosprávny kraj",
+   "obstaravatel": "Prešovský samosprávny kraj",
+   "okres": "Prešov",
+   "projekcia": true,
+   "url": "https://ted.europa.eu/sk/notice/-/detail/875218-2026",
+   "zdroj": "TED (EÚ)"
+  },
+  {
+   "datum": "2026-12-17",
    "nazov": "Slovensko – Nábytok – DNS - Nábytok",
    "obec": "",
    "obstaravatel": "Univerzita Pavla Jozefa Šafárika v Košiciach",
    "okres": "",
    "projekcia": false,
-   "url": "https://ted.europa.eu/sk/notice/-/detail/873664-2026",
+   "url": "https://ted.europa.eu/sk/notice/-/detail/880056-2026",
    "zdroj": "TED (EÚ)"
   }
  ],
  "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [],
+ "vyzvy": [
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Ministerstvo školstva posilňuje podporu špičkovej vedy. Na dva projekty hodnotené v ERC vyčlenilo takmer tri milióny eur",
+   "temy": [],
+   "url": "https://www.minedu.sk/ministerstvo-skolstva-posilnuje-podporu-spickovej-vedy-na-dva-projekty-hodnotene-v-erc-vyclenilo-takmer-tri-miliony-eur/",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Druhá fáza podpory vzdelávania vzbudila enormný záujem",
+   "temy": [],
+   "url": "https://www.minedu.sk/druha-faza-podpory-vzdelavania-vzbudila-enormny-zaujem/",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "agregátor",
+   "nazov": "Nová výzva Humanitná a zdravotná pomoc pre jednotlivcov (2026) Program podporuje jednotlivcov so zdravotným znevýhodnením alebo závažnými diagnózami a poskytuje individuálnu humanitnú pomoc pri ohrození života či živelných pohromách. Výška dotácie nie je určená Miera dotácie nie je určená Ostáva dní",
+   "temy": [],
+   "url": "https://app.grantexpert.sk/vyzva/humanitna-a-zdravotna-pomoc-pre-jednotlivcov-2026",
+   "zdroj": "GrantExpert – prehľad výziev",
+   "zhoda_tem": false
+  }
+ ],
  "zmluvy": []
 }

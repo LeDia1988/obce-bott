@@ -654,8 +654,24 @@
   "status": "ok"
  },
  "519251": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://www.obechrabovec.sk/",
+  "discovered": "2026-12-17",
+  "pages": [
+   "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=uznesenia",
+   "https://www.obechrabovec.sk/?page=projekty",
+   "https://www.obechrabovec.sk/?page=aktualita&id=56",
+   "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=zmluvy",
+   "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=faktury",
+   "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=objednavky",
+   "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=ostatne",
+   "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=zapisnice",
+   "https://www.obechrabovec.sk/?page=dokumenty",
+   "https://www.obechrabovec.sk/?page=aktuality",
+   "https://www.obechrabovec.sk/?page=zasadnutia",
+   "https://www.obechrabovec.sk/?page=oznamovanie-protispolocenskej-cinnosti",
+   "https://www.obechrabovec.sk/"
+  ],
+  "status": "ok"
  },
  "519260": {
   "base": "https://www.obechrabske.sk/",
@@ -1659,8 +1675,22 @@
   "status": "ok"
  },
  "519847": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://www.sarisskecierne.sk/",
+  "discovered": "2026-12-17",
+  "pages": [
+   "https://www.sarisskecierne.sk/uznesenia.php",
+   "https://www.sarisskecierne.sk/projekty.php",
+   "https://www.sarisskecierne.sk/poslanci.php",
+   "https://www.sarisskecierne.sk/faktury-zoznam.php",
+   "https://www.sarisskecierne.sk/zmluvy.php",
+   "https://www.sarisskecierne.sk/faktury2024.php",
+   "https://www.sarisskecierne.sk/faktury2022.php",
+   "https://www.sarisskecierne.sk/faktury2021.php",
+   "https://www.sarisskecierne.sk/schvalene_dokumenty.php",
+   "https://www.sarisskecierne.sk/ostatne_dokumenty.php",
+   "https://www.sarisskecierne.sk/"
+  ],
+  "status": "ok"
  },
  "519855": {
   "base": "https://www.obecsasova.sk/",
@@ -14265,7 +14295,7 @@
  },
  "527670": {
   "base": "https://nicsell.com/en/domain/www.niznyorlik.eu",
-  "discovered": "2026-12-10",
+  "discovered": "2026-12-17",
   "pages": [
    "https://nicsell.com/en/domain/www.niznyorlik.eu"
   ],
