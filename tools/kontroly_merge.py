@@ -93,7 +93,7 @@ with open(os.path.join(DATA, "ihriska_doklady.csv"), "w", newline="", encoding="
 # hlavná ročná kontrola: obec + rok
 best = {}
 for r in doklady:
-    if r["kategoria"] != "kontrola" or str(r["hlavna_kontrola"]) != "1" or (r["rok"] and r["rok"] not in ROKY_K):
+    if r["kategoria"] != "kontrola" or str(r["hlavna_kontrola"]) != "1" or r["rok"] not in ROKY_K:
         continue
     k = (norm(r["obec"]), r["rok"] or "?")
     sc = (PRIO.get(r["druh"], 0), bool(r["dodavatel"]), bool(r["suma"]))

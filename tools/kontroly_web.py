@@ -104,6 +104,12 @@ def datum_z(t):
     return ("", m.group(1)) if m else ("", "")
 
 
+def _firma_clean(x):
+    x = " ".join(x.split())
+    m = re.search(r"((?:[^\s\d|;:€/]+\s){0,5}?)(s\.\s?r\.\s?o\.?|spol\.\s?s\s?r\.\s?o\.?|a\.\s?s\.|v\.\s?o\.\s?s\.|k\.\s?s\.)\s*$", x, re.I)
+    return (m.group(1) + m.group(2)).strip(" ,-") if m else x[-60:]
+
+
 def dodavatel_z(cells, full):
     f = firma_v(full)
     if f:
@@ -111,9 +117,9 @@ def dodavatel_z(cells, full):
     for c in cells:
         m = COMPANY_RE.search(c)
         if m and not re.search(r"\bobec\b|\bmesto\b|obecny urad", norm(m.group(0))):
-            return " ".join(m.group(0).split())[:120]
+            return _firma_clean(m.group(0))[:80]
     m = COMPANY_RE.search(full)
-    return " ".join(m.group(0).split())[:120] if m else ""
+    return _firma_clean(m.group(0))[:80] if m else ""
 
 
 def druh_z(*texts):
@@ -138,7 +144,7 @@ def zaznamy_html(soup):
         if el.find(["tr", "li", "article"]):
             continue
         t = " ".join(el.get_text(" ", strip=True).split())
-        if 15 <= len(t) <= 700:
+        if 15 <= len(t) <= 400 and (DATE_RE.search(t) or MONEY_RE.search(t) or el.find("a", href=re.compile(r"\.(pdf|docx?|xlsx?)$", re.I))):
             out.append((t, [t]))
     for el in soup.select("div.item, div.row, div.zaznam, div.record, div.list-item, div.document, div.card"):
         t = " ".join(el.get_text(" ", strip=True).split())
@@ -270,6 +276,10 @@ def skenuj(obec):
         t = doc_text(u); stat["doky"] += 1
         for txt, cells in zaznamy_doc(t):
             ps = posud(txt)
+            if ps and ps[1] == "kontrola":
+                ln = norm(cells[0])
+                if not (firma_v(cells[0]) or (KONTROLA.search(ln) and IHRISKO.search(ln))):
+                    ps = None
             if ps:
                 dat, rok = datum_z(txt)
                 if not rok:
