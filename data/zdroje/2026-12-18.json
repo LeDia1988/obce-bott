@@ -1,0 +1,48 @@
+{
+ "datum": "2026-12-18",
+ "obstaravania": [],
+ "prepojenia": [],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Prílohy NP Podpora vzdelávacích príležitostí (.zip, 2.69 MB) 17.12.2026",
+   "temy": [],
+   "url": "https://www.minedu.sk/data/att/e9d/38179.58c969.zip",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Prílohy NP Podpora PaIP študentov (.zip, 1.72 MB) 17.12.2026",
+   "temy": [],
+   "url": "https://www.minedu.sk/data/att/469/38181.5e0e02.zip",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": [
+  {
+   "datum": "17. December 2026",
+   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+   "nazov": "40712026 ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362 - Múzeum športových hrdinov v stredisku Dobrá, nábrežná promenáda, vrátane športovísk 40712026 ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362",
+   "obec": "Kvakovce",
+   "objednavatel": "Obec Kvakovce",
+   "okres": "Vranov nad Topľou",
+   "projekcia": false,
+   "suma": "0,00 €",
+   "url": "https://www.crz.gov.sk/zmluva/13234288/"
+  },
+  {
+   "datum": "17. December 2026",
+   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+   "nazov": "Dotácia - Nové oplotenie školského areálu v Kurove 2026/39",
+   "obec": "Kurov",
+   "objednavatel": "Obec Kurov",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "suma": "22 500,00 €",
+   "url": "https://www.crz.gov.sk/zmluva/13237271/"
+  }
+ ]
+}
