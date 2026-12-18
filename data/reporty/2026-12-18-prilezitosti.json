@@ -1,0 +1,95 @@
+{
+ "datum": "2026-12-18",
+ "hlavny_bod": "Belža (Košice-okolie) má pridelené IPKD 2026 50 000 € a z FnPŠ 56 963,99 € na multifunkčné ihrisko. Rozpočet počíta s čerpaním ešte v 2026, dodávateľa sme nenašli, preto zavolať starostovi.",
+ "vysledok": "3 nové zámery, 0 nových otvorených zákaziek, 1 podstatná zmena, 0 nových príležitostí A",
+ "polozky": [
+  {
+   "id": "KE-Z-182",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Belža – ihrisko IPKD 2026 a multifunkčné ihrisko FnPŠ",
+   "obec": "Belža",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "IPKD 50 000 € + FnPŠ 56 963,99 € (dotácie), spolu s vlastnými zdrojmi cca 122 600 €",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "starosta@belza.dcom.sk, +421 55 696 28 74 (meno starostu neoverené)",
+   "text": "Obec má schválenú dotáciu Ihrisko pre každé dieťa 2026 vo výške 50 000 €. Z Fondu na podporu športu má zmluvu Z-2025/001-309 z 21. 5. 2026 na 56 963,99 €. Rozpočet 2027–2029 zverejnený 16. 12. 2026 dáva obe ihriská do stĺpca predpoklad čerpania 2026. Zmluvu s dodávateľom sme v CRZ exporte nenašli. Môže byť už zadané, to treba overiť.",
+   "odporucanie": "Zavolať starostovi a opýtať sa, či sú obe ihriská obstarané. Ak nie, transparentne ponúknuť návrh a rozpočet.",
+   "zdroje": [
+    {
+     "nazov": "Rozpočet Belža 2027–2029, CUET 16. 12. 2026",
+     "url": "https://cuet.slovensko.sk/en/dokument/9c0d0969-a05d-4288-a0c0-12a32b883e6e"
+    },
+    {
+     "nazov": "Zmluva FnPŠ Z-2025/001-309, CRZ",
+     "url": "https://www.crz.gov.sk/zmluva/12371192/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-183",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Viničky – oplotenie pri cintoríne (MIRRI 15 000 €)",
+   "obec": "Viničky",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "15 000 € regionálny príspevok MIRRI",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Michal Takáč, starosta; info@vinicky.sk, +421 56 637 32 81",
+   "text": "Obec uzavrela 10. 12. 2026 zmluvu o regionálnom príspevku 2730/2026 s MIRRI. Predmet je rekonštrukcia oplotenia pri obecnom cintoríne. Suma je 15 000 €. Zverejnené na webe obce 16. 12. 2026. Dodávateľ zatiaľ nie je známy.",
+   "odporucanie": "Zavolať starostovi, zistiť dĺžku a typ oplotenia a transparentne poslať cenovú ponuku.",
+   "zdroje": [
+    {
+     "nazov": "Zmluva 2730/2026 na webe obce",
+     "url": "https://www.vinicky.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=225226"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-160",
+   "sekcia": "zastupitelstva",
+   "priorita": "C",
+   "nazov": "Viničky – OZ nepodá žiadosť IPKD 2027",
+   "obec": "Viničky",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "pôvodný zámer obnovy cca 20 000 €",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Michal Takáč, starosta; info@vinicky.sk, +421 56 637 32 81",
+   "text": "OZ 14. 12. 2026, bod 7a, uznesenie 5/2/2026. Poslanci súhlasili s návrhom starostu nepodať žiadosť Ihrisko pre každé dieťa 2027. Dôvody sú drahé dopadové plochy, malá plocha ihriska asi 12 × 18 m a náklady na obstarávanie a údržbu. Pôvodne obec uvažovala o obnove za asi 20 000 €.",
+   "odporucanie": "Pri hovore o oplotení ponúknuť jednoduchú obnovu ihriska z vlastných zdrojov obce s orientačnou cenou.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica OZ 14. 12. 2026, bod 7a",
+     "url": "https://www.vinicky.sk/files/2026-12-16-131554-2026-12-14_-_2R.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-033",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Ždaňa – športovo-rekreačný areál ZŠ",
+   "obec": "Ždaňa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "200 910 € v návrhu rozpočtu 2027 (EÚ + ŠR + RF)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Návrh rozpočtu 2027 má 200 910 € na modernizáciu areálu ZŠ. Dodávateľ v CRZ exporte nie je. Termín verejného obstarávania chýba.",
+   "odporucanie": "Zistiť na obci, či bol rozpočet 2027 schválený a kedy vyhlásia obstarávanie.",
+   "zdroje": [
+    {
+     "nazov": "Register KE-Z-033, návrh rozpočtu Ždaňa 2027–2029",
+     "url": "https://github.com/LeDia1988/obce-bott/blob/main/data/register.csv"
+    }
+   ]
+  }
+ ]
+}
