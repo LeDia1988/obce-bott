@@ -1,48 +1,60 @@
 {
- "datum": "2026-12-18",
+ "datum": "2026-12-19",
  "obstaravania": [],
- "prepojenia": [],
+ "prepojenia": [
+  {
+   "datum": "18. December 2026",
+   "dodavatel": "STAVOPROJEKT-INTERNATIONAL, a.s.",
+   "firma": "Stavoprojekt Prešov",
+   "nazov": "Dohoda o zrušení a vyporiadaní podielového spoluvlastníctva č. 04258/2026-PKZP-K40647/26.00 - STAVOPROJEKT-INTERNATIONAL, a.s., k. ú. Kremnička, okres Banská Bystrica 04258/2026-PKZP-K40647/26.00",
+   "obec": "",
+   "objednavatel": "Slovenský pozemkový fond",
+   "okres": "",
+   "relevantne": false,
+   "suma": "5 444,25 €",
+   "typ": "projektant",
+   "url": "https://www.crz.gov.sk/zmluva/13251541/"
+  },
+  {
+   "datum": "18. December 2026",
+   "dodavatel": "SHR Gabriel Boháč",
+   "firma": "Ing. arch. Ivan Boháč",
+   "nazov": "Zmluva č. SPN2026/02313 o poskytnutí štátnej pomoci na náhradu škôd spôsobených nepriaznivou poveternostnou udalosťou, ktorú možno prirovnať k prírodnej katastrofe SPN2026/02313",
+   "obec": "",
+   "objednavatel": "Pôdohospodárska platobná agentúra",
+   "okres": "",
+   "relevantne": false,
+   "suma": "105,73 €",
+   "typ": "projektant",
+   "url": "https://www.crz.gov.sk/zmluva/13254793/"
+  }
+ ],
  "prvy_beh": false,
  "vyzvy": [
   {
-   "kategoria": "ministerstvo",
-   "nazov": "Prílohy NP Podpora vzdelávacích príležitostí (.zip, 2.69 MB) 17.12.2026",
+   "kategoria": "fond",
+   "nazov": "Výzva MoF – 3/2025, od 3. hodnotiaceho kola (“Výroba energie z OZE”)",
    "temy": [],
-   "url": "https://www.minedu.sk/data/att/e9d/38179.58c969.zip",
-   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "url": "https://envirofond.sk/vyzva-mof-3-2025-od-3-hodnotiaceho-kola-vyroba-energie-z-oze/",
+   "zdroj": "Environmentálny fond",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "fond",
+   "nazov": "Výzva MoF – 3/2025, od 3. hodnotiaceho kola („Výroba energie z OZE“)",
+   "temy": [],
+   "url": "https://envirofond.sk/2026/12/18/vyzva-mof-3-2025-od-3-hodnotiaceho-kola-vyroba-energie-z-oze/",
+   "zdroj": "Environmentálny fond",
    "zhoda_tem": false
   },
   {
    "kategoria": "ministerstvo",
-   "nazov": "Prílohy NP Podpora PaIP študentov (.zip, 1.72 MB) 17.12.2026",
+   "nazov": "Výzvy pre organizácie cestovného ruchu 2027",
    "temy": [],
-   "url": "https://www.minedu.sk/data/att/469/38181.5e0e02.zip",
-   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "url": "https://mincrs.sk/vyzvy-pre-organizacie-cestovneho-ruchu-2027",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
    "zhoda_tem": false
   }
  ],
- "zmluvy": [
-  {
-   "datum": "17. December 2026",
-   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
-   "nazov": "40712026 ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362 - Múzeum športových hrdinov v stredisku Dobrá, nábrežná promenáda, vrátane športovísk 40712026 ZMLUVA O POSKYTNUTÍ NENÁVRATNÉHO FINANČNÉHO PRÍSPEVKU kód projektu: 401501D362",
-   "obec": "Kvakovce",
-   "objednavatel": "Obec Kvakovce",
-   "okres": "Vranov nad Topľou",
-   "projekcia": false,
-   "suma": "0,00 €",
-   "url": "https://www.crz.gov.sk/zmluva/13234288/"
-  },
-  {
-   "datum": "17. December 2026",
-   "dodavatel": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
-   "nazov": "Dotácia - Nové oplotenie školského areálu v Kurove 2026/39",
-   "obec": "Kurov",
-   "objednavatel": "Obec Kurov",
-   "okres": "Bardejov",
-   "projekcia": false,
-   "suma": "22 500,00 €",
-   "url": "https://www.crz.gov.sk/zmluva/13237271/"
-  }
- ]
+ "zmluvy": []
 }
