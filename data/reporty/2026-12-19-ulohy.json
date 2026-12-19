@@ -1,0 +1,42 @@
+[
+ {
+  "who": "Obec Ploské (Ing. František Petro, starosta)",
+  "task": "Zavolať starostovi, zistiť zdroj dotácie a termín obstarania multifunkčného ihriska Ortáše a ponúknuť riešenie.",
+  "deal": "KE-Z-149: rozpočet 2027 schválený 14. 12. (uzn. 2/12/2026) s 15 500 € spolufinancovania a 8 000 € na osvetlenie.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Kysta (Mgr. Helena Borčíková, starostka)",
+  "task": "Zavolať starostke, ponúknuť návrh inkluzívneho ihriska do žiadosti IPKD 2027 a cenu oplotenia cintorína.",
+  "deal": "KE-Z-165 a KE-Z-168: OZ 10. 12. schválilo žiadosť IPKD 2027 (uzn. 21/2026); oplotenie cintorína má 28 000 € z MIRRI.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Košická Belá (Ing. Lenka Diškantová, starostka)",
+  "task": "Zavolať starostke, zistiť rozsah oplotenia cintorína a poslať cenovú ponuku.",
+  "deal": "KE-Z-186: 10 000 € zo ŠR na oplotenie cintorína v rozpočte 2027 schválenom 16. 12. 2026.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Vyšný Kazimír (obecný úrad, +421 57 442 20 01)",
+  "task": "Zavolať na obec, zistiť aký mobiliár kupujú a poslať ponuku lavičiek a košov.",
+  "deal": "PO-Z-142: regionálny príspevok MIRRI 6 400,36 € na mobiliár (zmluva CEZ 2791/2026).",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Belá nad Cirochou (obecný úrad, +421 57 768 31 26)",
+  "task": "Overiť, či obec už vyhlásila prieskum trhu na detské multifunkčné ihrisko.",
+  "deal": "PO-Z-136: dotácia MF SR 50 000 € od 9. 12. 2026, zmluva o dielo zatiaľ nie je.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "preverit"
+ }
+]
