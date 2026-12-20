@@ -1,24 +1,24 @@
 {
- "datum": "2026-12-19",
- "vygenerovane": "2026-12-19T06:40:48",
- "obdobie_od": "2026-12-16",
+ "datum": "2026-12-20",
+ "vygenerovane": "2026-12-20T06:39:14",
+ "obdobie_od": "2026-12-17",
  "prvy_beh": false,
  "strany": 80,
  "dokumenty": 800,
- "nasich": 12,
+ "nasich": 3,
  "chyby": [],
- "fulltext_ihrisko": 50,
- "fulltext_ihriska": 50,
- "fulltext_workout": 5,
- "fulltext_multifunkčné": 17,
- "fulltext_oplotenie": 50,
- "fulltext_mobiliár": 7,
- "fulltext_lavičky": 20,
- "fulltext_zastávka": 14,
- "fulltext_revitalizácia": 40,
- "fulltext_oddychová zóna": 50,
+ "fulltext_ihrisko": 47,
+ "fulltext_ihriska": 47,
+ "fulltext_workout": 2,
+ "fulltext_multifunkčné": 10,
+ "fulltext_oplotenie": 41,
+ "fulltext_mobiliár": 6,
+ "fulltext_lavičky": 12,
+ "fulltext_zastávka": 9,
+ "fulltext_revitalizácia": 25,
+ "fulltext_oddychová zóna": 36,
  "fulltext_náučný chodník": 50,
- "fulltext_pumptrack": 4,
+ "fulltext_pumptrack": 3,
  "fulltext_stavebný zámer": 50,
  "fulltext_dopadová plocha": 50,
  "nezaradene_ukazka": [
@@ -34,16 +34,16 @@
   "Okresný súd Dunajská Streda",
   "Okresný súd Rimavská Sobota",
   "Okresný súd Liptovský Mikuláš",
-  "Okresný súd Nové Zámky",
   "Okresný súd Humenné",
+  "Okresný súd Nové Zámky",
   "Okresný súd Lučenec",
   "Krajský súd, Žilina",
   "Okresný súd Zvolen",
   "Okresný súd Prešov",
   "Okresný súd Komárno",
   "Okresný súd Nitra",
-  "Okresný súd Trenčín",
   "Okresný súd Martin",
+  "Okresný súd Trenčín",
   "Krajský súd v Košiciach",
   "Okresný súd Spišská Nová Ves",
   "Okresný súd Levice"
@@ -59,18 +59,19 @@
    "kod": "524140",
    "institucia_cuet": "Mesto Prešov (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Rozhodnutie o stavebnom zámere",
-   "url": "https://cuet.slovensko.sk/en/dokument/c96823b8-736f-446a-990d-e6d652e93e43",
+   "title": "Oznámenie o začatí konania",
+   "url": "https://cuet.slovensko.sk/en/dokument/58677948-1359-4be9-8568-b8c108170a2d",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/8bf4ddf3-bdfe-46b0-9632-f6f6e9f38b92"
+    "https://cuet.slovensko.sk/en/priloha/uloz/87eff188-468f-4d46-ae4e-d906b498af57"
    ],
    "zverejnene": "2026-12-18",
    "spis": "OVS/185/173600/2026",
    "temy": [
     "Oplotenie",
-    "Park / oddych"
+    "Zastávka"
    ],
    "typ": [
+    "Uznesenie / zápisnica",
     "Návrh VZN / zámer",
     "Stavebný zámer / konanie"
    ],
@@ -78,137 +79,9 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…vou strešnou krytinou, je nezateplený. Zastavaná plocha odstraňovaného objektu je 454m2, úžitková plocha 419,84m2, Súčasťou je odstraňované oplotenie je zrealizované s betónového základu s betónovým múrikom výšky cca 20cm, na ktorom je oceľová výplľi. 9 Areálové rozvody vody a kanalizácie nepovažujeme za sta…",
-    "…čené. Na viditeľnom mieste sa umiestnia údaje o stavebníkovi, stavbe a osobe, ktorá bude vykonávať dozor. 2. Stavebník je oprávnený vyžívať verejné priestranstvo - miestne cesty, chodník, a to v nevylmutnom rozsahu a na nevyhnutný čas , a to v zmysle záväzného stanoviska vydaného MsÚ Prešov- Útvar dopravnej mobility a s…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Spišské Bystré",
-   "statut": "OBEC",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "523852",
-   "institucia_cuet": "Obec Spišské Bystré",
-   "nejednoznacny_nazov": false,
-   "title": "Rozpočet obce na r. 2027 - 2029",
-   "url": "https://cuet.slovensko.sk/en/dokument/b3b214aa-f012-40e7-95dc-7f4b4dda562e",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/d4c7cfc5-50d3-4c86-a408-d2200882da18",
-    "https://cuet.slovensko.sk/en/priloha/uloz/e47a83f8-64b6-4485-9862-afb5a3c85ed7",
-    "https://cuet.slovensko.sk/en/priloha/uloz/ea0907cc-97fa-42f1-829c-515ddecf74aa"
-   ],
-   "zverejnene": "2026-12-18",
-   "spis": "012",
-   "temy": [
-    "Detské ihrisko",
-    "Oplotenie",
-    "Park / oddych",
-    "Edukačné tabule",
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": true,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…8 000,00 8 000,00 4 635006 41 4 Údržba budov-Hasičská zbrojnica 0,00 0,00 100,00 100,00 100,00 200,00 200,00 200,00 5 632001 41 3 Elektrina ihrisko 583,00 253,00 1 000,00 0,00 0,00 0,00 0,00 0,00 5 632006 41 3 Elektrina ihrisko 0,00 0,00 0,00 1 000,00 1 000,00 1 000,00 1 000,00 1 000,00 7 632001 41 Energie…",
-    "… 100,00 100,00 200,00 200,00 200,00 5 632001 41 3 Elektrina ihrisko 583,00 253,00 1 000,00 0,00 0,00 0,00 0,00 0,00 5 632006 41 3 Elektrina ihrisko 0,00 0,00 0,00 1 000,00 1 000,00 1 000,00 1 000,00 1 000,00 7 632001 41 Energie-býv.kino 9 600,37 4 664,98 8 000,00 8 000,00 0,00 0,00 0,00 0,00 7 632002 41 Vo…",
-    "…,00 26 500,00 20 000,00 0,00 0,00 19 716 46 1 Prípravná a projektová dokumentácia 0,00 14 999,85 0,00 0,00 0,00 0,00 0,00 0,00 19 717001 41 Oplotenie areálu ZŠ 0,00 0,00 0,00 7 000,00 7 000,00 0,00 0,00 0,00 21 637015 41 Poistné 1 637,68 1 618,70 1 700,00 1 700,00 1 900,00 2 000,00 2 000,00 2 000,00 *6 Nehnu…",
-    "…ostí sú upravené vo VZN č.9/2024 o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady. 1.3. Daň za užívanie verejného priestranstva 1 000,- € Predmetom dane za užívanie verejného priestranstva je v zmysle zákona č.582/2004 Z. z. o miestnych daniach a poplatku za komunálne odpady a drobné st…",
-    "…om poplatku za komunálne odpady a drobné stavebné odpady. 1.3. Daň za užívanie verejného priestranstva 1 000,- € Predmetom dane za užívanie verejného priestranstva je v zmysle zákona č.582/2004 Z. z. o miestnych daniach a poplatku za komunálne odpady a drobné stavebné odpady v znení neskorších predpisov, zákona č. 563/200…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Mlynky",
-   "statut": "OBEC",
-   "okres": "Spišská Nová Ves",
-   "kraj": "Košický kraj",
-   "kod": "543357",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Mlynky",
-   "nejednoznacny_nazov": false,
-   "title": "Verejná vyhláška - vyhlásenie karantény Krasoň jaseňový",
-   "url": "https://cuet.slovensko.sk/en/dokument/182e6876-b7ad-44f2-b730-dd3eaa2ad547",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/3b4f15f5-5d0e-4b64-9eb9-8cd55e15e4a5"
-   ],
-   "zverejnene": "2026-12-18",
-   "spis": "",
-   "temy": [],
-   "typ": [
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [
-    "Buglo"
-   ],
-   "sumy_eur": [],
-   "ukazky": []
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Spišské Bystré",
-   "statut": "OBEC",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "523852",
-   "institucia_cuet": "Obec Spišské Bystré",
-   "nejednoznacny_nazov": false,
-   "title": "VZN č. 4/2026 o nakladaní s komunálnymi odpadmi a drobnými stavebnými odpadmi",
-   "url": "https://cuet.slovensko.sk/en/dokument/850311ee-1dad-4c8b-8bab-06919b9eb5eb",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/c1b9779b-e3d0-4f46-aa7e-043d15bcc762"
-   ],
-   "zverejnene": "2026-12-18",
-   "spis": "013",
-   "temy": [
-    "Park / oddych"
-   ],
-   "typ": [
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…oz priamo zo stanovišťa zbernej nádoby, avšak zberná nádoba nesmie zasahovať do cesty, 6 4.5.5 zberné nádoby ponechať na chodníkoch a iných verejných priestranstvách len na dobu nevyhnutne potrebnú pre vyprázdňovanie, ak tieto miesta nie sú určené ako stanovište zberných nádob, 4.5.6 po odvoze odpadu vrátiť zbernú nádobu be…",
-    "…ých nádob schválený obcou a zodpovedajúci systému zberu, ktorý vymedzuje toto nariadenie. 5.9 Komunálny odpad vznikajúci pri pohybe osôb na verejných priestranstvách je ukladaný do malých smetných nádob umiestnených na verejnom priestranstve. Článok 6 Triedený zber komunálnych odpadov z obalov a odpadov z neobalových výrobk…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Pavlovce Nad Uhom",
-   "statut": "OBEC",
-   "okres": "Michalovce",
-   "kraj": "Košický kraj",
-   "kod": "522872",
-   "institucia_cuet": "Obec Pavlovce nad Uhom - Zverejňovanie na CUET",
-   "nejednoznacny_nazov": false,
-   "title": "VZN č. 2/2026 ktorým sa vyhlasuje Záväzná časť Územného plánu Pavlovce nad Uhom",
-   "url": "https://cuet.slovensko.sk/en/dokument/6158cf8e-2267-45d0-bb3f-3917013844c3",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/be5c7808-dbbc-4755-8178-5a4f89d6c12b"
-   ],
-   "zverejnene": "2026-12-18",
-   "spis": "",
-   "temy": [
-    "Oplotenie"
-   ],
-   "typ": [
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…ie týchto podmienok: o koeficient zastavania pozemku do 0,3 0,4 definovaný ako zastavaná plocha len budovami o stavebná čiara min. 5 3 m od oplotenia na verejnej komunikácii, Upozornenie: Výstavba RD v záplavovom území sa zakazuje. Výnimkou je skupina RD v osade Kukov severne vedľa Kapovnianskeho kanála . Tu…",
-    "…anie týchto podmienok: o koeficient zastavania pozemku do 0,4 definovaný jako zastavaná plocha len budovami, o stavebná čiara min. 5 3 m od oplotenia na verejnej komunikácii, 4 - PLOCHY OBČIANSKEHO VYBAVENIA - KOMERČNÉ / SÚKROMNÉ (K) b/ o b m e d z u j ú c e: − dodržanie týchto podmienok: o koeficient zastav…"
+    "…O<>Bk•'!U ~ '\"i ,------ l:;. VJAZD NA PARCELU P;OZOG1!fV\\~.t SFB\"Nfm PlOCHA ZO Z6AALOVEJ Ol.AlBY CESTACHOONl'J( 0 (/) o POZNÁMKY: :< ' \"'y' PlOT 1)t04 za!atlm llýs:avb)l <Wer!f ~olchU v!•tk'/ch e>óorujucich lnžirie1skych si•ti (/) ~ • .fi < u• So 05 Oaždovä U,Jiŕz~n6 ~f'poj'<a l -<lcd;tar ochremé páorna…",
+    "…ením na stavbu: \"Bytový dom Zápotockého lA, Prešov\", ktorá spočíva v zmene stavebného objektu SO 02 Parkoviská a spevnené plochy, doplnením prístrešku nad šiestimi vonkajšími parkovacími miestami. Prístrešok bude mať maximálne pôdorysné rozmery približne 16,55 x 4,97 ma maximálnu výšku nosnej konštrukcie prib…",
+    "…nej konštrukcie približne 2,56 m. Je navrhnutý ako otvorená oceľová konštrukcia s pultovou strechou zastrešujúca parkovacie miesta. Strecha prístrešku je navrhnutá ako ľahká strešná konštrukcia tvorená systémom fotovoltických panelov, uložených na oceľovej podkonštrukcii. Fotovoltické panely zároveň budú plni…"
    ]
   }
  ]
