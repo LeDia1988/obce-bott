@@ -1,0 +1,34 @@
+[
+ {
+  "who": "Obec Brehov (Ladislav Lukáč, starosta)",
+  "task": "Zavolať starostovi, zistiť rozsah ihriska pri MŠ zo žiadosti MPSVR a ponúknuť návrh zostavy s technickými listami.",
+  "deal": "KE-Z-187: OZ 9. 12. 2026 – obec podala žiadosť Ihrisko pre každé dieťa na ihrisko pri MŠ (max. 50 000 €), zápisnica OZ.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Tisinec (starosta)",
+  "task": "Napísať alebo zavolať starostovi a ponúknuť návrh a cenu detského ihriska v areáli futbalového ihriska pre prípad schválenia IPKD 2027.",
+  "deal": "PO-Z-143: OZ 14. 12. 2026 – podaná žiadosť Ihrisko pre každé dieťa 2027 (max. 50 000 €, spoluúčasť 10 %), čaká na vyhodnotenie.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Čierna (Mgr. Peter Lukášek, starosta)",
+  "task": "Zavolať starostovi, zistiť počet lavičiek a potrebu na zastávke a poslať ponuku do 3 408 €.",
+  "deal": "KE-Z-188: dotácia MIRRI 3 408,50 € na osadenie lavičiek a opravu autobusovej zastávky, zmluva 12. 11. 2026, použitie do 31. 12. 2027.",
+  "typ": "Zavolať",
+  "term": "2026-12-22",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Leles (starosta)",
+  "task": "Overiť, či ihrisko pri MŠ (~90 000 €) je projekt z dotácie IPKD 2026 a či už má dodávateľa.",
+  "deal": "KE-Z-069: IPKD 2026 schválená, ZoD nenájdená; PHSR z 27. 10. 2026 uvádza ihrisko MŠ za ~90 000 €.",
+  "typ": "Zavolať",
+  "term": "2026-12-21",
+  "druh": "preverit"
+ }
+]

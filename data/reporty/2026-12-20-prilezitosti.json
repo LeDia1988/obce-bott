@@ -1,0 +1,196 @@
+{
+ "datum": "2026-12-20",
+ "hlavny_bod": "Brehov (Trebišov) a Tisinec (Stropkov) podali žiadosti MPSVR Ihrisko pre každé dieťa a čakajú na vyhodnotenie. V pondelok 21. 12. zavolať obom starostom a ponúknuť návrh ihriska.",
+ "vysledok": "Výsledok: 4 nové zámery, 0 nových otvorených zákaziek, 0 podstatných zmien, 0 nových príležitostí A.",
+ "polozky": [
+  {
+   "id": "KE-Z-187",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Brehov – žiadosť IPKD na ihrisko pri MŠ",
+   "obec": "Brehov",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "žiadosť MPSVR, max. 50 000 €, výška neuvedená",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Ladislav Lukáč, starosta; obecbrehov@trenet.sk, +421 56 679 52 39",
+   "text": "OZ zasadalo 9. 12. 2026. Starosta v bode Rôzne informoval, že obec podala žiadosť na MPSVR na detské ihrisko pri materskej škole. Výsledok zatiaľ nie je známy. Starosta je nový od 15. 11. 2026.",
+   "odporucanie": "Zavolať starostovi a zistiť rozsah ihriska. Ponúknuť návrh zostavy a technické listy.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica OZ 9. 12. 2026, bod Rôzne",
+     "url": "https://obecbrehov.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-f6xibp.pdf"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-143",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Tisinec – žiadosť IPKD 2027 pri futbalovom ihrisku",
+   "obec": "Tisinec",
+   "okres": "Stropkov",
+   "kraj": "PO",
+   "suma": "dotácia max. 50 000 €, spoluúčasť min. 10 %",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "starosta; starosta@tisinec.sk",
+   "text": "OZ zasadalo 14. 12. 2026. Starosta informoval o podaní žiadosti Ihrisko pre každé dieťa 2027. Obec chce detské ihrisko v areáli futbalového ihriska. Čaká na vyhodnotenie. Overené len z úryvku zápisnice.",
+   "odporucanie": "Napísať alebo zavolať starostovi. Ponúknuť návrh a cenu ihriska pre prípad schválenia.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica OZ 14. 12. 2026",
+     "url": "https://tisinec.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-14.12.2026-iz35bi.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-189",
+   "sekcia": "zastupitelstva",
+   "priorita": "C",
+   "nazov": "Oreské – areál bývalej MŠ ako miesto pre ihrisko",
+   "obec": "Oreské",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "nezistené",
+   "lehota": "2027-01-31",
+   "istota": "nízka",
+   "kontakt": "starostka; oreskeocu@gmail.com, +421 56 688 60 61",
+   "text": "OZ 8. 12. 2026 schválilo rozpočet 2027 bez položky na ihrisko. V bode 19 uložilo starostke preveriť pozemky v areáli bývalej MŠ a osloviť SPF do 31. 1. 2027. Areál je možné miesto pre multifunkčné a detské ihrisko. Výstavba zatiaľ schválená nie je.",
+   "odporucanie": "Po OZ vo februári 2027 zavolať na obec, či sa pozemky vyriešili.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica OZ 8. 12. 2026, body 7 a 19",
+     "url": "https://obecoreske.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-oz-zo-dna-08.12.2026-ifq10c.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-188",
+   "sekcia": "zamery",
+   "priorita": "B",
+   "nazov": "Čierna – lavičky a oprava zastávky",
+   "obec": "Čierna",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "3 408,50 € dotácia MIRRI",
+   "lehota": "2027-12-31",
+   "istota": "vysoká",
+   "kontakt": "Mgr. Peter Lukášek, starosta; starosta@cierna.eu, +421 56 635 01 07",
+   "text": "Obec má zmluvu s MIRRI na projekt Osadenie lavičiek a oprava autobusovej zastávky. Zmluva je podpísaná 12. 11. 2026. Dotácia je 3 408,50 €. Použiť ju treba do 31. 12. 2027. Dodávateľ nie je známy.",
+   "odporucanie": "Zavolať starostovi a zistiť počet lavičiek. Poslať ponuku do výšky dotácie.",
+   "zdroje": [
+    {
+     "nazov": "Zmluvy obce Čierna – dotácia MIRRI",
+     "url": "https://cierna.eu/dokumenty/povinne-zverejnovanie/zmluvy/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-069",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Leles – IPKD 2026 bez známeho dodávateľa",
+   "obec": "Leles",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "IPKD 2026; ihrisko MŠ ~90 000 € (PHSR)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Obec má schválenú dotáciu IPKD 2026. Upravený PHSR z 27. 10. 2026 uvádza ihrisko MŠ za približne 90 000 €. Zmluva o dielo sa v CRZ exporte nenašla.",
+   "odporucanie": "Zavolať starostovi, či ide o ten istý projekt a či je zadaný. Ak nie, ponúknuť inkluzívnu zostavu.",
+   "zdroje": [
+    {
+     "nazov": "PHSR Leles 2024–2028 (upravený, 27. 10. 2026)",
+     "url": "https://www.obecleles.sk/files/2026-10-27-234936-PHSR_Leles_2024_2028_upravena_titulna_strana.pdf"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-136",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Belá nad Cirochou – MF ihrisko 50 000 € z MF SR",
+   "obec": "Belá nad Cirochou",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "50 000 € dotácia MF SR",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "info@belanadcirochou.sk, +421 57 768 31 26",
+   "text": "Zmluva o dotácii s MF SR je z 9. 12. 2026. Prieskum trhu ani zmluva o dielo zatiaľ nie sú zverejnené.",
+   "odporucanie": "Overiť na obci, kedy vyhlásia prieskum trhu, a pripraviť ponuku.",
+   "zdroje": [
+    {
+     "nazov": "Zmluvy obce Belá nad Cirochou",
+     "url": "https://www.belanadcirochou.sk/zverejnovanie/zmluvy"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-033",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Ždaňa – športovo-rekreačný areál ZŠ",
+   "obec": "Ždaňa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "200 910 € v návrhu rozpočtu 2027",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Návrh rozpočtu 2027 z 27. 11. 2026 má 200 910 € na modernizáciu športovo-rekreačného areálu ZŠ. Schválenie rozpočtu a termín VO nie sú overené.",
+   "odporucanie": "Zavolať starostovi, či je rozpočet schválený a kedy bude VO.",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu Ždaňa 2027–2029 (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/edebb411-c427-44e5-8961-39dd91bfeb76"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-090",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Bánovce n. O. – zákazka MF ihrisko v ÚVO",
+   "obec": "Bánovce nad Ondavou",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "nezistené",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Zákazka Multifunkčné ihrisko je v ÚVO od 28. 10. 2026. Lehota a hodnota stále nie sú overené.",
+   "odporucanie": "Otvoriť zákazku 553509 v ÚVO a zistiť lehotu. Ak beží, ponuku podať len cez oficiálny kanál.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO zákazka 553509",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/553509"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-124",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Sobrance – Prírodovisko, park pre deti",
+   "obec": "Sobrance",
+   "okres": "Sobrance",
+   "kraj": "KE",
+   "suma": "nezistené",
+   "lehota": "",
+   "istota": "nízka",
+   "kontakt": "",
+   "text": "Zákazka Prírodovisko – ekologický park pre deti je v ÚVO od 9. 11. 2026. Lehota, hodnota a výsledok nie sú overené.",
+   "odporucanie": "Otvoriť zákazku v ÚVO a zistiť stav. Ak beží, ponuku podať len cez oficiálny kanál.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO zákazka 566364",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/566364"
+    }
+   ]
+  }
+ ]
+}
