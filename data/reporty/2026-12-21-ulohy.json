@@ -1,0 +1,18 @@
+[
+ {
+  "who": "Obec Poša (Ing. Peter Matta, starosta)",
+  "task": "Zavolať starostovi, zistiť ktoré pozemky a koľko metrov plotu treba a poslať cenovú ponuku oplotenia.",
+  "deal": "PO-Z-144: regionálny príspevok MIRRI 23 662,48 € na oplotenie pozemkov obce, zmluva 2794/2026 účinná 16. 12. 2026, dodávateľ nezistený (web obce).",
+  "typ": "Zavolať",
+  "term": "2026-12-22",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Cabov (Viliam Popaďák, starosta)",
+  "task": "Po OZ 23. 12. zavolať starostovi, zistiť výsledok k dotácii MIRRI na zastávku a ponúknuť prístrešok zastávky.",
+  "deal": "PO-Z-093: modernizácia autobusovej zastávky (MIRRI Milión pre malé obce) presunutá na OZ 23. 12. 2026, bod 10 (pozvánka OZ).",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "uloha"
+ }
+]
