@@ -75,7 +75,7 @@
  },
  "513857": {
   "base": "https://www.budahaza.eu/",
-  "discovered": "2026-12-14",
+  "discovered": "2026-12-21",
   "pages": [
    "https://www.budahaza.eu/samosprava/",
    "https://www.budahaza.eu/novinky/",
@@ -206,22 +206,22 @@
  },
  "518590": {
   "base": "https://www.obeclubotice.sk/",
-  "discovered": "2026-12-14",
+  "discovered": "2026-12-21",
   "pages": [
    "https://www.obeclubotice.sk/zverejnovanie/1684/uradna-tabula",
    "https://www.obeclubotice.sk/novinky/17231/zasadnutia-obecneho-zastupitelstva",
+   "https://www.obeclubotice.sk/novinka/146369/ustanovujuce-zasadnutie-obecneho-zastupitelstva-v-luboticiach-16-novembra-2026",
+   "https://www.obeclubotice.sk/novinka/146083/10-zasadnutie-ocz-dna-14122026",
    "https://www.obeclubotice.sk/novinka/143947/ustanovujuce-zasadnutie-obecneho-zastupitelstva",
    "https://www.obeclubotice.sk/novinka/142296/9-zasadnutie-ocz-dna-19102026",
    "https://www.obeclubotice.sk/novinka/141628/pozvanka-medzigeneracne-dialogy-5",
+   "https://www.obeclubotice.sk/novinka/146353/z-rokovania-obecneho-zastupitelstva-14-decembra-2026",
    "https://www.obeclubotice.sk/novinka/142969/zapisnica-miestnej-volebnej-komisie-v-luboticiach-o-vysledku-volieb-samospravy-obce-z-24102026",
    "https://www.obeclubotice.sk/29733/projekty-v-obci",
    "https://www.obeclubotice.sk/16379/investicie",
+   "https://www.obeclubotice.sk/novinka/146333/informacia-o-pripravovanych-zmenach-v-zakone-o-socialnych-sluzbach-od-1-1-2027",
    "https://www.obeclubotice.sk/novinky/16339/aktuality",
    "https://www.obeclubotice.sk/novinka/144902/oznam-v-pripade-snezenia",
-   "https://www.obeclubotice.sk/novinka/144592/oznam-kniznica",
-   "https://www.obeclubotice.sk/novinka/144539/e-faktura-od-1-januara-2027",
-   "https://www.obeclubotice.sk/novinka/143335/slovenska-posta-oznamenie-trvalej-zmeny-hodin-pre-verejnost-od-1112026",
-   "https://www.obeclubotice.sk/novinka/142317/elektronicka-fakturacia-zakladne-informacie",
    "https://www.obeclubotice.sk/"
   ],
   "status": "ok"
@@ -1976,9 +1976,10 @@
  },
  "520004": {
   "base": "https://www.humenne.sk/",
-  "discovered": "2026-12-14",
+  "discovered": "2026-12-21",
   "pages": [
    "https://www.humenne.sk/forward.php?adr=aHR0cHM6Ly9lZ292Lmh1bWVubmUuc2svZGVmYXVsdC5hc3B4P05hdmlnYXRpb25TdGF0ZT02MTA6MDo=&page=s03&go1=7&go2=1369",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/ZAKON-ROKA-rozpocet-mesta-2027-2029-SCHVALENY/",
    "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/Komisie-MsZ/Register-dotacii-schvalenych-komisiami-MsZ/",
    "https://www.humenne.sk/Samosprava-mesta/Projekty-financovane-EU-a-dotacie/Infrastruktura-pre-pohybove-a-volnocasove-aktivity-v-Humennom/",
    "https://www.humenne.sk/Samosprava-mesta/Mestske-zastupitelstvo/",
@@ -1986,12 +1987,11 @@
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Zasadnutie-MsZ-v-Humennom-15-12-2026/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/",
    "https://www.humenne.sk/Podnikatel/Zamer-mesta-Humenne/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/NEFUNKCNA-SVETELNA-SIGNALIZACIA-pri-kostole-Vsetkych-svatych-od-15-12/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/OZNAM-Vianoce/",
+   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/PRERUSENIE-poskytovania-stravy-december-26-januar-27/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/POSTA-1-uz-vyuziva-aj-BEZBARIEROVY-VSTUP/",
    "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Mikulas-v-troch-materskych-skolach/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Vysledky-hospodarenia-mesta-k-30-11-2026/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Skuska-siren-11-12/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/Prerusenie-distribucie-elektriny-Namestie-slobody-11-12/",
-   "https://www.humenne.sk/Aktuality-a-oznamy/Samosprava/HUMENSKE-VIANOCNE-TRHY-2026-Jedlicka-svieti-punc-vyzbieral-511-55-eur/",
    "https://www.humenne.sk/"
   ],
   "status": "ok"
@@ -20482,11 +20482,13 @@
  },
  "VUC-PSK": {
   "base": "https://psk.sk/",
-  "discovered": "2026-12-14",
+  "discovered": "2026-12-21",
   "pages": [
-   "https://psk.sk/presovsky-samospravny-kraj-ma-schvaleny-rozpocet-na-rok-2027-hospodarit-bude-s-takmer-376-milionmi-eur/",
    "https://psk.sk/domov/samosprava/",
    "https://psk.sk/domov/aktuality",
+   "https://psk.sk/psk-ocenil-sesticu-osobnosti-ktore-zviditelnili-region-doma-i-v-zahranici/",
+   "https://psk.sk/psk-sa-dohodol-s-obcou-kolackov-na-najvhodnejsom-pozemku-pre-presun-ohrozenej-osady/",
+   "https://psk.sk/ovs-prenajom-ovocny-sad-orkucany-psk-15122026/",
    "https://psk.sk/"
   ],
   "status": "ok"
