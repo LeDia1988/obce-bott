@@ -1,8 +1,163 @@
 {
- "datum": "2026-12-21",
+ "datum": "2026-12-22",
  "obstaravania": [],
- "prepojenia": [],
+ "prepojenia": [
+  {
+   "datum": "21. December 2026",
+   "dodavatel": "Mgr. Peter Boháč, PhD.",
+   "firma": "Ing. arch. Ivan Boháč",
+   "nazov": "Zmluva o moderovaní podcastu a udelení licencie 20261222",
+   "obec": "",
+   "objednavatel": "Slovenská akadémia vied",
+   "okres": "",
+   "relevantne": false,
+   "suma": "5 250,00 €",
+   "typ": "projektant",
+   "url": "https://www.crz.gov.sk/zmluva/13258486/"
+  }
+ ],
  "prvy_beh": false,
- "vyzvy": [],
- "zmluvy": []
+ "vyzvy": [
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Cestovný ruch v Programovom vyhlásení vlády SR 2023 – 2027",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/cestovny-ruch-v-programovom-vyhlaseni-vlady-sr-2023-2027",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Poskytovanie dotácie pre organizácie cestovného ruchu keyboard_arrow_down",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/poskytovanie-dotacie-pre-organizacie-cestovneho-ruchu",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Zoznam žiadateľov o dotáciu 2026",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/zoznam-ziadatelov-o-dotaciu-2026",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Zoznam žiadateľov o dotáciu 2025",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/zoznam-ziadatelov-o-dotaciu-2025-2",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Výzvy keyboard_arrow_down",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/vyzvy",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Výzvy pre organizácie cestovného ruchu 2027",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/vyzvy-pre-organizacie-cestovneho-ruchu-2027",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Výzvy pre organizácie cestovného ruchu 2026",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/vyzvy-pre-organizacie-v-cestovnom-ruchu-2026",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Výzvy na poskytnutie príspevku – Odboru podpory CR",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/vyzvy-na-poskytnutie-prispevku-odboru-podpory-cr",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Príspevok za zásluhy v oblasti športu",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/prispevok-za-zasluhy-v-oblasti-sportu",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Príspevok uznanému športu",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/prispevok-uznanemu-sportu-2027",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Príspevok uznanému športu",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/prispevok-uznanemu-sportu-1",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Príspevok na národný športový projekt",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/prispevok-na-narodny-sportovy-projekt-1",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Príspevok uznanému športu",
+   "temy": [],
+   "url": "https://mincrs.sk/index.php/prispevok-uznanemu-sportu",
+   "zdroj": "Ministerstvo cestovného ruchu a športu",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "ministerstvo",
+   "nazov": "Výzva na predloženie návrhov na kandidátov na členov správnych rád verejných vysokých škôl (Žilinská univerzita v Žiline, Akadémia umení v Banskej Bystrici)",
+   "temy": [],
+   "url": "https://www.minedu.sk/vyzva-na-predlozenie-navrhov-na-kandidatov-na-clenov-spravnych-rad-verejnych-vysokych-skol-zilinska-univerzita-v-ziline-akademia-umeni-v-banskej-bystrici/",
+   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "kraj",
+   "nazov": "21. 12. 2026 – Sociálne Kraj rozdelil 84-tisíc eur na prevenciu závislostí, krízovú pomoc pre mladých aj podporu rodín",
+   "temy": [],
+   "url": "https://psk.sk/kraj-rozdelil-84-tisic-eur-na-prevenciu-zavislosti-krizovu-pomoc-pre-mladych-aj-podporu-rodin/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "kraj",
+   "nazov": "21. 12. 2026 – Región Prešovský kraj spája partnerov pre sociálne inovácie a podporu mladých ľudí",
+   "temy": [],
+   "url": "https://psk.sk/presovsky-kraj-spaja-partnerov-pre-socialne-inovacie-a-podporu-mladych-ludi/",
+   "zdroj": "Prešovský samosprávny kraj",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": [
+  {
+   "datum": "21. December 2026",
+   "dodavatel": "Jastreb s. r. o.",
+   "nazov": "Zmluva o dielo s názvom \"Oddychový park obce Šarišské Jastrabie\" Zmluva o dielo",
+   "obec": "Šarišské Jastrabie",
+   "objednavatel": "Obec Šarišské Jastrabie",
+   "okres": "Stará Ľubovňa",
+   "projekcia": false,
+   "suma": "53 005,13 €",
+   "url": "https://www.crz.gov.sk/zmluva/13263190/"
+  }
+ ]
 }
