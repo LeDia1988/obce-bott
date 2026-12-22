@@ -1,0 +1,91 @@
+{
+ "datum": "2026-12-22",
+ "hlavny_bod": "Dnes bez nových príležitostí.",
+ "vysledok": "Výsledok: 0 nových zámerov, 0 nových otvorených zákaziek, 0 podstatných zmien, 0 nových príležitostí A.",
+ "polozky": [
+  {
+   "id": "PO-Z-136",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Belá nad Cirochou – multifunkčné ihrisko MF SR",
+   "obec": "Belá nad Cirochou",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "50 000 € dotácia MF SR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "obecný úrad, info@belanadcirochou.sk, +421 57 768 31 26",
+   "text": "Obec má zmluvu o dotácii č. 2026/2635 z 9. 12. 2026. Dotácia je 50 000 €. Zmluva o dielo na webe obce zatiaľ nie je.",
+   "odporucanie": "Zavolať na obecný úrad a opýtať sa, kedy obec vyhlási prieskum trhu. Ponúknuť návrh ihriska do výšky dotácie.",
+   "zdroje": [
+    {
+     "nazov": "Web obce – zmluvy",
+     "url": "https://www.belanadcirochou.sk/zverejnovanie/zmluvy"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-033",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Ždaňa – športovo-rekreačný areál ZŠ",
+   "obec": "Ždaňa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "200 910 € v návrhu rozpočtu 2027",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Návrh rozpočtu 2027 má 200 910 € na modernizáciu areálu ZŠ. Ide o peniaze z EÚ, štátu a rezervného fondu. Schválenie rozpočtu a termín VO nie sú známe.",
+   "odporucanie": "Zavolať starostovi a overiť, či OZ rozpočet schválilo a kedy bude verejné obstarávanie.",
+   "zdroje": [
+    {
+     "nazov": "Návrh rozpočtu 2027–2029 (CUET)",
+     "url": "https://cuet.slovensko.sk/en/dokument/edebb411-c427-44e5-8961-39dd91bfeb76"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-124",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Sobrance – Prírodovisko, park pre deti",
+   "obec": "Sobrance",
+   "okres": "Sobrance",
+   "kraj": "KE",
+   "suma": "nezistené",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Mesto zverejnilo zákazku v ÚVO 9. 11. 2026. Lehota, hodnota ani výsledok zatiaľ nie sú overené.",
+   "odporucanie": "Otvoriť zákazku v ÚVO a zistiť lehotu a hodnotu. Ak beží, pripraviť ponuku cez oficiálny systém.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO 566364",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/566364"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-069",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Leles – Ihrisko pre každé dieťa 2026",
+   "obec": "Leles",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "50 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Obec má schválenú dotáciu MPSVR 50 000 €. PHSR z 27. 10. 2026 spomína ihrisko pri MŠ za približne 90 000 €. Či ide o ten istý projekt, nie je overené.",
+   "odporucanie": "Zavolať starostovi a overiť, či ihrisko pri MŠ už má dodávateľa. Ak nie, ponúknuť návrh.",
+   "zdroje": [
+    {
+     "nazov": "PHSR Leles 2024–2028",
+     "url": "https://www.obecleles.sk/files/2026-10-27-234936-PHSR_Leles_2024_2028_upravena_titulna_strana.pdf"
+    }
+   ]
+  }
+ ]
+}
