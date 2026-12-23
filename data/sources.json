@@ -395,7 +395,7 @@
  },
  "519081": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "519090": {
   "pages": [],
@@ -759,7 +759,7 @@
  },
  "519308": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "519316": {
   "base": "https://www.kalniste.sk/",
@@ -869,8 +869,17 @@
   "status": "ok"
  },
  "519367": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://www.obeckomarov.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://www.obeckomarov.sk/?page=projekty",
+   "https://www.obeckomarov.sk/?page=aktualita&id=66",
+   "https://www.obeckomarov.sk/?page=dokumenty",
+   "https://www.obeckomarov.sk/?page=aktuality",
+   "https://www.obeckomarov.sk/?page=oznamovanie-protispolocenskej-cinnosti",
+   "https://www.obeckomarov.sk/"
+  ],
+  "status": "ok"
  },
  "519375": {
   "base": "https://www.koprivnica.sk/",
@@ -1103,7 +1112,7 @@
  },
  "519529": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "519537": {
   "base": "https://www.oculucka.sk/",
@@ -1660,8 +1669,20 @@
   "status": "ok"
  },
  "519855": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://www.obecsasova.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://www.obecsasova.sk/uznesenia.php",
+   "https://www.obecsasova.sk/faktury-zoznam.php",
+   "https://www.obecsasova.sk/zapisnice.php",
+   "https://www.obecsasova.sk/schvalene_dokumenty.php",
+   "https://www.obecsasova.sk/zmluvy.php",
+   "https://www.obecsasova.sk/faktury2022.php",
+   "https://www.obecsasova.sk/faktury2021.php",
+   "https://www.obecsasova.sk/objednavky.php",
+   "https://www.obecsasova.sk/"
+  ],
+  "status": "ok"
  },
  "519863": {
   "base": "https://obecsiba.sk/",
@@ -2095,7 +2116,7 @@
  },
  "520110": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "520128": {
   "base": "https://www.certizne.eu/",
@@ -2643,8 +2664,12 @@
   "status": "ok"
  },
  "520454": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://www.obeclubisa.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://www.obeclubisa.sk/"
+  ],
+  "status": "ok"
  },
  "520462": {
   "pages": [],
@@ -2747,7 +2772,7 @@
  },
  "520527": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "520535": {
   "base": "https://www.niznajablonka.sk/",
@@ -2939,11 +2964,11 @@
  },
  "520667": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "520675": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "520683": {
   "base": "https://www.pticie.sk/",
@@ -3052,8 +3077,12 @@
   "status": "ok"
  },
  "520748": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://ruskavolova.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://ruskavolova.sk/"
+  ],
+  "status": "ok"
  },
  "520764": {
   "pages": [],
@@ -3198,7 +3227,7 @@
  },
  "520896": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "520900": {
   "base": "https://www.turcovce.dcom.sk/",
@@ -3329,7 +3358,7 @@
  },
  "520985": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "520993": {
   "base": "https://www.volica.sk/",
@@ -3549,7 +3578,7 @@
  },
  "521108": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "521116": {
   "base": "https://www.obeczubne.sk/",
@@ -5277,7 +5306,7 @@
  },
  "522104": {
   "base": "https://trsteneprihornade.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -5285,14 +5314,14 @@
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/",
    "https://trsteneprihornade.sk/",
-   "https://trsteneprihornade.sk/dokument/pozvanka-na-zasadnutie-oz-16-12-2026/",
    "https://trsteneprihornade.sk/samosprava/obecne-zastupitelstvo/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/vzn/",
    "https://trsteneprihornade.sk/dokumenty/financie/rozpocty/",
    "https://trsteneprihornade.sk/samosprava/pravne-predpisy-obce/zasady-odmenovania-poslancov-obecneho-zastupitelstva/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
-   "https://trsteneprihornade.sk/mobilny-rozhlas/?message=6b1bb8a388736f41d609472d"
+   "https://trsteneprihornade.sk/mobilny-rozhlas/?message=6b1bb8a388736f41d609472d",
+   "https://trsteneprihornade.sk/mobilny-rozhlas/?message=6b0405c09b1379e1bf20edf4"
   ],
   "status": "ok"
  },
@@ -5780,8 +5809,18 @@
   "status": "ok"
  },
  "522376": {
-  "pages": [],
-  "status": "web nedostupný: ConnectTimeout"
+  "base": "https://www.budkovce.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://www.budkovce.sk/s_oz.php",
+   "https://www.budkovce.sk/u_r.php",
+   "https://www.budkovce.sk/u_zf.php",
+   "https://www.budkovce.sk/s_zoz.php",
+   "https://www.budkovce.sk/u_vs.php",
+   "https://www.budkovce.sk/u_z.php",
+   "https://www.budkovce.sk/"
+  ],
+  "status": "ok"
  },
  "522384": {
   "base": "https://bunkovce.sk/",
@@ -5907,7 +5946,7 @@
  },
  "522457": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "522465": {
   "base": "https://www.hnojne.sk/",
@@ -5933,7 +5972,7 @@
  },
  "522473": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "522481": {
   "base": "https://www.obechorovce.sk/",
@@ -6218,7 +6257,7 @@
  },
  "522627": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "522635": {
   "base": "https://www.zemplinskekopcany.sk/",
@@ -6572,7 +6611,7 @@
  },
  "522813": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "522821": {
   "base": "https://www.niznenemecke.sk/",
@@ -6692,7 +6731,7 @@
  },
  "522881": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "522899": {
   "base": "http://www.petrovcehuta.sk/verify?redirect=/",
@@ -7178,7 +7217,7 @@
  },
  "523178": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "523186": {
   "base": "https://www.trhoviste.sk/",
@@ -7516,7 +7555,7 @@
  },
  "523364": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "523372": {
   "base": "https://www.zbince.sk/",
@@ -7978,44 +8017,44 @@
  },
  "523631": {
   "base": "https://www.liptovskateplicka.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/uznesenia-oz-zo-dna-09122026-1450.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/verejna-vyhlaska-rozhodnutie-o-odsuhlaseni-stavebneho-zameru-rodinny-dom-parc-kn-c-c-133134135136137145-v-ku-l-teplicka-1453.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/zverejnenie-zameru-predaja-majetku-z-dovodu-hodneho-osobitneho-zretela-1452.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznam-o-vyberovom-konani-na-obsadenie-pozicie-clen-moaps-v-obci-liptovska-teplicka-1455.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-maria-bernardeta-repkova-1454.html",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-simona-vdovjakova-1451.html",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznam-o-vyberovom-konani-na-obsadenie-pozicie-terenny-pracovnik-1447.html",
    "https://www.liptovskateplicka.sk/obec/projekty-eu-a-ine/virtualna-pozvanka-do-liptovskej-teplicky/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/uznesenia-a-zapisnice/",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/vzn-c-4-2026-o-poskytovani-socialnych-sluzieb-o-sposobe-a-vyske-uhrad-za-socialne-sluzby-1449.html",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/vzn-c-3-2026-ktorym-sa-meni-a-doplna-vzn-obce-liptovska-teplicka-c-4-2023-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady-v-zneni-vzn-c-5-2024-a-c-4-2025-1448.html",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/poslanci-oz-obvody/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/komisie-oz-a-ich-cinnost/",
+   "https://www.liptovskateplicka.sk/zivot-v-obci/aktuality/vianocne-obdobie-pozvanka-na-podujatia-2498sk.html",
    "https://www.liptovskateplicka.sk/obec/projekty-eu-a-ine/spracovanie-pripravnej-a-projektovej-dokumentacie-pre-stavbu-vystavba-12-bytovych-jednotiek-v-obci-liptovska-teplicka-1/",
    "https://www.liptovskateplicka.sk/obec/projekty-eu-a-ine/pripravuje-sa-projekt-v-ramci-vyzvy-programu-interreg-polsko-slovensko/",
-   "https://www.liptovskateplicka.sk/obec/projekty-eu-a-ine/ihrisko-pre-kazde-dieta-detske-ihrisko/",
    "https://www.liptovskateplicka.sk/"
   ],
   "status": "ok"
  },
  "523658": {
   "base": "https://www.lucivna.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/rozhodnutie-o-stavebnom-zamere-zaustenie-v6731-do-es-poprad-ii-670.html",
-   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/oznamenie-o-zacati-kolaudacneho-konania-a-nariadenie-ustneho-pojednavania-668.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/zapisnica-z-referenda-2026-643.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/majetok-obce/",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/prevody-majetku-obce/",
-   "https://www.lucivna.sk/obec/projekty-1/cviciace-prvky-v-miestnom-parku-530sk.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/navrh-zaverecny-ucet-obce-lucivna-za-rok-2025-628.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/rocny-vykaz-o-komunalnom-odpade-z-obce-rok-2025-622.html",
+   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/prehlasenie-obce-621.html",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/casovy-harmonogram-zasadnuti-oz/",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/prehlad-ucasti-poslancov-oz-na-zasadnutiach-oz/",
    "https://www.lucivna.sk/samosprava/uznesenia-obecneho-zastupitelstva/",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/",
    "https://www.lucivna.sk/obec/organizacie/byvali-urbarialisti-obce-lucivna/pozvanky/",
+   "https://www.lucivna.sk/samosprava/rozpocet/",
    "https://www.lucivna.sk/"
   ],
   "status": "ok"
@@ -8056,15 +8095,13 @@
  },
  "523721": {
   "base": "https://www.mengusovce.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
-   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-zruseni-trvaleho-pobytu-4256.html",
-   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-milan-koky-4255.html",
-   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-michal-koky-4254.html",
+   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-andrea-conkova-4259.html",
+   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-milan-koky-4258.html",
+   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-milan-koky-4257.html",
    "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/",
-   "https://www.mengusovce.sk/udalosti-v-obci/aktuality/obecna-kniznica-nieco-pre-studentov-322sk.html",
    "https://www.mengusovce.sk/samosprava/uznesenia-1/",
-   "https://www.mengusovce.sk/udalosti-v-obci/aktuality/obec-mengusovce-ziskala-prispevok-na-rozvoj-cestovneho-ruchu-v-obci-258sk.html",
    "https://www.mengusovce.sk/obecny-urad/projekty-obce/zmluvy-o-poskytnuti-nfp-triedeny-zber-komunalnych-odpadov-v-obci-mengusovce/",
    "https://www.mengusovce.sk/zverejnovanie/zmluvy-faktury-objednavky/",
    "https://www.mengusovce.sk/zverejnovanie/archiv-zmluv-faktur-objednavok/zmluvy/",
@@ -8072,13 +8109,15 @@
    "https://www.mengusovce.sk/samosprava/zapisnice-oz-1/",
    "https://www.mengusovce.sk/samosprava/dokumenty/",
    "https://www.mengusovce.sk/samosprava/vseobecne-dokumenty/",
+   "https://www.mengusovce.sk/zverejnovanie/verejne-obstaravanie/profil-verejneho-obstaravatela/",
+   "https://www.mengusovce.sk/volby-referendum/volby-do-organov-samospravy-obci-24102026/",
    "https://www.mengusovce.sk/"
   ],
   "status": "ok"
  },
  "523739": {
   "base": "https://www.mlynceky.com/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://www.mlynceky.com/"
   ],
@@ -8309,22 +8348,22 @@
  },
  "523879": {
   "base": "https://www.spisskystiavnik.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/pozvanka-na-zasadnutie-oz-27690.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/programovy-rozpocet-obce-spissky-stiavnik-na-roky-2027-2029-navrh-27687.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/vyrub-drevin-oznamenie-o-zacati-konania-k-u-spissky-stiavnik-27689.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/vyrub-drevin-oznamenie-o-zacati-konania-k-u-spissky-stiavnik-27688.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/",
-   "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/zmena-casu-svatej-omse-v-piatok-13-novembra-2026-399sk.html",
+   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/vyberove-konanie-ucitelka-v-ms-27693.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/navrh-vzn-2-2027-27686.html",
-   "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/navrh-vzn-1-2027-27685.html",
-   "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/ustanovujuce-zasadnutie-obecneho-zastupitelstva-obce-spissky-stiavnik-402sk.html",
    "https://www.spisskystiavnik.sk/samosprava/uznesenia-oz/",
    "https://www.spisskystiavnik.sk/zverejnovanie/hospodarenie/rozpocet/",
    "https://www.spisskystiavnik.sk/zverejnovanie/zmluvy-faktury-objednavky-1/",
    "https://www.spisskystiavnik.sk/obec/projekty/",
    "https://www.spisskystiavnik.sk/samosprava/zapisnice-zo-zasadnuti-komisii/",
+   "https://www.spisskystiavnik.sk/samosprava/dokumenty-obce/",
+   "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/zberny-dvor-bude-23-12-2026-zatvoreny-409sk.html",
    "https://www.spisskystiavnik.sk/"
   ],
   "status": "ok"
@@ -9302,7 +9341,7 @@
  },
  "524441": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "524450": {
   "base": "https://www.hendrichovce.sk/",
@@ -9401,7 +9440,7 @@
  },
  "524514": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "524522": {
   "base": "https://www.chminianska.sk/",
@@ -9922,7 +9961,7 @@
  },
  "524808": {
   "base": "http://www.lucina.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "http://www.lucina.sk/?page_id=134",
    "http://www.lucina.sk/?page_id=265",
@@ -10045,7 +10084,7 @@
  },
  "524905": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "524913": {
   "base": "https://obecnemcovce.sk/",
@@ -10845,7 +10884,7 @@
  },
  "525341": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "525359": {
   "base": "http://www.uzovce.sk/verify?redirect=/",
@@ -12312,7 +12351,7 @@
  },
  "526436": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "526444": {
   "base": "https://obecdanisovce.eu/",
@@ -13758,8 +13797,12 @@
   "status": "ok"
  },
  "527211": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://cernina.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://cernina.sk/"
+  ],
+  "status": "ok"
  },
  "527220": {
   "base": "https://www.cigla.sk/",
@@ -14033,7 +14076,7 @@
  },
  "527424": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "527432": {
   "base": "https://krajnapolana.webnode.sk/",
@@ -16189,7 +16232,7 @@
  },
  "528692": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "528706": {
   "base": "https://www.obecrad.sk/",
@@ -16584,12 +16627,13 @@
  },
  "528901": {
   "base": "https://www.niznyhrabovec.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://www.niznyhrabovec.sk/zverejnovanie/uradna-tabula-1/",
    "https://www.niznyhrabovec.sk/zverejnovanie/uradna-tabula-1/verejna-vyhlaska-rozhodnutie-o-vyhlaseni-karanteny-z-dovodu-vyskytu-krasona-jasenoveho-12933.html",
    "https://www.niznyhrabovec.sk/obecny-urad/uznesenia-a-zapisnice/zapisnica-zo-zasadnutia-oz-zo-dna-03122026-12934.html",
    "https://www.niznyhrabovec.sk/obecny-urad/uznesenia-a-zapisnice/",
+   "https://www.niznyhrabovec.sk/obec-2/aktuality/pozvanka-na-vianocne-vystupenie-fss-potoki-768sk.html",
    "https://www.niznyhrabovec.sk/obecny-urad/uznesenia-a-zapisnice/uznesenia-zo-dna-03122026-12930.html",
    "https://www.niznyhrabovec.sk/obecny-urad/obecne-zastupitelstvo/",
    "https://www.niznyhrabovec.sk/zverejnovanie/zmluvy-faktury-objednavky/",
@@ -16597,7 +16641,6 @@
    "https://www.niznyhrabovec.sk/zverejnovanie/rozpocet/",
    "https://www.niznyhrabovec.sk/obec-2/projekty/",
    "https://www.niznyhrabovec.sk/obec-2/projekty-do-2022/",
-   "https://www.niznyhrabovec.sk/obec-2/aktuality/oznamenie-k-letakom-axxis-group-762sk.html",
    "https://www.niznyhrabovec.sk/obec-2/volby-a-referendum/volby-2026/volby-do-organov-samospravy-obci/",
    "https://www.niznyhrabovec.sk/zverejnovanie/verejne-obstaravanie/",
    "https://www.niznyhrabovec.sk/"
@@ -16606,7 +16649,7 @@
  },
  "528919": {
   "base": "https://www.niznyhrusov.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/pozvanka-na-28zasadnutie-oz-534.html",
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/uznesenia-z-21-zasadnutia-oz-498.html",
@@ -16614,9 +16657,9 @@
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/cerpanie-rozpoctu-obce-k-31122025-521.html",
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/schvaleny-rozpocet-obce-na-rok-2026-510.html",
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/",
+   "https://www.niznyhrusov.sk/aktualne/aktuality/pozvanka-na-zasadnutie-oz-3248sk.html",
    "https://www.niznyhrusov.sk/zverejnovanie/rozpocet/navrhy-zmien-rozpoctu-obce/",
-   "https://www.niznyhrusov.sk/aktualne/aktuality/hrusovsky-ples-1612027-3335sk.html",
-   "https://www.niznyhrusov.sk/aktualne/aktuality/vianocna-besiedka-3333sk.html",
+   "https://www.niznyhrusov.sk/aktualne/aktuality/vianocny-koncert-muziky-milana-rendosa-3338sk.html",
    "https://www.niznyhrusov.sk/zverejnovanie/zmluvy-faktury-objednavky-od-nov-2019/",
    "https://www.niznyhrusov.sk/zverejnovanie/faktury-zmluvy-objednavky-archiv-do-okt2019/",
    "https://www.niznyhrusov.sk/zverejnovanie/faktury-zmluvy-objednavky-archiv-do-okt2019/zmluvy/zmluvy-2019/",
@@ -16672,7 +16715,7 @@
  },
  "528943": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "528951": {
   "base": "https://www.pakostov.sk/",
@@ -16781,14 +16824,13 @@
  },
  "529001": {
   "base": "https://www.posa.sk/",
-  "discovered": "2026-12-16",
+  "discovered": "2026-12-23",
   "pages": [
    "https://www.posa.sk/zverejnovanie/uradna-tabula/pozvanky-na-ocz/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/uznesenia/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/zapisnice/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/verejna-vyhlaska-rozhodnutie-o-vyhlaseni-karanteny-z-dovodu-vyskytu-krasona-jasenoveho-198.html",
-   "https://www.posa.sk/zverejnovanie/uradna-tabula/navrh-planu-kontrolnej-cinnosti-hlavneho-kontrolora-na-i-polrok-2027-197.html",
    "https://www.posa.sk/samosprava/projekty/",
    "https://www.posa.sk/zverejnovanie/hospodarenie/rozpocet/",
    "https://www.posa.sk/zverejnovanie/zmluvy-faktury-objednavky/",
@@ -16797,6 +16839,7 @@
    "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/o-com-su-rozvojove-timy/",
    "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/nase-plany/plan-cinnosti-clenov-crt-na-mesiac/",
    "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/nase-plany/vyhodnotenie-cinnosti-clenov-crt-za-mesiac/",
+   "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/rozvojovy-tim-v-akcii/",
    "https://www.posa.sk/"
   ],
   "status": "ok"
@@ -17238,7 +17281,7 @@
  },
  "529249": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "529257": {
   "base": "https://www.vysnyzipov.sk/",
@@ -17294,7 +17337,7 @@
  },
  "529281": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "529290": {
   "base": "https://www.zalobin.sk/",
@@ -18160,8 +18203,12 @@
   "status": "ok"
  },
  "543594": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://www.spisskevlachy.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://www.spisskevlachy.sk/"
+  ],
+  "status": "ok"
  },
  "543608": {
   "base": "https://www.spisskyhrhov.sk/",
@@ -19450,8 +19497,12 @@
   "status": "ok"
  },
  "559636": {
-  "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "base": "https://obecsopkovce.sk/",
+  "discovered": "2026-12-23",
+  "pages": [
+   "https://obecsopkovce.sk/"
+  ],
+  "status": "ok"
  },
  "559644": {
   "base": "https://gruzovce.weblahko.sk/",
@@ -19469,7 +19520,7 @@
  },
  "559652": {
   "pages": [],
-  "status": "web nedostupný: ReadTimeout"
+  "status": "web nedostupný: HTTPError"
  },
  "559687": {
   "base": "https://kechnec.sk/",

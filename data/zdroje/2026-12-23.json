@@ -1,0 +1,62 @@
+{
+ "datum": "2026-12-23",
+ "obstaravania": [
+  {
+   "cpv": "",
+   "datum": "22.12.2026",
+   "nazov": "Obnova mobiliára sály kultúrneho domu, Lednické Rovne",
+   "nuts": "",
+   "obec": "Rovné",
+   "obstaravatel": "Obec Lednické Rovne",
+   "okres": "Svidník",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/569916?cHash=adafa5c898f3601932a9781a5e308d96",
+   "zdroj": "ÚVO"
+  },
+  {
+   "datum": "2026-12-23",
+   "nazov": "Slovensko – Kontajnery a nádoby na odpad a odpadky – Dobšiná – zavedenie systému množstvového zberu",
+   "obec": "Dobšiná",
+   "obstaravatel": "Mesto Dobšiná",
+   "okres": "Rožňava",
+   "projekcia": false,
+   "url": "https://ted.europa.eu/sk/notice/-/detail/897284-2026",
+   "zdroj": "TED (EÚ)"
+  }
+ ],
+ "prepojenia": [
+  {
+   "datum": "22. December 2026",
+   "dodavatel": "SPORT PLAY s. r. o.",
+   "firma": "Sport&Play",
+   "nazov": "Zmluva o dielo 67/2026",
+   "obec": "Lastomír",
+   "objednavatel": "Obec Lastomír",
+   "okres": "Michalovce",
+   "relevantne": false,
+   "suma": "30 133,77 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13275332/"
+  }
+ ],
+ "prvy_beh": false,
+ "vyzvy": [
+  {
+   "kategoria": "kraj",
+   "nazov": "22.12.2026 Projekt Dobrý dvor spája v Nižnej Myšli prírodu, remeslá a zážitky pre všetky generácie Vďaka podpore Košického samosprávneho kraja a KOCR Košice Región Turizmus otvorili dnes v Nižnej Myšli projekt Dobrý dvor. Zrekonštruovaný vidiecky dvor ponúka deťom, rodinám aj ďalším návštevníkom záž",
+   "temy": [],
+   "url": "https://www.kosickazupa.sk/smart-region/aktuality/projekt-dobry-dvor-spaja-v-niznej-mysli-prirodu-remesla-a-zazitky-pre-vsetky-generacie-a22-16460",
+   "zdroj": "Košický samosprávny kraj",
+   "zhoda_tem": false
+  },
+  {
+   "kategoria": "kraj",
+   "nazov": "22.12.2026 Brána, ktorá otvára Zemplín: Strážske má nové miesto pre remeslá, umenie a stretnutia Nevyužívaný verejný priestor sa mení na živé miesto pre lokálnych tvorcov, regionálne produkty a spoločné stretnutia. Mesto Strážske dnes počas podujatia Vianoce v Strážskom otvorilo s podporou Košického",
+   "temy": [],
+   "url": "https://www.kosickazupa.sk/smart-region/aktuality/brana-ktora-otvara-zemplin-strazske-ma-nove-miesto-pre-remesla-umenie-a-stretnutia-a22-16459",
+   "zdroj": "Košický samosprávny kraj",
+   "zhoda_tem": true
+  }
+ ],
+ "zmluvy": []
+}

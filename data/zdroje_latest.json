@@ -1,163 +1,62 @@
 {
- "datum": "2026-12-22",
- "obstaravania": [],
+ "datum": "2026-12-23",
+ "obstaravania": [
+  {
+   "cpv": "",
+   "datum": "22.12.2026",
+   "nazov": "Obnova mobiliára sály kultúrneho domu, Lednické Rovne",
+   "nuts": "",
+   "obec": "Rovné",
+   "obstaravatel": "Obec Lednické Rovne",
+   "okres": "Svidník",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/569916?cHash=adafa5c898f3601932a9781a5e308d96",
+   "zdroj": "ÚVO"
+  },
+  {
+   "datum": "2026-12-23",
+   "nazov": "Slovensko – Kontajnery a nádoby na odpad a odpadky – Dobšiná – zavedenie systému množstvového zberu",
+   "obec": "Dobšiná",
+   "obstaravatel": "Mesto Dobšiná",
+   "okres": "Rožňava",
+   "projekcia": false,
+   "url": "https://ted.europa.eu/sk/notice/-/detail/897284-2026",
+   "zdroj": "TED (EÚ)"
+  }
+ ],
  "prepojenia": [
   {
-   "datum": "21. December 2026",
-   "dodavatel": "Mgr. Peter Boháč, PhD.",
-   "firma": "Ing. arch. Ivan Boháč",
-   "nazov": "Zmluva o moderovaní podcastu a udelení licencie 20261222",
-   "obec": "",
-   "objednavatel": "Slovenská akadémia vied",
-   "okres": "",
+   "datum": "22. December 2026",
+   "dodavatel": "SPORT PLAY s. r. o.",
+   "firma": "Sport&Play",
+   "nazov": "Zmluva o dielo 67/2026",
+   "obec": "Lastomír",
+   "objednavatel": "Obec Lastomír",
+   "okres": "Michalovce",
    "relevantne": false,
-   "suma": "5 250,00 €",
-   "typ": "projektant",
-   "url": "https://www.crz.gov.sk/zmluva/13258486/"
+   "suma": "30 133,77 €",
+   "typ": "konkurencia",
+   "url": "https://www.crz.gov.sk/zmluva/13275332/"
   }
  ],
  "prvy_beh": false,
  "vyzvy": [
   {
-   "kategoria": "ministerstvo",
-   "nazov": "Cestovný ruch v Programovom vyhlásení vlády SR 2023 – 2027",
+   "kategoria": "kraj",
+   "nazov": "22.12.2026 Projekt Dobrý dvor spája v Nižnej Myšli prírodu, remeslá a zážitky pre všetky generácie Vďaka podpore Košického samosprávneho kraja a KOCR Košice Región Turizmus otvorili dnes v Nižnej Myšli projekt Dobrý dvor. Zrekonštruovaný vidiecky dvor ponúka deťom, rodinám aj ďalším návštevníkom záž",
    "temy": [],
-   "url": "https://mincrs.sk/index.php/cestovny-ruch-v-programovom-vyhlaseni-vlady-sr-2023-2027",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Poskytovanie dotácie pre organizácie cestovného ruchu keyboard_arrow_down",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/poskytovanie-dotacie-pre-organizacie-cestovneho-ruchu",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Zoznam žiadateľov o dotáciu 2026",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/zoznam-ziadatelov-o-dotaciu-2026",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Zoznam žiadateľov o dotáciu 2025",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/zoznam-ziadatelov-o-dotaciu-2025-2",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Výzvy keyboard_arrow_down",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/vyzvy",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Výzvy pre organizácie cestovného ruchu 2027",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/vyzvy-pre-organizacie-cestovneho-ruchu-2027",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Výzvy pre organizácie cestovného ruchu 2026",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/vyzvy-pre-organizacie-v-cestovnom-ruchu-2026",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Výzvy na poskytnutie príspevku – Odboru podpory CR",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/vyzvy-na-poskytnutie-prispevku-odboru-podpory-cr",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Príspevok za zásluhy v oblasti športu",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/prispevok-za-zasluhy-v-oblasti-sportu",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Príspevok uznanému športu",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/prispevok-uznanemu-sportu-2027",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Príspevok uznanému športu",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/prispevok-uznanemu-sportu-1",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Príspevok na národný športový projekt",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/prispevok-na-narodny-sportovy-projekt-1",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Príspevok uznanému športu",
-   "temy": [],
-   "url": "https://mincrs.sk/index.php/prispevok-uznanemu-sportu",
-   "zdroj": "Ministerstvo cestovného ruchu a športu",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Výzva na predloženie návrhov na kandidátov na členov správnych rád verejných vysokých škôl (Žilinská univerzita v Žiline, Akadémia umení v Banskej Bystrici)",
-   "temy": [],
-   "url": "https://www.minedu.sk/vyzva-na-predlozenie-navrhov-na-kandidatov-na-clenov-spravnych-rad-verejnych-vysokych-skol-zilinska-univerzita-v-ziline-akademia-umeni-v-banskej-bystrici/",
-   "zdroj": "Ministerstvo školstva (MŠVVaM)",
+   "url": "https://www.kosickazupa.sk/smart-region/aktuality/projekt-dobry-dvor-spaja-v-niznej-mysli-prirodu-remesla-a-zazitky-pre-vsetky-generacie-a22-16460",
+   "zdroj": "Košický samosprávny kraj",
    "zhoda_tem": false
   },
   {
    "kategoria": "kraj",
-   "nazov": "21. 12. 2026 – Sociálne Kraj rozdelil 84-tisíc eur na prevenciu závislostí, krízovú pomoc pre mladých aj podporu rodín",
+   "nazov": "22.12.2026 Brána, ktorá otvára Zemplín: Strážske má nové miesto pre remeslá, umenie a stretnutia Nevyužívaný verejný priestor sa mení na živé miesto pre lokálnych tvorcov, regionálne produkty a spoločné stretnutia. Mesto Strážske dnes počas podujatia Vianoce v Strážskom otvorilo s podporou Košického",
    "temy": [],
-   "url": "https://psk.sk/kraj-rozdelil-84-tisic-eur-na-prevenciu-zavislosti-krizovu-pomoc-pre-mladych-aj-podporu-rodin/",
-   "zdroj": "Prešovský samosprávny kraj",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "kraj",
-   "nazov": "21. 12. 2026 – Región Prešovský kraj spája partnerov pre sociálne inovácie a podporu mladých ľudí",
-   "temy": [],
-   "url": "https://psk.sk/presovsky-kraj-spaja-partnerov-pre-socialne-inovacie-a-podporu-mladych-ludi/",
-   "zdroj": "Prešovský samosprávny kraj",
-   "zhoda_tem": false
+   "url": "https://www.kosickazupa.sk/smart-region/aktuality/brana-ktora-otvara-zemplin-strazske-ma-nove-miesto-pre-remesla-umenie-a-stretnutia-a22-16459",
+   "zdroj": "Košický samosprávny kraj",
+   "zhoda_tem": true
   }
  ],
- "zmluvy": [
-  {
-   "datum": "21. December 2026",
-   "dodavatel": "Jastreb s. r. o.",
-   "nazov": "Zmluva o dielo s názvom \"Oddychový park obce Šarišské Jastrabie\" Zmluva o dielo",
-   "obec": "Šarišské Jastrabie",
-   "objednavatel": "Obec Šarišské Jastrabie",
-   "okres": "Stará Ľubovňa",
-   "projekcia": false,
-   "suma": "53 005,13 €",
-   "url": "https://www.crz.gov.sk/zmluva/13263190/"
-  }
- ]
+ "zmluvy": []
 }
