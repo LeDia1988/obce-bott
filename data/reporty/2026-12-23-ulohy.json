@@ -1,0 +1,18 @@
+[
+ {
+  "who": "Obec Streda nad Bodrogom (Zoltán Mento, starosta)",
+  "task": "Zavolať starostovi, zistiť zdroj 50 000 € na detské ihrisko, projekt a termín prieskumu trhu, a transparentne ponúknuť návrh s technickými listami.",
+  "deal": "KE-Z-190: schválený rozpočet 2027 (uzn. č. 36/2026 zo 14. 12. 2026) má kapitálový príjem 50 000 € na detské ihrisko a 7 333 € na multifunkčné ihrisko pri ZŠ.",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Ždaňa (obecný úrad)",
+  "task": "Overiť, či má modernizácia športovo-rekreačného areálu ZŠ už zhotoviteľa, alebo kedy bude VO.",
+  "deal": "KE-Z-033: schválený rozpočet 2027–2029 (uzn. č. 11/8/2026) dáva 197 915 € z EÚ a ŠR do roku 2026, na rok 2027 je 0 €; zdroj CUET 21. 12. 2026.",
+  "typ": "Zavolať",
+  "term": "2026-12-23",
+  "druh": "preverit"
+ }
+]
