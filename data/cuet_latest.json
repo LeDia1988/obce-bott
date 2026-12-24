@@ -1,253 +1,29 @@
 {
- "datum": "2026-12-23",
- "vygenerovane": "2026-12-23T07:32:52",
- "obdobie_od": "2026-12-20",
+ "datum": "2026-12-24",
+ "vygenerovane": "2026-12-24T07:14:15",
+ "obdobie_od": "2026-12-21",
  "prvy_beh": false,
- "strany": 80,
- "dokumenty": 800,
- "nasich": 23,
- "chyby": [],
- "fulltext_ihrisko": 36,
- "fulltext_ihriska": 39,
- "fulltext_workout": 5,
- "fulltext_multifunkčné": 15,
- "fulltext_oplotenie": 35,
- "fulltext_mobiliár": 10,
- "fulltext_lavičky": 11,
- "fulltext_zastávka": 10,
- "fulltext_revitalizácia": 10,
- "fulltext_oddychová zóna": 31,
- "fulltext_náučný chodník": 42,
- "fulltext_pumptrack": 1,
- "fulltext_stavebný zámer": 50,
- "fulltext_dopadová plocha": 50,
- "nezaradene_ukazka": [
-  "Okresný súd Banská Bystrica",
-  "Mestský súd Bratislava IV",
-  "Okresný súd Galanta",
-  "Mestský súd Košice",
-  "Okresný súd Trnava",
-  "Krajský súd v Košiciach",
-  "Krajský súd, Trnava",
-  "Okresný súd Dunajská Streda",
-  "Okresný súd Nové Zámky",
-  "Okresný súd Senica",
-  "Okresný súd Rimavská Sobota",
-  "Krajský súd, Banská Bystrica",
-  "Okresný súd Žilina",
-  "Okresný súd Žiar nad Hronom",
-  "Okresný súd Trenčín",
-  "Okresný súd Nitra",
-  "Okresný súd Pezinok",
-  "Mestský súd Bratislava III",
-  "Okresný súd Komárno",
-  "Okresný súd Levice",
-  "Okresný súd Zvolen",
-  "Pamiatkový úrad SR, Bratislava",
-  "Mesto Šurany (OVM)",
-  "Obec Veľké Bierovce",
-  "Okresný súd Prešov"
+ "strany": 1,
+ "dokumenty": 0,
+ "nasich": 0,
+ "chyby": [
+  "strana 1 bez položiek – HTML uložené do data/cuet_debug.html"
  ],
+ "fulltext_ihrisko": 0,
+ "fulltext_ihriska": 0,
+ "fulltext_workout": 0,
+ "fulltext_multifunkčné": 0,
+ "fulltext_oplotenie": 0,
+ "fulltext_mobiliár": 0,
+ "fulltext_lavičky": 0,
+ "fulltext_zastávka": 0,
+ "fulltext_revitalizácia": 0,
+ "fulltext_oddychová zóna": 0,
+ "fulltext_náučný chodník": 0,
+ "fulltext_pumptrack": 0,
+ "fulltext_stavebný zámer": 0,
+ "fulltext_dopadová plocha": 0,
+ "nezaradene_ukazka": [],
  "rss_en": 0,
- "nalezy": [
-  {
-   "zdroj": "CUET",
-   "obec": "Nová Lesná",
-   "statut": "OBEC",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "523763",
-   "institucia_cuet": "Obec Nová Lesná - Zverejňovanie na CUET",
-   "nejednoznacny_nazov": false,
-   "title": "Uznesenia z 2.zasadnutia OcZ",
-   "url": "https://cuet.slovensko.sk/en/dokument/68bac672-f1d4-4107-9f55-5dcd0a00e171",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/1bd6d517-d6b2-44ed-ad80-17c9c0166972"
-   ],
-   "zverejnene": "2026-12-23",
-   "spis": "",
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [
-    40000.0,
-    3278.0
-   ],
-   "ukazky": [
-    "…Neprítomní: 1 ( Vaverčák) Ing. Peter Hritz starosta obce B. Odporúča 1. starostovi obce pozvať vlastníkov garáži na najbližšie OcZ z dôvodu spolufinancovania rekonštrukcie cesty pred garážami Za uznesenie hlasovali: 6 (Knižka M., Kerkeš, Šifra, Knižka G., Takáč, Toder) Proti uzneseniu hlasovali: 0 Zdržali sa hlasova…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Nová Lesná",
-   "statut": "OBEC",
-   "okres": "Poprad",
-   "kraj": "Prešovský kraj",
-   "kod": "523763",
-   "institucia_cuet": "Obec Nová Lesná - Zverejňovanie na CUET",
-   "nejednoznacny_nazov": false,
-   "title": "Zápisnica z 2.zasadnutia OcZ",
-   "url": "https://cuet.slovensko.sk/en/dokument/5a883076-4324-4369-b376-1c060cd5ca7e",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/3b76c087-dca7-4cec-a4b3-c8e96dcb5607"
-   ],
-   "zverejnene": "2026-12-23",
-   "spis": "",
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [
-    37240.0,
-    4500.0
-   ],
-   "ukazky": [
-    "…0,058 01 Poprad) 14. Návrh na schválenie vecného bremena s PVS a.s. starosta obce (EIO a.s., Štúrova 125/3, 058 01 Poprad) 15. Informácia k žiadosti o poskytnutie dotácie starosta obce (Life Academy s.r.o., Grossova 4600/1, 058 01 Poprad) 16. Návrh na schválenie finančného príspevku na žiaka starosta obce (ZŠ s MŠ Veľký …",
-    "…ukciu vodovodného potrubia na Ulici J.Stilla K danému bodu neboli pripomienky. K uvedenému bolo prijaté uznesenie. K bodu 16 - Informácia k žiadosti o poskytnutie dotácie (Life Academy s.r.o., Grossova 4600/1, 058 01 Poprad) K danému bodu neboli pripomienky. K uvedenému bolo prijaté uznesenie. K bodu 17 - Návrh na schvál…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Kolinovce",
-   "statut": "OBEC",
-   "okres": "Spišská Nová Ves",
-   "kraj": "Košický kraj",
-   "kod": "543250",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Kolinovce",
-   "nejednoznacny_nazov": false,
-   "title": "Verejná vyhláška - Oznámenie o vyhlásení karantény (Krasoň jaseňový)",
-   "url": "https://cuet.slovensko.sk/en/dokument/7ae6626f-461f-4320-b6a4-9f5ecc4a283d",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/d4dce13f-126d-45db-bce9-d4156ea34236",
-    "https://cuet.slovensko.sk/en/priloha/uloz/b668355b-5315-417f-b6e4-6127fa131324"
-   ],
-   "zverejnene": "2026-12-22",
-   "spis": "",
-   "temy": [],
-   "typ": [],
-   "projekcia": false,
-   "firmy": [
-    "Buglo"
-   ],
-   "sumy_eur": [],
-   "ukazky": []
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Hodkovce",
-   "statut": "OBEC",
-   "okres": "Košice",
-   "kraj": "Košický kraj",
-   "kod": "521426",
-   "institucia_cuet": "Zverejňovanie na CUET - obec Hodkovce",
-   "nejednoznacny_nazov": false,
-   "title": "Zápisnica a uznesenia OZ 08-12-2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/8c50be8d-62c4-439b-9a8a-9497c6d1b47c",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/871997b6-9846-4a51-a2a0-a52a6b5636e7",
-    "https://cuet.slovensko.sk/en/priloha/uloz/a7fac64b-fdd9-490f-ac50-c5c3da1a57bc"
-   ],
-   "zverejnene": "2026-12-22",
-   "spis": "",
-   "temy": [
-    "Detské ihrisko",
-    "Park / oddych",
-    "Dotácia / výzva"
-   ],
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…nálnym odpadom a drobným stavebným odpadom 13. Schválenie VZN o miestnych daniach 14. Schválenie výšky nájomného za prenájom unimobuniek na ihrisku 15. Určenie výšky príspevku na dieťa na záujmové vzdelávanie detí 16. Rôzne – Strelnica zmluva, poistenie obce, karta civilnej ochrany obce, akcie 2027 17. Dis…",
-    "…asovanie: Za: 5, Proti: 0, Zdržali sa: 0, Nehlasovali: 0. (uznesenie č. 020/2026) 14. Schválenie výšky nájomného za prenájom unimobuniek na ihrisku Obecné zastupiteľstvo prerokovalo stanovenie výšky nájomného za prenájom unimobuniek na ihrisku po predčasnom ukončení nájmu pôvodným nájomcom. Diskusia sa týk…",
-    "…ácie z rozpočtu obce v roku 2027. Finančné prostriedky by boli určené na konkrétne aktivity a podliehali by riadnemu vyúčtovaniu. • Projekt revitalizácie suchého potoka: Bola predstavená možnosť podania žiadosti o dotáciu z Nadácie VÚB na revitalizáciu suchého potoka, opravu studne a edukačné aktivity pre deti. …",
-    "…ehali by riadnemu vyúčtovaniu. • Projekt revitalizácie suchého potoka: Bola predstavená možnosť podania žiadosti o dotáciu z Nadácie VÚB na revitalizáciu suchého potoka, opravu studne a edukačné aktivity pre deti. Žiadosť by bola podaná prostredníctvom obce v spolupráci s občianskym združením. Obecné zastupiteľs…",
-    "…určené na konkrétne aktivity a podliehali by riadnemu vyúčtovaniu. • Projekt revitalizácie suchého potoka: Bola predstavená možnosť podania žiadosti o dotáciu z Nadácie VÚB na revitalizáciu suchého potoka, opravu studne a edukačné aktivity pre deti. Žiadosť by bola podaná prostredníctvom obce v spolupráci s občiansky…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Strážske",
-   "statut": "MESTO",
-   "okres": "Michalovce",
-   "kraj": "Košický kraj",
-   "kod": "523101",
-   "institucia_cuet": "Mesto Strážske (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Rozhodnutie „Rozšírenie kapacít materskej školy St",
-   "url": "https://cuet.slovensko.sk/en/dokument/fcf1f08e-0d0a-4e3d-b6b6-acf8cb6e1b78",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/34e40f41-ffa4-439c-96c2-b3c7c6717869"
-   ],
-   "zverejnene": "2026-12-22",
-   "spis": "",
-   "temy": [
-    "Park / oddych"
-   ],
-   "typ": [
-    "Návrh VZN / zámer",
-    "Stavebný zámer / konanie"
-   ],
-   "projekcia": true,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…ný pozemok tak, aby nedochádzalo k zamákaniu vlastnej stavby a vedľajších pozemkov a nehnuteľnosti. 14. Uskladnenie stavebného materiálu na verejnom priestranstve je možné len na základe súhlasu mesta Strážske. 15. So všetkými druhmi odpadov, ktoré vzniknú v priebehu realizácie a užívania stavby je nutné nakladať v zmysl…"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Snina",
-   "statut": "MESTO",
-   "okres": "Snina",
-   "kraj": "Prešovský kraj",
-   "kod": "520802",
-   "institucia_cuet": "Mesto Snina (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "2) Uznesenia a hlasovania MsZ 15. 12. 2026 - 2 - 20 + prílohy",
-   "url": "https://cuet.slovensko.sk/en/dokument/aeeb0047-21bd-4dcc-adba-6cb69f59f349",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/e58ebe64-e641-4bdb-af3c-ac242908fbaa",
-    "https://cuet.slovensko.sk/en/priloha/uloz/0939a345-bb0e-43d1-af86-95edbdd4a779",
-    "https://cuet.slovensko.sk/en/priloha/uloz/92d08e90-23bb-45de-a71f-46fe1b460aeb"
-   ],
-   "zverejnene": "2026-12-22",
-   "spis": "31092/5513/2026",
-   "temy": [
-    "Mobiliár"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "…denia: Spracovalo finančné oddelenie: - Ing. Dana Mariničová, vedúca oddelenia - Ing. Petra Hodovancová, referentka oddelenia - Mgr. Andrej Lavička, referent oddelenia Vyvesený na úradnej tabuli mesta dňa: 27. 11. 2026 Zverejnený na elektronickej úradnej tabuli mesta dňa: 27. 11. 2026 Dátum začiatku lehoty…"
-   ]
-  }
- ]
+ "nalezy": []
 }

@@ -394,8 +394,12 @@
   "status": "ok"
  },
  "519081": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.brezov.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.brezov.sk/"
+  ],
+  "status": "ok"
  },
  "519090": {
   "pages": [],
@@ -651,7 +655,7 @@
  },
  "519251": {
   "base": "https://www.obechrabovec.sk/",
-  "discovered": "2026-12-17",
+  "discovered": "2026-12-24",
   "pages": [
    "https://www.obechrabovec.sk/?page=dokumenty-kategoria&category=uznesenia",
    "https://www.obechrabovec.sk/?page=projekty",
@@ -758,8 +762,12 @@
   "status": "ok"
  },
  "519308": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.obecjedlinka.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.obecjedlinka.sk/"
+  ],
+  "status": "ok"
  },
  "519316": {
   "base": "https://www.kalniste.sk/",
@@ -1111,8 +1119,12 @@
   "status": "bez webu"
  },
  "519529": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.lopuchov.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.lopuchov.sk/"
+  ],
+  "status": "ok"
  },
  "519537": {
   "base": "https://www.oculucka.sk/",
@@ -1651,22 +1663,8 @@
   "status": "ok"
  },
  "519847": {
-  "base": "https://www.sarisskecierne.sk/",
-  "discovered": "2026-12-17",
-  "pages": [
-   "https://www.sarisskecierne.sk/uznesenia.php",
-   "https://www.sarisskecierne.sk/projekty.php",
-   "https://www.sarisskecierne.sk/poslanci.php",
-   "https://www.sarisskecierne.sk/faktury-zoznam.php",
-   "https://www.sarisskecierne.sk/zmluvy.php",
-   "https://www.sarisskecierne.sk/faktury2024.php",
-   "https://www.sarisskecierne.sk/faktury2022.php",
-   "https://www.sarisskecierne.sk/faktury2021.php",
-   "https://www.sarisskecierne.sk/schvalene_dokumenty.php",
-   "https://www.sarisskecierne.sk/ostatne_dokumenty.php",
-   "https://www.sarisskecierne.sk/"
-  ],
-  "status": "ok"
+  "pages": [],
+  "status": "web nedostupný: ReadTimeout"
  },
  "519855": {
   "base": "https://www.obecsasova.sk/",
@@ -2115,8 +2113,12 @@
   "status": "ok"
  },
  "520110": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.oucernina.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.oucernina.sk/"
+  ],
+  "status": "ok"
  },
  "520128": {
   "base": "https://www.certizne.eu/",
@@ -2771,8 +2773,12 @@
   "status": "ok"
  },
  "520527": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.nechvalovapolianka.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.nechvalovapolianka.sk/"
+  ],
+  "status": "ok"
  },
  "520535": {
   "base": "https://www.niznajablonka.sk/",
@@ -2963,12 +2969,20 @@
   "status": "ok"
  },
  "520667": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.porubkahe.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.porubkahe.sk/"
+  ],
+  "status": "ok"
  },
  "520675": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.prislop.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.prislop.sk/"
+  ],
+  "status": "ok"
  },
  "520683": {
   "base": "https://www.pticie.sk/",
@@ -3226,8 +3240,12 @@
   "status": "bez webu"
  },
  "520896": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://obectopolovka.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://obectopolovka.sk/"
+  ],
+  "status": "ok"
  },
  "520900": {
   "base": "https://www.turcovce.dcom.sk/",
@@ -3357,8 +3375,12 @@
   "status": "ok"
  },
  "520985": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.vitazovce.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.vitazovce.sk/"
+  ],
+  "status": "ok"
  },
  "520993": {
   "base": "https://www.volica.sk/",
@@ -3577,8 +3599,12 @@
   "status": "ok"
  },
  "521108": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.zemplinskehamre.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.zemplinskehamre.sk/"
+  ],
+  "status": "ok"
  },
  "521116": {
   "base": "https://www.obeczubne.sk/",
@@ -5945,8 +5971,12 @@
   "status": "ok"
  },
  "522457": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.obechlivistia.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.obechlivistia.sk/"
+  ],
+  "status": "ok"
  },
  "522465": {
   "base": "https://www.hnojne.sk/",
@@ -5971,8 +6001,12 @@
   "status": "ok"
  },
  "522473": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.obechorna.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.obechorna.sk/"
+  ],
+  "status": "ok"
  },
  "522481": {
   "base": "https://www.obechorovce.sk/",
@@ -6256,8 +6290,12 @@
   "status": "ok"
  },
  "522627": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.konus-obec.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.konus-obec.sk/"
+  ],
+  "status": "ok"
  },
  "522635": {
   "base": "https://www.zemplinskekopcany.sk/",
@@ -6610,8 +6648,12 @@
   "status": "ok"
  },
  "522813": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.niznarybnica.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.niznarybnica.sk/"
+  ],
+  "status": "ok"
  },
  "522821": {
   "base": "https://www.niznenemecke.sk/",
@@ -6730,8 +6772,12 @@
   "status": "ok"
  },
  "522881": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.petrikovce.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.petrikovce.sk/"
+  ],
+  "status": "ok"
  },
  "522899": {
   "base": "http://www.petrovcehuta.sk/verify?redirect=/",
@@ -7216,8 +7262,12 @@
   "status": "ok"
  },
  "523178": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.obectibava.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.obectibava.sk/"
+  ],
+  "status": "ok"
  },
  "523186": {
   "base": "https://www.trhoviste.sk/",
@@ -7554,8 +7604,12 @@
   "status": "ok"
  },
  "523364": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.zemplinskasiroka.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.zemplinskasiroka.sk/"
+  ],
+  "status": "ok"
  },
  "523372": {
   "base": "https://www.zbince.sk/",
@@ -9340,8 +9394,12 @@
   "status": "ok"
  },
  "524441": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.hanigovce.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.hanigovce.sk/"
+  ],
+  "status": "ok"
  },
  "524450": {
   "base": "https://www.hendrichovce.sk/",
@@ -9439,8 +9497,12 @@
   "status": "ok"
  },
  "524514": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.chmelovec.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.chmelovec.sk/"
+  ],
+  "status": "ok"
  },
  "524522": {
   "base": "https://www.chminianska.sk/",
@@ -10083,8 +10145,12 @@
   "status": "ok"
  },
  "524905": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.mosurov-obec.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.mosurov-obec.sk/"
+  ],
+  "status": "ok"
  },
  "524913": {
   "base": "https://obecnemcovce.sk/",
@@ -10883,8 +10949,12 @@
   "status": "ok"
  },
  "525341": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.tulcik.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.tulcik.sk/"
+  ],
+  "status": "ok"
  },
  "525359": {
   "base": "http://www.uzovce.sk/verify?redirect=/",
@@ -12350,8 +12420,12 @@
   "status": "ok"
  },
  "526436": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.obecbystrany.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.obecbystrany.sk/"
+  ],
+  "status": "ok"
  },
  "526444": {
   "base": "https://obecdanisovce.eu/",
@@ -14075,8 +14149,12 @@
   "status": "bez webu"
  },
  "527424": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.krajnabystra.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.krajnabystra.sk/"
+  ],
+  "status": "ok"
  },
  "527432": {
   "base": "https://krajnapolana.webnode.sk/",
@@ -14433,12 +14511,8 @@
   "status": "ok"
  },
  "527670": {
-  "base": "https://nicsell.com/en/domain/www.niznyorlik.eu",
-  "discovered": "2026-12-17",
-  "pages": [
-   "https://nicsell.com/en/domain/www.niznyorlik.eu"
-  ],
-  "status": "ok"
+  "pages": [],
+  "status": "web nedostupný: ConnectionError"
  },
  "527688": {
   "pages": [],
@@ -16231,8 +16305,12 @@
   "status": "ok"
  },
  "528692": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.ptruksa.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.ptruksa.sk/"
+  ],
+  "status": "ok"
  },
  "528706": {
   "base": "https://www.obecrad.sk/",
@@ -16714,8 +16792,12 @@
   "status": "ok"
  },
  "528943": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.ondavskematiasovce.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.ondavskematiasovce.sk/"
+  ],
+  "status": "ok"
  },
  "528951": {
   "base": "https://www.pakostov.sk/",
@@ -17280,8 +17362,12 @@
   "status": "ok"
  },
  "529249": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.vysnasitnica.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.vysnasitnica.sk/"
+  ],
+  "status": "ok"
  },
  "529257": {
   "base": "https://www.vysnyzipov.sk/",
@@ -17336,8 +17422,12 @@
   "status": "ok"
  },
  "529281": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.obeczlatnik.eu/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.obeczlatnik.eu/"
+  ],
+  "status": "ok"
  },
  "529290": {
   "base": "https://www.zalobin.sk/",
@@ -19519,8 +19609,12 @@
   "status": "ok"
  },
  "559652": {
-  "pages": [],
-  "status": "web nedostupný: HTTPError"
+  "base": "https://www.maskovce.sk/",
+  "discovered": "2026-12-24",
+  "pages": [
+   "https://www.maskovce.sk/"
+  ],
+  "status": "ok"
  },
  "559687": {
   "base": "https://kechnec.sk/",
