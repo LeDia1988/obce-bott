@@ -1,0 +1,26 @@
+[
+ {
+  "who": "Obec Valaliky (obecný úrad)",
+  "task": "Otvoriť uznesenia OZ zo 14. 12. 2026 a overiť, či je park Slnečná v rozpočte 2027 alebo vo VO.",
+  "deal": "KE-Z-031: Park Slnečná, projektový zámer 519 148 € (UMR); uznesenia zverejnené 22. 12. 2026, obsah neoverený.",
+  "typ": "Iné",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Kysak (obecný úrad, info@kysak.sk)",
+  "task": "Pozrieť úradnú tabuľu, či vyšla výzva na multifunkčné ihrisko z FNPS, a ak nie, transparentne poslať technické podklady.",
+  "deal": "KE-Z-125: príspevok FNPS na multifunkčné ihrisko (OZ 12. 11. 2026), zhotoviteľ neznámy; nový text na úradnej tabuli 23. 12. 2026.",
+  "typ": "Iné",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Nová Polhora (obecný úrad, +421 55 695 8348)",
+  "task": "Zavolať a zistiť, kto a kedy nakupuje outdoor fitness prvky z dotácie pre OZ Za krajšiu Polhoru.",
+  "deal": "KE-Z-118: uzn. 98/2026 z 24. 11. 2026, dotácia 2 000 € na rok 2027 aj na outdoor fitness prvky; dodávateľ neznámy.",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ }
+]
