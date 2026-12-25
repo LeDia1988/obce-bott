@@ -1,0 +1,26 @@
+[
+ {
+  "who": "Obec Vojčice (Mgr. Vlastimil Kiral-Varga, starosta)",
+  "task": "Zavolať starostovi a ponúknuť prípravu žiadosti a návrh detského ihriska do výzvy za cca 50 000 €.",
+  "deal": "KE-Z-192: OZ 16. 12. 2026 uzn. č. 32/2026 schválilo zapojenie do výzvy na detské ihrisko, spoluúčasť cca 5 600 €; zápisnica OZ.",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "uloha"
+ },
+ {
+  "who": "Mesto Košice-Sídlisko Ťahanovce (JUDr. Ing. Miloš Ihnát, starosta)",
+  "task": "Overiť, či MČ podala ŽoNFP na Europark a kedy pôjde VO; projektantovi 3linea poslať technické listy lezeckého prvku a mobiliáru.",
+  "deal": "KE-Z-002: povolená stavba, spolufinancovanie schválené MZ 18. 11. 2026, ŽoNFP do ~03/2027; CUET.",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Bočiar (obecný úrad, +421 55 693 0125)",
+  "task": "Zavolať na úrad, či už majú dodávateľa plotových panelov na malé ihrisko, a ak nie, poslať ponuku.",
+  "deal": "KE-Z-113: dotácia MIRRI 3 352 € (zmluva 1919/2026 zo 4. 11. 2026), dodávateľ nezistený.",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ }
+]
