@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-24",
- "vygenerovane": "2026-12-24T07:15:07",
- "poloziek": 86,
- "stiahnutych": 85,
- "chyb": 1,
+ "datum": "2026-12-25",
+ "vygenerovane": "2026-12-25T07:43:45",
+ "poloziek": 20,
+ "stiahnutych": 17,
+ "chyb": 3,
  "polozky": [
   {
    "id": "28462470a418",
@@ -21,7 +21,7 @@
    ],
    "chyba": "",
    "znakov": 30090,
-   "subor": "data/detaily/2026-12-24/28462470a418.txt",
+   "subor": "data/detaily/2026-12-25/28462470a418.txt",
    "kluc": {
     "hodnota": [
      "PHZ-OPK1-2018-002880 | PDF | 2.51 Mb Dátum vyvesenia: 10.10.2025 Zmluva o nájme nebytového priestoru | PDF | 1.27 Mb Dátum"
@@ -39,738 +39,25 @@
    }
   },
   {
-   "id": "8aface4c6eec",
-   "zdroj": "web obce",
-   "obec": "Betlanovce",
-   "okres": "Spišská Nová Ves",
-   "title": "Vybudovanie multifunkčného ihriska",
-   "url": "https://www.betlanovce.sk/obec-2/schvalene-projekty/vybudovanie-multifunkcneho-ihriska/",
-   "subory": [
-    {
-     "url": "https://www.betlanovce.sk/obec-2/schvalene-projekty/vybudovanie-multifunkcneho-ihriska/",
-     "typ": "stránka",
-     "znakov": 3375
-    },
-    {
-     "url": "https://www.betlanovce.sk/obec-2/schvalene-projekty/zlepsenie-pristupu-mrk-k-pitnej-vode-v-obci-betlanovce/",
-     "typ": "odkaz",
-     "znakov": 2594
-    },
-    {
-     "url": "https://www.betlanovce.sk/obec-2/schvalene-projekty/osadenie-drobnych-objektov-v-obci-betlanovce-informacne-tabule/",
-     "typ": "odkaz",
-     "znakov": 3349
-    },
-    {
-     "url": "https://www.betlanovce.sk/obec-2/schvalene-projekty/spracovanie-a-vykonanie-projektu-jpu-v-obci-betlanovce-1/",
-     "typ": "odkaz",
-     "znakov": 2960
-    }
-   ],
-   "chyba": "",
-   "znakov": 12748,
-   "subor": "data/detaily/2026-12-24/8aface4c6eec.txt",
-   "kluc": {
-    "kontakt": [
-     "tel.: 0911 623 238 Facebook: Rozvojové tímy Betlanovce Úradné hodiny Pon: 7:30 - 15:30 Uto: 7:30 - 15:30",
-     "Tel.: 053/4490215 IČO: 00 328 952 Email: starosta@betlanovce.sk Starosta: Ing. Slávka Kremnická, Tel.: 09",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ],
-    "financovanie": [
-     "dotáciu 100 000 € na vybudovanie multifunkčného ihriska Obec Betlanovce získala dotáciu vo výške 100 000 € na projekt „Vybudovanie multifunkčného i",
-     "Dotáciu poskytuje Ministerstvo financií Slovenskej republiky na základe bodu C.2. uznesenia vlády Slovenskej republiky č. 522 z 2. decembra 2026. C",
-     "dotácie: 100 000 € (kapitálové výdavky) Možnosť čerpania dotácie: do 31. decembra 2029 Podporila vláda SR počas výjazdového rokovania vlády SR 2023"
-    ]
-   }
-  },
-  {
-   "id": "d9f56c20fa67",
-   "zdroj": "web obce",
-   "obec": "Betlanovce",
-   "okres": "Spišská Nová Ves",
-   "title": "Pozvánka na 3. zasadnutie obecného zastupiteľstva",
-   "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/pozvanka-na-3-zasadnutie-obecneho-zastupitelstva-11975.html?kshow=8",
-   "subory": [
-    {
-     "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/pozvanka-na-3-zasadnutie-obecneho-zastupitelstva-11975.html?kshow=8",
-     "typ": "stránka",
-     "znakov": 2777
-    },
-    {
-     "url": "https://www.betlanovce.sk/e_download.php?file=/data/uredni_deska/obsah706_1.pdf&original=Pozv%C3%A1nka%20na%203.%20zasadnutie%20obecn%C3%A9ho%20zastupite%C4%BEstva.pdf",
-     "typ": "odkaz",
-     "znakov": 1864
-    },
-    {
-     "url": "https://www.betlanovce.sk/obec-2/odpadove-hospodarstvo/statistika-vazeneho-zberu-v-roku-2026/",
-     "typ": "odkaz",
-     "znakov": 2645
-    },
-    {
-     "url": "https://www.betlanovce.sk/obec-2/schvalene-projekty/vybudovanie-multifunkcneho-ihriska/",
-     "typ": "odkaz",
-     "znakov": 3350
-    }
-   ],
-   "chyba": "",
-   "znakov": 11158,
-   "subor": "data/detaily/2026-12-24/d9f56c20fa67.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-11975.html?kshow=8 Pozvánka na 3. zasadnutie obecného zastupiteľstva - Oficiálna stránka obce B",
-     "teľstva Pozvánka na 3. zasadnutie obecného zastupiteľstva.pdf Typ: PDF dokument, Veľkosť: 271.54 kB Vyv",
-     "tel.: 0911 623 238 Facebook: Rozvojové tímy Betlanovce Úradné hodiny Pon: 7:30 - 15:30 Uto: 7:30 - 15:30"
-    ],
-    "financovanie": [
-     "dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206",
-     "dotáciu 100 000 € na vybudovanie multifunkčného ihriska Obec Betlanovce získala dotáciu vo výške 100 000 € na projekt „Vybudovanie multifunkčného i",
-     "Dotáciu poskytuje Ministerstvo financií Slovenskej republiky na základe bodu C.2. uznesenia vlády Slovenskej republiky č. 522 z 2. decembra 2026. C"
-    ]
-   }
-  },
-  {
-   "id": "d8eacf00b2aa",
-   "zdroj": "web obce",
-   "obec": "Betlanovce",
-   "okres": "Spišská Nová Ves",
-   "title": "23. 12. 2026 Pozvánka na 3. zasadnutie obecného zastupiteľstva Úradná tabuľa",
-   "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/pozvanka-na-3-zasadnutie-obecneho-zastupitelstva-11975.html",
-   "subory": [
-    {
-     "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/pozvanka-na-3-zasadnutie-obecneho-zastupitelstva-11975.html",
-     "typ": "stránka",
-     "znakov": 2788
-    },
-    {
-     "url": "https://www.betlanovce.sk/e_download.php?file=/data/uredni_deska/obsah706_1.pdf&original=Pozv%C3%A1nka%20na%203.%20zasadnutie%20obecn%C3%A9ho%20zastupite%C4%BEstva.pdf",
-     "typ": "odkaz",
-     "znakov": 1864
-    },
-    {
-     "url": "https://www.betlanovce.sk/obec-2/odpadove-hospodarstvo/statistika-vazeneho-zberu-v-roku-2026/",
-     "typ": "odkaz",
-     "znakov": 2600
-    },
-    {
-     "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/",
-     "typ": "odkaz",
-     "znakov": 5198
-    }
-   ],
-   "chyba": "",
-   "znakov": 12933,
-   "subor": "data/detaily/2026-12-24/d8eacf00b2aa.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-11975.html Pozvánka na 3. zasadnutie obecného zastupiteľstva - Oficiálna stránka obce Betlanovc",
-     "teľstva Pozvánka na 3. zasadnutie obecného zastupiteľstva.pdf Typ: PDF dokument, Veľkosť: 271.54 kB Vyv",
-     "tel.: 0911 623 238 Facebook: Rozvojové tímy Betlanovce Úradné hodiny Pon: 7:30 - 15:30 Uto: 7:30 - 15:30"
-    ],
-    "financovanie": [
-     "dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206",
-     "dotácie na prevádzku a mzdy na dieťa Materskej školy v Betlanovciach, na správu budovy MŠ v zriaďovateľskej pôsobnosti obce Betlanovce Vyvesené: 18"
-    ]
-   }
-  },
-  {
-   "id": "87dde00fc500",
-   "zdroj": "web obce",
-   "obec": "Betliar",
-   "okres": "Rožňava",
-   "title": "22. 12. 2026 Výpis uznesení z 2. zasadnutia Obecného zastupiteľstva obce Betliar Úradná tabuľa",
-   "url": "https://www.obecbetliar.sk/samosprava-1/uradna-tabula/vypis-uzneseni-z-2-zasadnutia-obecneho-zastupitelstva-obce-betliar-498.html",
-   "subory": [
-    {
-     "url": "https://www.obecbetliar.sk/samosprava-1/uradna-tabula/vypis-uzneseni-z-2-zasadnutia-obecneho-zastupitelstva-obce-betliar-498.html",
-     "typ": "stránka",
-     "znakov": 2286
-    },
-    {
-     "url": "https://www.obecbetliar.sk/e_download.php?file=/data/uredni_deska/obsah474_1.pdf&original=V%C3%BDpis%20uznesen%C3%AD%20zo%20zasadnutia%202_2026.pdf",
-     "typ": "odkaz",
-     "znakov": 10970
-    },
-    {
-     "url": "https://www.obecbetliar.sk/obec/projekty/zberny-dvor-betliar/",
-     "typ": "odkaz",
-     "znakov": 2655
-    },
-    {
-     "url": "https://www.obecbetliar.sk/obec/verejne-obstaravanie/zberny-dvor-betliar-stavba/",
-     "typ": "odkaz",
-     "znakov": 2121
-    }
-   ],
-   "chyba": "",
-   "znakov": 18501,
-   "subor": "data/detaily/2026-12-24/87dde00fc500.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-obce-betliar-498.html Výpis uznesení z 2. zasadnutia Obecného zastupiteľstva obce Betliar - Ofi",
-     "teľstva obce Betliar Výpis zmesení z 2. zasadnutia Obecného zastupiteľstva obce Betliar 14.12.2026 Typ:",
-     "e-mailov Chcem sa zaregistrovať Virtuálny cintorín Reklama Objednanie ubytovania v chatovej osade Geoportá"
-    ],
-    "financovanie": [
-     "financované z príspevku Úradu vlády - nákup stĺpikov, objímok a krytiek na stĺpy - 2 734,20 €. Kontajnery na šatne v športovom areáli od 35 000 € do 51"
-    ]
-   }
-  },
-  {
-   "id": "cfd190bdb3d9",
-   "zdroj": "web obce",
-   "obec": "Betliar",
-   "okres": "Rožňava",
-   "title": "22. 12. 2026 Zápisnica z 2. zasadnutia obecného zastupiteľstva obce Betliar 14.12.2026 Úradná tabuľa",
-   "url": "https://www.obecbetliar.sk/samosprava-1/uradna-tabula/zapisnica-z-2-zasadnutia-obecneho-zastupitelstva-obce-betliar-14122026-497.html",
-   "subory": [
-    {
-     "url": "https://www.obecbetliar.sk/samosprava-1/uradna-tabula/zapisnica-z-2-zasadnutia-obecneho-zastupitelstva-obce-betliar-14122026-497.html",
-     "typ": "stránka",
-     "znakov": 2285
-    },
-    {
-     "url": "https://www.obecbetliar.sk/e_download.php?file=/data/uredni_deska/obsah473_1.pdf&original=Z%C3%A1pisnica%20zo%20zasadnutia%202_2026.pdf",
-     "typ": "odkaz",
-     "znakov": 21392
-    },
-    {
-     "url": "https://www.obecbetliar.sk/obec/projekty/zberny-dvor-betliar/",
-     "typ": "odkaz",
-     "znakov": 2655
-    },
-    {
-     "url": "https://www.obecbetliar.sk/obec/verejne-obstaravanie/zberny-dvor-betliar-stavba/",
-     "typ": "odkaz",
-     "znakov": 2121
-    }
-   ],
-   "chyba": "",
-   "znakov": 28914,
-   "subor": "data/detaily/2026-12-24/cfd190bdb3d9.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-obce-betliar-14122026-497.html Zápisnica z 2. zasadnutia obecného zastupiteľstva obce Betliar 1",
-     "teľstva obce Betliar 14.12.2026 Zápisnica z 2. zasadnutia obecného zastupiteľstva dňa 14.12.2026 Typ: P",
-     "e-mailov Chcem sa zaregistrovať Virtuálny cintorín Reklama Objednanie ubytovania v chatovej osade Geoportá"
-    ],
-    "financovanie": [
-     "dotácie pre Albatros Tour Betliar (stav: podpísaná dohoda o pridelení dotácie a dotácia vyplatená); 344-9/2026 projektový zámer \"Zabezpečenie PD na",
-     "financovanie; 345-9/2026 na projektovom zámere pre výzvu na rekonštrukciu miestnych komunikácií pokračujeme; nesplnené sú uznesenia č. ___ (dôvod: ___).",
-     "nenávratné finančné príspevky na investície na rekonštrukciu budovy obecného úradu a dostavbu ČOV Betliar, preto bol upravený rozpočet v časti kapitálové príjmy a kapitá"
-    ],
-    "stavebny_zamer": [
-     "stavebnom zámere rekonštrukcia ZŠ Betliar na viacúčelové zariadenie\" bol podaný a bol schválený MIRRI, dohoda podpísaná 10.12.2026 v plnení pokračujú uznesenia č. IČO: 00328103"
-    ]
-   }
-  },
-  {
-   "id": "74a0b4e518f1",
+   "id": "c26d9a78a883",
    "zdroj": "web obce",
    "obec": "Bukovce",
    "okres": "Stropkov",
    "title": "Nový text na stránke",
-   "url": "https://www.obecbukovce.sk/zmluvy",
+   "url": "https://www.obecbukovce.sk/samosprava",
    "subory": [
     {
-     "url": "https://www.obecbukovce.sk/zmluvy",
+     "url": "https://www.obecbukovce.sk/samosprava",
      "typ": "stránka",
-     "znakov": 2802
+     "znakov": 790
     }
    ],
    "chyba": "",
-   "znakov": 2848,
-   "subor": "data/detaily/2026-12-24/74a0b4e518f1.txt",
+   "znakov": 840,
+   "subor": "data/detaily/2026-12-25/c26d9a78a883.txt",
    "kluc": {
     "kontakt": [
-     "teľ platcom DPH, cena je vrátane DPH. 1 2 3 4 5 ... 17 » načítať ďalšie ... Generované portálom Uradne.s",
      "teľstva 10.12.2026 Vyhlásenie karantény - výskyt Krasoňa jaseňového 10.12.2026 Krásy našej obce 700-roč"
-    ],
-    "financovanie": [
-     "dotácie č. 2026/1167 Rekonštrukcia svadobnej miestnosti na obecnom úrade Bukovce Odb.: Obec Bukovce Dod.: Ministerstvo financií SR 8 949 € Dodatok",
-     "financované formou dotácie na projekty s prostriedkov Modernizačného fondu na podporu investícií. Odb.: Obec Bukovce Dod.: Metrostav Slovakia a.s. 1 82",
-     "dotácie Vybavenie Obecného domu Bukovce pre kultúrno-spoločenské aktivity Odb.: Obec Bukovce Dod.: Prešovský samosprávny kraj 3 000 € Zmluva o diel"
-    ],
-    "stavebny_zamer": [
-     "Stavebný zámer a Projekt stavby Odb.: Obec Bukovce Dod.: doc. Ing. Martina Zeleňáková, PhD. 8 420 € Zmluva č. 1256/2026/OPR o poskytnutí dotácie Vybavenie Obecného domu Bukov"
-    ],
-    "dodavatel": [
-     "dodávateľ platcom DPH, cena je vrátane DPH. 1 2 3 4 5 ... 17 » načítať ďalšie ... Generované portálom Uradne.sk Úradné hodiny Pond"
-    ]
-   }
-  },
-  {
-   "id": "23f3d43bf88d",
-   "zdroj": "web obce",
-   "obec": "Bušovce",
-   "okres": "Kežmarok",
-   "title": "Zverejnenie VZN č.1/2026 po zasadnutí obecného zastupiteľstva",
-   "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/zverejnenie-vzn-c1-2026-po-zasadnuti-obecneho-zastupitelstva-403.html?kshow=2",
-   "subory": [
-    {
-     "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/zverejnenie-vzn-c1-2026-po-zasadnuti-obecneho-zastupitelstva-403.html?kshow=2",
-     "typ": "stránka",
-     "znakov": 1445
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah389_1.pdf&original=Zverejnenie_VZN_1_2026_po_zasadnuti_OZ.pdf",
-     "typ": "odkaz",
-     "znakov": 2337
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah389_2.pdf&original=VZN_1_2026.pdf",
-     "typ": "odkaz",
-     "znakov": 2980
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah389_3.pdf&original=Priloha_VZN_1_2026.pdf",
-     "typ": "odkaz",
-     "znakov": 44557
-    }
-   ],
-   "chyba": "",
-   "znakov": 47294,
-   "subor": "data/detaily/2026-12-24/23f3d43bf88d.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-403.html?kshow=2 Zverejnenie VZN č.1/2026 po zasadnutí obecného zastupiteľstva - Oficiálna strá",
-     "teľstva Registratúrna značka: TA Číslo registratúrneho záznamu: 68/1/2026 Zverejnenie_VZN_1_2026_po_zas",
-     "tel.: 052/4591620 email: starosta@obecbusovce.sk Úradné hodiny PO: 8:00 - 12:00, 13:00 - 15:00 UT: nestrá"
-    ],
-    "stavebny_zamer": [
-     "stavebné zámery spevnenia brehov koryta toku Biela pre zabezpečenie adekvátnej protipovodňovej ochrany proti Q100 ročnej veľkej vode. 6. Zásady a regulatívy starostlivosti o ž"
-    ]
-   }
-  },
-  {
-   "id": "af9bcca839e1",
-   "zdroj": "web obce",
-   "obec": "Bušovce",
-   "okres": "Kežmarok",
-   "title": "Zverejnenie návrhu VZN o ktorom má rokovať obecné zastupiteľstvo",
-   "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/zverejnenie-navrhu-vzn-o-ktorom-ma-rokovat-obecne-zastupitelstvo-399.html?kshow=2",
-   "subory": [
-    {
-     "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/zverejnenie-navrhu-vzn-o-ktorom-ma-rokovat-obecne-zastupitelstvo-399.html?kshow=2",
-     "typ": "stránka",
-     "znakov": 1533
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah385_1.pdf&original=Zverejnenie_navrhu_VZN_pred_zasadnutim_OZ.pdf",
-     "typ": "odkaz",
-     "znakov": 2794
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah385_2.pdf&original=Navrh_VZN.pdf",
-     "typ": "odkaz",
-     "znakov": 3238
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah385_3.pdf&original=Priloha_navrhu_VZN.pdf",
-     "typ": "odkaz",
-     "znakov": 44544
-    }
-   ],
-   "chyba": "",
-   "znakov": 48103,
-   "subor": "data/detaily/2026-12-24/af9bcca839e1.txt",
-   "kluc": {
-    "kontakt": [
-     "telstvo-399.html?kshow=2 Zverejnenie návrhu VZN o ktorom má rokovať obecné zastupiteľstvo - Oficiálna s",
-     "teľstvo Registratúrna značka: TA Číslo registratúrneho záznamu: 54/1/2026 Zverejnenie_navrhu_VZN_pred_z",
-     "tel.: 052/4591620 email: starosta@obecbusovce.sk Úradné hodiny PO: 8:00 - 12:00, 13:00 - 15:00 UT: nestrá"
-    ],
-    "stavebny_zamer": [
-     "stavebné zámery spevnenia brehov koryta toku Biela pre zabezpečenie adekvátnej protipovodňovej ochrany proti Q100 ročnej veľkej vode. 6. Zásady a regulatívy starostlivosti o ž"
-    ]
-   }
-  },
-  {
-   "id": "4070337d8153",
-   "zdroj": "web obce",
-   "obec": "Bušovce",
-   "okres": "Kežmarok",
-   "title": "Pozvánka na zasadnutie obecného zastupiteľstva",
-   "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/pozvanka-na-zasadnutie-obecneho-zastupitelstva-401.html?kshow=2",
-   "subory": [
-    {
-     "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/pozvanka-na-zasadnutie-obecneho-zastupitelstva-401.html?kshow=2",
-     "typ": "stránka",
-     "znakov": 1183
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah387_1.pdf&original=Pozv%C3%A1nka%20Apr%C3%ADl%202026.pdf",
-     "typ": "odkaz",
-     "znakov": 1332
-    },
-    {
-     "url": "https://www.obecbusovce.sk/obec/uzemny-plan-obce-busovce/",
-     "typ": "odkaz",
-     "znakov": 2797
-    }
-   ],
-   "chyba": "",
-   "znakov": 5653,
-   "subor": "data/detaily/2026-12-24/4070337d8153.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-401.html?kshow=2 Pozvánka na zasadnutie obecného zastupiteľstva - Oficiálna stránka obce Bušovc",
-     "teľstva Pozvánka Apríl 2026.pdf Typ: PDF dokument, Veľkosť: 138.65 kB Vyvesené: 26. 3. 2026 Dátum zvese",
-     "tel.: 052/4591620 email: starosta@obecbusovce.sk Úradné hodiny PO: 8:00 - 12:00, 13:00 - 15:00 UT: nestrá"
-    ],
-    "financovanie": [
-     "dotáciu z Environmentálneho fondu 8. Rôzne 9. Záver Daniel Jurek starosta obce ____________________________________________________________________"
-    ]
-   }
-  },
-  {
-   "id": "ce4bd7e0781b",
-   "zdroj": "web obce",
-   "obec": "Bušovce",
-   "okres": "Kežmarok",
-   "title": "Uznesenia zo zasadnutia OZ dňa 1.4.2026",
-   "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/uznesenia-zo-zasadnutia-oz-dna-142026-402.html?kshow=2",
-   "subory": [
-    {
-     "url": "https://www.obecbusovce.sk/zverejnovanie/uradna-tabula/uznesenia-zo-zasadnutia-oz-dna-142026-402.html?kshow=2",
-     "typ": "stránka",
-     "znakov": 1173
-    },
-    {
-     "url": "https://www.obecbusovce.sk/e_download.php?file=/data/uredni_deska/obsah388_1.pdf&original=uznesenia%201.4.2026.pdf",
-     "typ": "odkaz",
-     "znakov": 8149
-    },
-    {
-     "url": "https://www.obecbusovce.sk/obec/uzemny-plan-obce-busovce/",
-     "typ": "odkaz",
-     "znakov": 2837
-    },
-    {
-     "url": "https://www.obecbusovce.sk/samosprava/zapisnice-a-uznesenia/",
-     "typ": "odkaz",
-     "znakov": 2908
-    }
-   ],
-   "chyba": "",
-   "znakov": 15459,
-   "subor": "data/detaily/2026-12-24/ce4bd7e0781b.txt",
-   "kluc": {
-    "kontakt": [
-     "tel.: 052/4591620 email: starosta@obecbusovce.sk Úradné hodiny PO: 8:00 - 12:00, 13:00 - 15:00 UT: nestrá",
-     "teľstva v Bušovciach konaného dňa 1.4.2026 Uznesenie 5/2026 Obecné zastupiteľstvo obce Bušovce s ch v a",
-     "teľstva podľa predloženého návrhu. Hlasovanie: Za: 5 ( Bolcarovičová, Hradická, Mruk, Pattermann, Knape"
-    ],
-    "financovanie": [
-     "dotáciu z Environmentálneho fondu na nákup traktora a príslušenstva k traktoru vo výške 700 eur. Hlasovanie: Za: 5 ( Bolcarovičová, Hradická, Mruk,",
-     "dotácie z Environmentálneho fondu vo výške 33 785,00 EUR (v súlade s bodom č. 1) na financovanie Projektu; 3. zabezpečenie finančných prostriedkov",
-     "financovanie Projektu, a to minimálne vo výške 1 % z oprávnených nákladov Projektu a ich použitie na spolufinancovanie Projektu; 4. návrh zmluvy o posky"
-    ]
-   }
-  },
-  {
-   "id": "b40123c629b4",
-   "zdroj": "web obce",
-   "obec": "Dravce",
-   "okres": "Levoča",
-   "title": "Zápisnica OZ 09.12.2026",
-   "url": "https://www.obecdravce.sk/modules/file_storage/download.php?file=54bf811a%7C718",
-   "subory": [
-    {
-     "url": "https://www.obecdravce.sk/modules/file_storage/download.php?file=54bf811a%7C718",
-     "typ": "dokument",
-     "znakov": 37222
-    }
-   ],
-   "chyba": "",
-   "znakov": 37222,
-   "subor": "data/detaily/2026-12-24/b40123c629b4.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva obce Dravce zo dňa 09.12.2026 Prítomní : Mgr. Peter Faltin – starosta obce Ing. Eva Bajtošová –",
-     "teľka Mgr. Pavlína Zelená - ekonómka Neprítomní : Hostia: Ján Bašista Pavol Bednár Veronika Šarišská Mg",
-     "teľa a overovateľov zápisnice. 3. Schválenie programu zasadnutia. 4. Kontrola plnenia uznesení. 5. Žiad"
-    ],
-    "financovanie": [
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. 13. Správa hlavnej kontrolórky o vykonane",
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. 14. Správa hlavnej kontrolórky o vykonane",
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. V rámci diskusie sa poslanec Ing. Adrián"
-    ]
-   }
-  },
-  {
-   "id": "ce6edc95998f",
-   "zdroj": "web obce",
-   "obec": "Dravce",
-   "okres": "Levoča",
-   "title": "Zápisnica z 5. zasadnutia obecného zastupiteľstva obce Dravce zo dňa 09. decembra 2026",
-   "url": "https://www.obecdravce.sk/zverejnovanie/uradna-tabula/zapisnica-z-5-zasadnutia-obecneho-zastupitelstva-obce-dravce-zo-dna-09-decembra-2026-244.html?kshow=20",
-   "subory": [
-    {
-     "url": "https://www.obecdravce.sk/zverejnovanie/uradna-tabula/zapisnica-z-5-zasadnutia-obecneho-zastupitelstva-obce-dravce-zo-dna-09-decembra-2026-244.html?kshow=20",
-     "typ": "stránka",
-     "znakov": 2137
-    },
-    {
-     "url": "https://www.obecdravce.sk/e_download.php?file=/data/uredni_deska/obsah202_1.pdf&original=z%C3%A1pisnica%20OZ%2009.12.2026%20-upr..pdf",
-     "typ": "odkaz",
-     "znakov": 37222
-    },
-    {
-     "url": "https://www.obecdravce.sk/zverejnovanie/strategicke-dokumenty/program-rozvoja-obce-1/",
-     "typ": "odkaz",
-     "znakov": 1951
-    },
-    {
-     "url": "https://www.obecdravce.sk/urad/projekty-obce-1/",
-     "typ": "odkaz",
-     "znakov": 3835
-    }
-   ],
-   "chyba": "",
-   "znakov": 45618,
-   "subor": "data/detaily/2026-12-24/ce6edc95998f.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-obce-dravce-zo-dna-09-decembra-2026-244.html?kshow=20 Zápisnica z 5. zasadnutia obecného zastup",
-     "teľstva obce Dravce zo dňa 09. decembra 2026 - Oficiální stránky obce Dravce Menu ​​ +421 53 459 82 33",
-     "teľstva obce Dravce zo dňa 09. decembra 2026 zápisnica OZ 09.12.2026 -upr..pdf Typ: PDF dokument, Veľko"
-    ],
-    "financovanie": [
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. 13. Správa hlavnej kontrolórky o vykonane",
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. 14. Správa hlavnej kontrolórky o vykonane",
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. V rámci diskusie sa poslanec Ing. Adrián"
-    ]
-   }
-  },
-  {
-   "id": "17fcb3551250",
-   "zdroj": "web obce",
-   "obec": "Dravce",
-   "okres": "Levoča",
-   "title": "21. 12. 2026 Zápisnica z 5. zasadnutia obecného zastupiteľstva obce Dravce zo dňa 09. decembra 2026 Úradná tabuľa",
-   "url": "https://www.obecdravce.sk/zverejnovanie/uradna-tabula/zapisnica-z-5-zasadnutia-obecneho-zastupitelstva-obce-dravce-zo-dna-09-decembra-2026-244.html",
-   "subory": [
-    {
-     "url": "https://www.obecdravce.sk/zverejnovanie/uradna-tabula/zapisnica-z-5-zasadnutia-obecneho-zastupitelstva-obce-dravce-zo-dna-09-decembra-2026-244.html",
-     "typ": "stránka",
-     "znakov": 2137
-    },
-    {
-     "url": "https://www.obecdravce.sk/e_download.php?file=/data/uredni_deska/obsah202_1.pdf&original=z%C3%A1pisnica%20OZ%2009.12.2026%20-upr..pdf",
-     "typ": "odkaz",
-     "znakov": 37222
-    },
-    {
-     "url": "https://www.obecdravce.sk/zverejnovanie/strategicke-dokumenty/program-rozvoja-obce-1/",
-     "typ": "odkaz",
-     "znakov": 1951
-    },
-    {
-     "url": "https://www.obecdravce.sk/zverejnovanie/uradna-tabula/",
-     "typ": "odkaz",
-     "znakov": 2172
-    }
-   ],
-   "chyba": "",
-   "znakov": 43953,
-   "subor": "data/detaily/2026-12-24/17fcb3551250.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-obce-dravce-zo-dna-09-decembra-2026-244.html Zápisnica z 5. zasadnutia obecného zastupiteľstva",
-     "teľstva obce Dravce zo dňa 09. decembra 2026 zápisnica OZ 09.12.2026 -upr..pdf Typ: PDF dokument, Veľko",
-     "telefóne Viac o aplikácii Stiahnite si našu mobilnú aplikáciu na Adresa Obec Dravce Dravce č. 27 053 14 Dra"
-    ],
-    "financovanie": [
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. 13. Správa hlavnej kontrolórky o vykonane",
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. 14. Správa hlavnej kontrolórky o vykonane",
-     "dotáciu z výzvy ,,Výstavba a modernizácia miestnych komunikácií v obciach do 1000 obyvateľov (vrátane) “. V rámci diskusie sa poslanec Ing. Adrián"
-    ]
-   }
-  },
-  {
-   "id": "2d0369fdb4fa",
-   "zdroj": "web obce",
-   "obec": "Gemerská Panica",
-   "okres": "Rožňava",
-   "title": "Nový text na stránke",
-   "url": "https://www.gemerskapanica.sk/archiv-zmluv",
-   "subory": [
-    {
-     "url": "https://www.gemerskapanica.sk/archiv-zmluv",
-     "typ": "stránka",
-     "znakov": 7506
-    },
-    {
-     "url": "https://www.gemerskapanica.sk/files/2021-12-21-145409-Zmluva_o_poskytnut___dot__cie_-_detsk___ihrisko.pdf",
-     "typ": "odkaz",
-     "znakov": 8
-    },
-    {
-     "url": "https://www.gemerskapanica.sk/files/2021-12-02-142217-Zmluva_-_GEMERSKA_PANICA_2021.pdf",
-     "typ": "odkaz",
-     "znakov": 10474
-    }
-   ],
-   "chyba": "",
-   "znakov": 18261,
-   "subor": "data/detaily/2026-12-24/2d0369fdb4fa.txt",
-   "kluc": {
-    "kontakt": [
-     "Telekom 30.11.2016 Kupna zmluva Pasternák Ladislav ml. 10.11.2016 Zmluva FIBOS, s.r.o. 02.11.2016 Zmluv",
-     "tel 14.10.2016 Dodatok ku zmluve Slovakia energy 13.10.2016 Kúpna zmluva Bariová a Bari Jozef 05.10.2016",
-     "teľ: Ing. Irena Petrášová, certifikovaný audítor, č. licencie 712 Nám. Mieru 10 045 01 Moldava nad Bodvo"
-    ],
-    "financovanie": [
-     "dotácie na projekt - rekonštrukcia ciest Dátum vyvesenia: 23.12.2021 Zmluva o poskytnutí dotácie - detské ihrisko | 4.11 Mb Dátum vyvesenia: 21.12.",
-     "dotácií 06.02.2017 Kúpná zmluva Garajová 2 01.02.2017 Zmluva Kárasz 29.12.2016 Zmluva Dátové centrum obcí a miest 29.12.2016 Zmluva o uverejnení in",
-     "financovaním terorizmu a o zmene a doplnení niektorých zákonov (ďalej len zákon č.297/2008 Z.z.) má dodávateľ ako povinná osoba postavenie prevádzkovate"
-    ],
-    "dodavatel": [
-     "Dodávateľ: Ing. Irena Petrášová, certifikovaný audítor, č. licencie 712 Nám. Mieru 10 045 01 Moldava nad Bodvou IČO: 32 698 771 DI",
-     "dodávateľ“ ) Odberateľ: Obec Gemerská Panica Gemerská Panica č. 260 Zastúpená : Michal Fedor - starosta IČO : 00 318 698 ( ďalej",
-     "Dodávateľ sa zaväzuje zabezpečiť pre odberateľa v zmysle tejto zmluvy : a) audit účtovnej závierky zostavenej k 31.12.2020 podľa z"
-    ]
-   }
-  },
-  {
-   "id": "0de85227ff75",
-   "zdroj": "web obce",
-   "obec": "Hanušovce Nad Topľou",
-   "okres": "Vranov nad Topľou",
-   "title": "Nový text na stránke",
-   "url": "https://www.hanusovce.sk/samosprava-a-urad/mestske-zastupitelstvo-1/zasadania-msz/",
-   "subory": [
-    {
-     "url": "https://www.hanusovce.sk/samosprava-a-urad/mestske-zastupitelstvo-1/zasadania-msz/",
-     "typ": "stránka",
-     "znakov": 28015
-    },
-    {
-     "url": "https://www.hanusovce.sk/",
-     "typ": "odkaz",
-     "znakov": 4508
-    },
-    {
-     "url": "https://www.hanusovce.sk/data/kontakty/zasedani/pozvanka-msz-16-12-2025.pdf",
-     "typ": "odkaz",
-     "znakov": 1908
-    },
-    {
-     "url": "https://www.hanusovce.sk/data/kontakty/zasedani/pozvanka-msz-2-12-2025.pdf",
-     "typ": "odkaz",
-     "znakov": 1211
-    }
-   ],
-   "chyba": "",
-   "znakov": 35950,
-   "subor": "data/detaily/2026-12-24/0de85227ff75.txt",
-   "kluc": {
-    "kontakt": [
-     "telstvo-1/zasadania-msz/ Zasadania MsZ - Oficiálné stránky mesta Hanušovce nad Topľou Rovno na obsah Ro",
-     "teľstva Mestské zastupiteľstvo 2024 Zasadania za rok 2026 Zasadnutie mestského zastupiteľstva č. 4/2026",
-     "teľstva č. 3/2026 Dátum konania: 14. 12. 2026 Pozvánka: Pozvánka MsZ 14. 12. 2026.pdf [PDF] Uznesenie:"
-    ],
-    "financovanie": [
-     "financovaný z prostriedkov Fondu na podporu cestovného ruchu“ Ministerstvo cestovného ruchu a športu ,,Skvalitnenie športovej infraštruktúry v areáli"
-    ]
-   }
-  },
-  {
-   "id": "985c70c4a244",
-   "zdroj": "web obce",
-   "obec": "Inovce",
-   "okres": "Sobrance",
-   "title": "Nový text na stránke",
-   "url": "https://www.inovce.sk/zmluvy",
-   "subory": [
-    {
-     "url": "https://www.inovce.sk/zmluvy",
-     "typ": "stránka",
-     "znakov": 1774
-    },
-    {
-     "url": "https://www.inovce.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226103",
-     "typ": "odkaz",
-     "znakov": 835
-    },
-    {
-     "url": "https://www.inovce.sk/",
-     "typ": "odkaz",
-     "znakov": 2543
-    },
-    {
-     "url": "https://www.inovce.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=217212",
-     "typ": "odkaz",
-     "znakov": 728
-    }
-   ],
-   "chyba": "",
-   "znakov": 6140,
-   "subor": "data/detaily/2026-12-24/985c70c4a244.txt",
-   "kluc": {
-    "kontakt": [
-     "teľnosti Odb.: Obec Inovce Dod.: Milan Stanko 0 € 26/42/010/35 Záväzok organizátora realizovať činnosť",
-     "teľného majetku Odb.: Obec Inovce Dod.: KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group 129.62 € 26191",
-     "teľ platcom DPH, cena je vrátane DPH. 1 2 3 4 5 ... 6 » načítať ďalšie ... Generované portálom Uradne.sk"
-    ],
-    "financovanie": [
-     "Dotácie Odb.: Obec Inovce Dod.: Environmentálny fond 314 092 € 2026/841-HM bezodplatný prevod vlastníckeho práva Odb.: Obec Inovce Dod.: Ministerst",
-     "DOTÁCIE Predmet Poskytnutie podpory z Fondu formou Dotácie Typ zmluvy Hlavná zmluva Dátum zverejnenia 09-10-2026 Suma s DPH* 314092 Mena € Dátum uz"
-    ],
-    "dodavatel": [
-     "dodávateľ platcom DPH, cena je vrátane DPH. 1 2 3 4 5 ... 6 » načítať ďalšie ... Generované portálom Uradne.sk === ODKAZ https://w",
-     "Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky, IČO: 50349287, Adresa: Pribinova 4",
-     "dodávateľ platcom DPH, cena je vrátane DPH. zoznam zmlúv Generované portálom Uradne.sk === ODKAZ https://www.inovce.sk/ Obec Inovc"
-    ]
-   }
-  },
-  {
-   "id": "93a86ae1294c",
-   "zdroj": "web obce",
-   "obec": "Inovce",
-   "okres": "Sobrance",
-   "title": "Poskytnutie regionálneho príspevku, projekt: „Rekonštrukcia obecného rozhlasu v obci Inovce“",
-   "url": "https://www.inovce.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226103",
-   "subory": [
-    {
-     "url": "https://www.inovce.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226103",
-     "typ": "stránka",
-     "znakov": 835
-    },
-    {
-     "url": "https://www.uradne.sk/user/contract/file/1624046",
-     "typ": "odkaz",
-     "znakov": 60000
-    },
-    {
-     "url": "https://www.inovce.sk/",
-     "typ": "odkaz",
-     "znakov": 2543
-    },
-    {
-     "url": "https://www.inovce.sk/obec-v-cislach",
-     "typ": "odkaz",
-     "znakov": 382
-    }
-   ],
-   "chyba": "",
-   "znakov": 43997,
-   "subor": "data/detaily/2026-12-24/93a86ae1294c.txt",
-   "kluc": {
-    "kontakt": [
-     "teľ : Obec Inovce, IČO: 00325228, Adresa: Inovce 28, Mesto: Inovce, PSČ: 07264 Dodávateľ : Ministerstvo i",
-     "teľ platcom DPH, cena je vrátane DPH. zoznam zmlúv Generované portálom Uradne.sk === ODKAZ https://www.u",
-     "teľ: Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky Sídlo: Pribinov"
-    ],
-    "financovanie": [
-     "financovaný alebo spolufinancovaný aj z iných verejných alebo súkromných zdrojov, prijímateľ je povinný zabezpečiť, aby nedošlo k dvojitému financovani",
-     "financovania vyplývajúce z príslušnej podporovanej aktivity, Výzvy alebo iného finančného nástroja tým nie sú dotknuté. 4. Po preskúmaní splnenia podmie",
-     "financovaného z kapitoly Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky na základe schválenej žiadosti o poskytnutie"
-    ],
-    "dodavatel": [
-     "Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky, IČO: 50349287, Adresa: Pribinova 4",
-     "dodávateľ platcom DPH, cena je vrátane DPH. zoznam zmlúv Generované portálom Uradne.sk === ODKAZ https://www.uradne.sk/user/contra",
-     "dodávateľa tovarov, služieb a stavebných prác v podporenom projekte; o) Vyúčtovanie – vyčíslenie a zdokumentovanie skutočných nákla"
     ]
    }
   },
@@ -785,7 +72,7 @@
     {
      "url": "https://www.obecjablon.sk/dokumenty/",
      "typ": "stránka",
-     "znakov": 102342
+     "znakov": 102315
     },
     {
      "url": "https://www.obecjablon.sk/wp-content/uploads/2025/03/Vseobecne-zavazne-nariadenie-obce-o-parkovani-NAVRH.pdf",
@@ -805,7 +92,7 @@
    ],
    "chyba": "",
    "znakov": 88495,
-   "subor": "data/detaily/2026-12-24/571c347691a8.txt",
+   "subor": "data/detaily/2026-12-25/571c347691a8.txt",
    "kluc": {
     "kontakt": [
      "teľstva v obci Jabloň Prípona súboru: pdf 20-03-2020 Veľkosť súboru: 94 kB Opatrenia prevádzky a HP od",
@@ -830,7 +117,7 @@
     {
      "url": "https://www.obecjablon.sk/dokumenty/",
      "typ": "stránka",
-     "znakov": 102319
+     "znakov": 102348
     },
     {
      "url": "https://www.obecjablon.sk/wp-content/uploads/2025/03/Vseobecne-zavazne-nariadenie-obce-o-parkovani-NAVRH.pdf",
@@ -850,7 +137,7 @@
    ],
    "chyba": "",
    "znakov": 88495,
-   "subor": "data/detaily/2026-12-24/6f6e7ca21b84.txt",
+   "subor": "data/detaily/2026-12-25/6f6e7ca21b84.txt",
    "kluc": {
     "kontakt": [
      "teľstva v obci Jabloň Prípona súboru: pdf 20-03-2020 Veľkosť súboru: 94 kB Opatrenia prevádzky a HP od",
@@ -861,88 +148,6 @@
      "STAVEBNÝ ZÁMER Prípona súboru: pdf 19-02-2026 Veľkosť súboru: 75 kB DOPLNENIE PODANIA Prípona súboru: pdf 19-02-2026 Veľkosť súboru: 703 kB Metodické usmernenie k ustanovenia",
      "začatí konania – výrub drevín Prípona súboru: pdf 03-06-2022 Veľkosť súboru: 52 kB Oznámenia o začatí konania podľa §82 ods.7zák.č.543/2002 Z.z. o chr. príír a kraj.. Oznámen",
      "začatí konania podľa § 82 ods. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov Prípona súboru: pdf 04-03-2021 Veľkosť súboru: 271 kB Oznáme"
-    ]
-   }
-  },
-  {
-   "id": "66c143c59849",
-   "zdroj": "web obce",
-   "obec": "Jakubovany",
-   "okres": "Sabinov",
-   "title": "ÚPO Jakubovany - Zadanie, Návrh zadania na prerokovanie",
-   "url": "https://www.obecjakubovany.sk/obecny-urad/uradna-tabula/upo-jakubovany-zadanie-navrh-zadania-na-prerokovanie-164.html",
-   "subory": [
-    {
-     "url": "https://www.obecjakubovany.sk/obecny-urad/uradna-tabula/upo-jakubovany-zadanie-navrh-zadania-na-prerokovanie-164.html",
-     "typ": "stránka",
-     "znakov": 4247
-    },
-    {
-     "url": "https://www.obecjakubovany.sk/e_download.php?file=/data/uredni_deska/obsah127_1.pdf&original=Jakubovany_Zadanie_UPN_O_navrh_na_prerokovanie.pdf",
-     "typ": "odkaz",
-     "znakov": 19791
-    },
-    {
-     "url": "https://www.obecjakubovany.sk/",
-     "typ": "odkaz",
-     "znakov": 10563
-    },
-    {
-     "url": "https://www.obecjakubovany.sk/obecny-urad/program-hospodarskeho-rozvoja-a-socialneho-rozvoja-obce-jakubovany-2024-2027-s-platnostou-do-roku-2030/",
-     "typ": "odkaz",
-     "znakov": 4266
-    }
-   ],
-   "chyba": "",
-   "znakov": 39354,
-   "subor": "data/detaily/2026-12-24/66c143c59849.txt",
-   "kluc": {
-    "kontakt": [
-     "teľov, domov a bytov 2021 Projekty Oznámenie funkcií, zamestnaní, činnosti a majetkových pomerov Progra",
-     "teľstva Uznesenia Zápisnica Pozvánka na OZ Zverejňovanie Zmluvy, Faktúry, Objednávky VZN Archív FZO Fak"
-    ]
-   }
-  },
-  {
-   "id": "b263b1f2ea31",
-   "zdroj": "web obce",
-   "obec": "Jakubovany",
-   "okres": "Sabinov",
-   "title": "Nový text na stránke",
-   "url": "https://www.obecjakubovany.sk/obecny-urad/dokumenty-na-stiahnutie/",
-   "subory": [
-    {
-     "url": "https://www.obecjakubovany.sk/obecny-urad/dokumenty-na-stiahnutie/",
-     "typ": "stránka",
-     "znakov": 5753
-    },
-    {
-     "url": "https://www.obecjakubovany.sk/modules/file_storage/download.php?file=ac85fd06%7C74",
-     "typ": "odkaz",
-     "znakov": 4421
-    },
-    {
-     "url": "https://www.obecjakubovany.sk/modules/file_storage/download.php?file=8a06c1ad%7C76",
-     "typ": "odkaz",
-     "znakov": 5952
-    },
-    {
-     "url": "https://www.obecjakubovany.sk/modules/file_storage/download.php?file=a8396395%7C70",
-     "typ": "odkaz",
-     "znakov": 5483
-    }
-   ],
-   "chyba": "",
-   "znakov": 21973,
-   "subor": "data/detaily/2026-12-24/b263b1f2ea31.txt",
-   "kluc": {
-    "kontakt": [
-     "teľov, domov a bytov 2021 Projekty Oznámenie funkcií, zamestnaní, činnosti a majetkových pomerov Progra",
-     "teľstva Uznesenia Zápisnica Pozvánka na OZ Zverejňovanie Zmluvy, Faktúry, Objednávky VZN Archív FZO Fak"
-    ],
-    "dodavatel": [
-     "Dodávateľ stavebných prác: .......................................................................................................",
-     "dodávateľsky: ............................................................................................. - termín začatie: ......."
     ]
    }
   },
@@ -962,7 +167,7 @@
    ],
    "chyba": "",
    "znakov": 30065,
-   "subor": "data/detaily/2026-12-24/386e4d2aca47.txt",
+   "subor": "data/detaily/2026-12-25/386e4d2aca47.txt",
    "kluc": {
     "kontakt": [
      "teľstvo Poslanci, komisie, účasť poslancov Zápisnice a uznesenia OZ Hlasovanie poslancov a výpis z uzne",
@@ -975,362 +180,23 @@
    }
   },
   {
-   "id": "f3f7ec90d97d",
-   "zdroj": "web obce",
-   "obec": "Kečovo",
-   "okres": "Rožňava",
-   "title": "23.12.2026 o 17:14 Návrh rozpočtu na rok 2027, 2028 a 2029 / A 2027-es, 2028-as és a 2029-es évi költségvetési javaslat További információkat a csatolt dokumentumban talál.",
-   "url": "https://www.kecovo.sk/novinka/147013/navrh-rozpoctu-na-rok-2027-2028-a-2029-a-2027-es-2028-as-es-a-2029-es-evi-koltsegvetesi-javaslat",
-   "subory": [
-    {
-     "url": "https://www.kecovo.sk/novinka/147013/navrh-rozpoctu-na-rok-2027-2028-a-2029-a-2027-es-2028-as-es-a-2029-es-evi-koltsegvetesi-javaslat",
-     "typ": "stránka",
-     "znakov": 5528
-    },
-    {
-     "url": "https://www.kecovo.sk/data/news_files/kecovo.sk/147013/priloha_k_rozpoctu_2027-kontokorent.pdf",
-     "typ": "odkaz",
-     "znakov": 3844
-    },
-    {
-     "url": "https://www.kecovo.sk/data/news_files/kecovo.sk/147013/priloha_k_rozpoctu_2027-bankovy-uver-vvs.pdf",
-     "typ": "odkaz",
-     "znakov": 2441
-    },
-    {
-     "url": "https://www.kecovo.sk/data/news_files/kecovo.sk/147013/navrh-rozpoctu-obce-kecovo-na-roky-2027-2029.pdf",
-     "typ": "odkaz",
-     "znakov": 42240
-    }
-   ],
-   "chyba": "",
-   "znakov": 52294,
-   "subor": "data/detaily/2026-12-24/f3f7ec90d97d.txt",
-   "kluc": {
-    "kontakt": [
-     "telezettség elismeréséről és törlesztési ütemtervről. 9.12.2026 o 13:01 Nebezpečné kozmetické výrobky.",
-     "e-mailovú adresu sme poslali potvrdzovací e-mail s odkazom. Kliknutím na odkaz definitívne potvrdíte svoj",
-     "e-mailového newsletteru budeme zbierať a spracovávať len vašu e-mailovú adresu. Vaše osobné údaje budú ulo"
-    ],
-    "financovanie": [
-     "dotácia na stravu 697.20 684.60 0.00 0.00 0.00 0.00 09.1.1.1 312012 111 Zo štát.rozp. - transfér OÚ KE/výchova a vzdel.MŠ 24 785.00 37 128.00 0.00",
-     "Dotácia MIRRI- oplotenie ihriska domica 0.00 0.00 1 610.83 1 610.83 0.00 0.00 *2 2-kapitálový rozpočet 34 434.78 0.00 1 610.83 1 610.83 0.00 0.00 3",
-     "dotácia na stravu v MŠ 89.60 263.20 0.00 0.00 0.00 0.00 09.1.2.1 632002 41 Vodné, stočné 0.00 49.81 100.00 100.00 100.00 130.00 09.1.2.1 632003 111"
-    ],
-    "stavebny_zamer": [
-     "stavebny zamer - rozhodnutie - verejna vyhlaska További információkat a csatolt dokumentumban talál. 23.12.2026 o 17:14 Návrh rozpočtu na rok 2027, 2028 a 2029 / A 2027-es, 2"
-    ]
-   }
-  },
-  {
-   "id": "7604ddffc9ea",
-   "zdroj": "web obce",
-   "obec": "Kluknava",
-   "okres": "Gelnica",
-   "title": "Nový text na stránke",
-   "url": "https://www.kluknava.sk/zverejnovanie/uradna-tabula/",
-   "subory": [
-    {
-     "url": "https://www.kluknava.sk/zverejnovanie/uradna-tabula/",
-     "typ": "stránka",
-     "znakov": 20259
-    },
-    {
-     "url": "https://www.kluknava.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-dominik-bodnar-1550.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 4416
-    },
-    {
-     "url": "https://www.kluknava.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-buchlakova-sofia-1464.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 4387
-    },
-    {
-     "url": "https://www.kluknava.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-peter-hanko-1364.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 4363
-    }
-   ],
-   "chyba": "",
-   "znakov": 33867,
-   "subor": "data/detaily/2026-12-24/7604ddffc9ea.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva obce Kluknava Vyvesené: 21. 12. 2026 Zámer prevodu nehnuteľného majetku obce Kluknava Vyvesené:",
-     "teľného majetku obce Kluknava Vyvesené: 18. 12. 2026 Zámer prevodu nehnuteľného majetku obce Kluknava V",
-     "TEĽSTVA NA DEŇ 16.12.2026 Vyvesené: 10. 12. 2026 NÁVRH rozpočtu obce Kluknava na roky 2027-2029 - PRÍJM"
-    ],
-    "financovanie": [
-     "Dotácie na obnovu domov - Obnov dom mini plus Vyvesené: 23. 2. 2026 Dátum zvesenia: 30. 6. 2026 Oznámenie o uložení zásielky - Buchláková Sofia Vyv",
-     "financovaní škôl a školských zariadení zriadených na území obce Vyvesené: 16. 11. 2021 Návrh plánu kontrolnej činnosti hlavného kontrolóra Obce Kluknav",
-     "dotácií z rozpočtu obce Vyvesené: 22. 9. 2021 Zverejnenie zámeru priameho predaja obce Kluknava Vyvesené: 21. 9. 2021 Eurobus a.s. - možnosť podani"
-    ],
-    "stavebny_zamer": [
-     "začatí konania vo veci vydania rozhodnutia na výrub drevín Vyvesené: 10. 10. 2022 Pozvánka na XVIII. zasadnutie obecného zastupiteľstva obce Kluknava na deň 29.09.2022 Vyvese"
-    ]
-   }
-  },
-  {
-   "id": "c82d055c85b5",
-   "zdroj": "web obce",
-   "obec": "Kobyly",
-   "okres": "Bardejov",
-   "title": "2026-09-03 Zápisnica zo zasadnutia OZ | 0.3 Mb",
-   "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130329-Z__pisnica_OZ_3.9.2026.pdf",
-   "subory": [
-    {
-     "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130329-Z__pisnica_OZ_3.9.2026.pdf",
-     "typ": "dokument",
-     "znakov": 10267
-    }
-   ],
-   "chyba": "",
-   "znakov": 10267,
-   "subor": "data/detaily/2026-12-24/c82d055c85b5.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Obce Kobyly konaného dňa 03.09.2026 v sále KD Kobyly Prítomní: -Radoslav Findiš, Marcel Harom,",
-     "teľa a overovateľov zápisnice 3. Schválenie programu 4. Informácia o plnení uznesení zo zasadnutia OZ d",
-     "teľstva (ďalej OZ) otvoril a viedol Ing. Jozef Šoltys – starosta obce a privítal všetkých prítomných. S"
-    ],
-    "financovanie": [
-     "financovanie spodnej sály a úhradu prvku na detské ihrisko. Prebehla diskusia čo všetko zahŕňa predmetné rozpočtové opatrenie. Následne dal starosta obc",
-     "dotácia už prišla takisto aj zmluva, taktiež ich informoval, že ak by to chceli stihnúť v termíne, v ktorom to plánovali, tak to nie je možne, z dô"
-    ]
-   }
-  },
-  {
-   "id": "4ed51356d7f6",
-   "zdroj": "web obce",
-   "obec": "Kobyly",
-   "okres": "Bardejov",
-   "title": "2026-03-27 Zápisnica zo zasadnutia OZ | 0.6 Mb",
-   "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130107-Z__pisnica_27.03.2026.pdf",
-   "subory": [
-    {
-     "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130107-Z__pisnica_27.03.2026.pdf",
-     "typ": "dokument",
-     "znakov": 17982
-    }
-   ],
-   "chyba": "",
-   "znakov": 17982,
-   "subor": "data/detaily/2026-12-24/4ed51356d7f6.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Obce Kobyly konaného dňa 27.03.2026 v sále KD Kobyly Prítomní: -Marcel Harom, Ing. Marek Juskan",
-     "teľa a overovateľov zápisnice. 3. Schválenie programu. 4. Kontrola uznesení zo zasadnutia OZ 15.12.2025",
-     "teľstva (ďalej OZ) otvoril a viedol Ing. Jozef Šoltys - starosta obce a privítal všetkých prítomných. K"
-    ]
-   }
-  },
-  {
-   "id": "98d779237d4f",
-   "zdroj": "web obce",
-   "obec": "Kobyly",
-   "okres": "Bardejov",
-   "title": "2026-07-23 Zápisnica zo zasadnutia OZ | 0.29 Mb",
-   "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130412-Z__pisnica_OZ_23.7.2026.pdf",
-   "subory": [
-    {
-     "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130412-Z__pisnica_OZ_23.7.2026.pdf",
-     "typ": "dokument",
-     "znakov": 13162
-    }
-   ],
-   "chyba": "",
-   "znakov": 13162,
-   "subor": "data/detaily/2026-12-24/98d779237d4f.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Obce Kobyly konaného dňa 23.07.2026 v sále KD Kobyly Prítomní: -Radoslav Findiš, Marcel Harom,",
-     "teľa a overovateľov zápisnice 3. Schválenie programu 4. Informácia o plnení uznesení zo zasadnutia OZ d",
-     "teľstva (ďalej OZ) otvoril a viedol Ing. Jozef Šoltys – starosta obce a privítal všetkých prítomných. S"
-    ],
-    "financovanie": [
-     "dotácie do 3/2027. Prebehla krátka rozprava ako by dané schodisko mohlo vyzerať. Odporučilo sa získanie a vypracovanie ponúk na možnú realizáciu re",
-     "dotácie. Pýtal sa na dotáciu, ktorá bola poskytnutá na nahrávanie CD folklórnej skupiny Kobyľan, či je daná suma zahrnutá v predmetnej položke, pre"
-    ]
-   }
-  },
-  {
-   "id": "54b7d7a3cc99",
-   "zdroj": "web obce",
-   "obec": "Kobyly",
-   "okres": "Bardejov",
-   "title": "2026-06-25 Zápisnica zo zasadnutia OZ | 0.63 Mb",
-   "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130208-Z__pisnica_25.06.2026.pdf",
-   "subory": [
-    {
-     "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130208-Z__pisnica_25.06.2026.pdf",
-     "typ": "dokument",
-     "znakov": 17249
-    }
-   ],
-   "chyba": "",
-   "znakov": 17249,
-   "subor": "data/detaily/2026-12-24/54b7d7a3cc99.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Obce Kobyly konaného dňa 25.06.2026 v sále KD Kobyly Prítomní: -Radoslav Findiš, Marcel Harom,",
-     "teľa a overovateľov zápisnice. 3. Schválenie programu. 4. Informácia o plnení uznesení zo zasadnutia OZ",
-     "teľného majetku obce - prerokovanie. 15. Rôzne. 16. Interpelácie poslancov. 1 17. Záver. 1. Otvorenie R"
-    ],
-    "financovanie": [
-     "dotácia vo výške 11.000 EUR na rekonštrukciu hlavného schodiska v budove Obecného úradu. Po krátkej diskusii poslanci OZ odporučili začať s hľadaní",
-     "dotácie z PSK v sume 1.000 EUR na vybavenie komunitného centra. Spoločne sa dohodli, že podrobnosti ohľadom konkrétneho vybavenia sa upresnia po ob"
-    ],
-    "dodavatel": [
-     "zhotoviteľov diela. Následne na základe cenových ponúk by radi participovali na výbere konkrétneho zhotoviteľa - oznámil, že dátum ak"
-    ]
-   }
-  },
-  {
-   "id": "bf64ff98b3a3",
-   "zdroj": "web obce",
-   "obec": "Kobyly",
-   "okres": "Bardejov",
-   "title": "2026-04-14 Zápisnica zo zasadnutia OZ | 0.17 Mb",
-   "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130127-Z__pisnica_OZ_14.4.2023.pdf",
-   "subory": [
-    {
-     "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-130127-Z__pisnica_OZ_14.4.2023.pdf",
-     "typ": "dokument",
-     "znakov": 17385
-    }
-   ],
-   "chyba": "",
-   "znakov": 17385,
-   "subor": "data/detaily/2026-12-24/bf64ff98b3a3.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva obce Kobyly konaného dňa 14.04.2023 v sále kultúrneho domu v Kobylách. ________________________",
-     "teľa a overovateľov zápisnice 3. Schválenie programu 4. Kontrola uznesení zo zasadnutia OZ konaného dňa",
-     "teľstva otvoril a viedol Ing. Jozef Šoltys -starosta obce a privítal všetkých prítomných. Starosta obce"
-    ],
-    "financovanie": [
-     "dotácie na obnovu bola navýšená o sumu 759 799,79 €, bez finančnej spoluúčasti obce. Na to sa poslanec Ing. Peter Skonc spýtal, či vzhľadom na súča"
-    ],
-    "dodavatel": [
-     "dodávateľ s najnižšou ponukou, ide o firmu Alm Con, s.r.o. v sume 4 372,04 € s DPH. Starosta obce dal hlasovať za vybraného výherc",
-     "dodávateľov tejto služby. Starosta dal hlasovať za návrh zamietnuť príspevok na stravovanie pre dôchodcov. Hlasovanie: za: 6 Ing. Ma"
-    ]
-   }
-  },
-  {
-   "id": "f1059df4178e",
-   "zdroj": "web obce",
-   "obec": "Kobyly",
-   "okres": "Bardejov",
-   "title": "2026-12-15 Zápisnica zo zasadnutia OZ | 0.61 Mb",
-   "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-124601-Z__pisnica_15.12.2026.pdf",
-   "subory": [
-    {
-     "url": "https://www.kobyly.eu/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-124601-Z__pisnica_15.12.2026.pdf",
-     "typ": "dokument",
-     "znakov": 12576
-    }
-   ],
-   "chyba": "",
-   "znakov": 12576,
-   "subor": "data/detaily/2026-12-24/f1059df4178e.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Obce Kobyly konaného dňa 15.12.2026 v sále KD Kobyly Prítomní: - JUDr. Bernadeta Čuchranová, Ra",
-     "teľa a overovateľov zápisnice. 3. Schválenie programu. 4. Kontrola uznesení z ustanovujúceho zasadnutia",
-     "teľnosti na území obce Kobyly - schválenie. 11. VZN o určení výšky príspevku v Materskej škole a školsk"
-    ],
-    "financovanie": [
-     "dotácie poskytnutej v predchádzajúcom roku. Po krátkej rozprave dal starosta obce hlasovať. Hlasovanie ZA: 7 JUDr. Bernadeta Čuchranová, Radoslav F"
-    ]
-   }
-  },
-  {
-   "id": "170833a483b2",
+   "id": "1c61407c152b",
    "zdroj": "web obce",
    "obec": "Krásnohorské Podhradie",
    "okres": "Rožňava",
-   "title": "Verejné obstarávanie",
-   "url": "https://www.obeckrasnohorskepodhradie.sk/verejne-obstaravanie",
+   "title": "Zmluva o poskytnutí nenávratného finančného príspevku",
+   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2023-07-13-174302-Zmluva_o_poskytnut___fin_prispevku_02.pdf",
    "subory": [
     {
-     "url": "https://www.obeckrasnohorskepodhradie.sk/verejne-obstaravanie",
-     "typ": "stránka",
-     "znakov": 1521
-    },
-    {
-     "url": "https://www.obeckrasnohorskepodhradie.sk/files/2022-02-04-101843-V__ZVA_NA_PREDKLADANIE_PON__K__Interi__rov___vybavenie.pdf",
-     "typ": "odkaz",
-     "znakov": 26790
-    },
-    {
-     "url": "https://www.obeckrasnohorskepodhradie.sk/files/2022-02-04-101907-__pecifik__cia__interi__rov___vybavenie.pdf",
-     "typ": "odkaz",
-     "znakov": 10665
-    },
-    {
-     "url": "https://www.obeckrasnohorskepodhradie.sk/files/2022-02-04-101856-K__pna__zmluva_N__vrh_Interi__rov____vybavenie.pdf",
-     "typ": "odkaz",
-     "znakov": 22191
-    }
-   ],
-   "chyba": "",
-   "znakov": 61626,
-   "subor": "data/detaily/2026-12-24/170833a483b2.txt",
-   "kluc": {
-    "lehota": [
-     "Ponuky doručené na adresu verejného obstarávateľa a predložené v lehote na predkladanie ponúk sa uchádzačom nevracajú. Zostávajú ako súčasť dokumentácie ob",
-     "lehota na predkladanie ponúk Lehotu na predkladanie ponúk verejný obstarávateľ stanovil do 15.02.2022 do 15 :00 hod. miestneho času. Ponuky záujemcov je možné doručiť v",
-     "lehote na predkladanie ponúk na adresu . erstaving@gmail.com , resp. ER - STAVING s.r.o., Šafárikova 39, 048 01 Rožňava . Uchádzač do predmetu napíše : Ponuka Interiéro"
-    ],
-    "hodnota": [
-     "Predpokladaná hodnota zákazky bude určená týmto prieskumom (určenie predpokladanej hodnoty a určenie úspešného uchádzača bude realizované jed",
-     "predpokladanej hodnoty zákazky v zmysle § 6 ods. l ZVO.) Vyhodnotenie ponúk uchádzačov je neverejné. 16. Vyhodnotenie ponúk: a) Podľa stanoven"
-    ],
-    "kontakt": [
-     "teľa Nadlimitné zakázky Podlimitné zakázky Zákazky s nízkou hodnotou VO č. 1 VÝZVA NA PREDKLADANIE PONÚ",
-     "telia.pdf Príloha č. 5_Subdodávatelia.docx Hosp. prejazd.pdf Priečne rezy b.pdf Situácia k Osade.pdf Si",
-     "teľa Názov: Obec Krásnohorské Podhradie Sídlo: Hradná č. 156, 049 41 Krásnohorské Podhradie Štát: Slove"
-    ],
-    "financovanie": [
-     "financovaný zo schválených a pridelených prostriedkov európskych štrukturálnych a investičných fondov v rámci operačného programu : Ľudské zdroje, Inve",
-     "financovaného z fondov EÚ: Predmet zmluvy je realizovaný a financovaný zo schválených a pridelených prostriedkov európskych štrukturálnych a investičných",
-     "financovaný z fondov EÚ, verejný obstarávateľ informuje uchádzačov/záujemcov, resp. iné hospodárske subjekty o stanovení osobitných podmienok plnenia z"
-    ],
-    "dodavatel": [
-     "dodávatelia.pdf Príloha č. 5_Subdodávatelia.docx Hosp. prejazd.pdf Priečne rezy b.pdf Situácia k Osade.pdf Situácia v obci.pdf VZOR",
-     "dodávateľov, t.j. obchodný názov a sídlo alebo miesto podnikania, meno, priezvisko a funkcia štatutárneho orgánu, IČO, DIČ, IČ DPH,",
-     "dodávateľov. ponuka sa predkladá v jednom vyhotovení, ktoré je potrebné označiť názvom zákazky (predmet emailu s ponukou alebo obál"
-    ]
-   }
-  },
-  {
-   "id": "f2b7d8841d57",
-   "zdroj": "web obce",
-   "obec": "Krásnohorské Podhradie",
-   "okres": "Rožňava",
-   "title": "Zasadnutie obecného zastupiteľstva",
-   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2026-09-18-064315-Pozv__nka_OZ_na__21_.9.2026.pdf",
-   "subory": [
-    {
-     "url": "https://www.obeckrasnohorskepodhradie.sk/files/2026-09-18-064315-Pozv__nka_OZ_na__21_.9.2026.pdf",
+     "url": "https://www.obeckrasnohorskepodhradie.sk/files/2023-07-13-174302-Zmluva_o_poskytnut___fin_prispevku_02.pdf",
      "typ": "dokument",
-     "znakov": 1296
+     "znakov": 6
     }
    ],
    "chyba": "",
-   "znakov": 1296,
-   "subor": "data/detaily/2026-12-24/f2b7d8841d57.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva, ktoré sa uskutoční dňa 21.9.2026 o 17,00 v klube pri kultúrnom dome v Krh. Podhradí. 1. Otvore",
-     "teľov 3. Návrh VZN č. 1-2026_o podmienkach poskytovania sociálnej služby, spôsobe a výške úhrady v denn",
-     "Telefón VÚB Rožňava IČO : 00328421 email: obec@obeckrasnohorskepodhradie.sk 058/7325431 23825582/0200 DIČ :"
-    ],
-    "financovanie": [
-     "dotáciu, oblasť: Program obnovy dediny (POD) – zmena uznesenia v zmysle výzvy 9. Interpelácia poslancov 10. Záver Štefan KÚN starosta obce ––––––––"
-    ]
-   }
+   "znakov": 6,
+   "subor": "data/detaily/2026-12-25/1c61407c152b.txt",
+   "kluc": {}
   },
   {
    "id": "0e8a05f35ffe",
@@ -1353,7 +219,7 @@
    ],
    "chyba": "",
    "znakov": 30257,
-   "subor": "data/detaily/2026-12-24/0e8a05f35ffe.txt",
+   "subor": "data/detaily/2026-12-25/0e8a05f35ffe.txt",
    "kluc": {
     "kontakt": [
      "teľa spol, s.r.o. č.0423010024 zverejnena 26.01.2023 18.02.2023 | 0.12 Mb 02-Faktúra od orange č.270384",
@@ -1361,6 +227,25 @@
      "teľa, spol s.r.o. č.5923000370 zverejnena 14.02.2023 18.02.2023 | 0.12 Mb 02-Faktúra od Ing Anastázia H"
     ]
    }
+  },
+  {
+   "id": "8a8aeecaff95",
+   "zdroj": "web obce",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "title": "Zmluva o poskytnutí nenávratného finančného príspevku",
+   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2023-07-13-174110-Zmluva_o_poskytnut___fin_prispevku_01.pdf",
+   "subory": [
+    {
+     "url": "https://www.obeckrasnohorskepodhradie.sk/files/2023-07-13-174110-Zmluva_o_poskytnut___fin_prispevku_01.pdf",
+     "typ": "dokument",
+     "znakov": 6
+    }
+   ],
+   "chyba": "",
+   "znakov": 6,
+   "subor": "data/detaily/2026-12-25/8a8aeecaff95.txt",
+   "kluc": {}
   },
   {
    "id": "0a6cf66f567e",
@@ -1378,7 +263,7 @@
    ],
    "chyba": "",
    "znakov": 30065,
-   "subor": "data/detaily/2026-12-24/0a6cf66f567e.txt",
+   "subor": "data/detaily/2026-12-25/0a6cf66f567e.txt",
    "kluc": {
     "kontakt": [
      "teľstvo Poslanci OZ Komisie pri OZ Uznesenia OZ Hlavný kontrolór Oznamovanie protispoločenskej činnosti",
@@ -1398,661 +283,6 @@
    }
   },
   {
-   "id": "cd568e576932",
-   "zdroj": "web obce",
-   "obec": "Litmanová",
-   "okres": "Stará Ľubovňa",
-   "title": "Uznesenia z 2. zasadnutia Obecného zastupiteľstva v Litmanovej, konaného dňa 14.12.2026",
-   "url": "https://www.litmanova.sk/files/2026-12-23-123625-Uznesenia_2._OZ.pdf",
-   "subory": [
-    {
-     "url": "https://www.litmanova.sk/files/2026-12-23-123625-Uznesenia_2._OZ.pdf",
-     "typ": "dokument",
-     "znakov": 25816
-    }
-   ],
-   "chyba": "",
-   "znakov": 25816,
-   "subor": "data/detaily/2026-12-24/cd568e576932.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva v Litmanovej, konaného dňa 14.12.2026. ________________________________________________________",
-     "teľstvo obce Litmanová v súlade s § 12 odst. 5 zákona č. 369/1990 Zb. o obecnom zriadení v z.n.p. a.) s",
-     "teľa a overovateľov zápisnice, schválenie programu 2. zasadnutia OZ. 2. Kontrola plnenia uznesení z ust"
-    ],
-    "financovanie": [
-     "dotácie z rozpočtu obce Litmanová – Spišská katolícka charita, FS Majdan, Gréckokatolícka farnosť Litmanová. P r e d k l a d á: Mgr. Monika Tinátov",
-     "dotáciu na rok 2027 vo výške 100,- eur pre - Spišská katolícka charita – ADS Charitas Stará Ľubovňa na nákup zdravotníckych pomôcok pre skvalitneni"
-    ]
-   }
-  },
-  {
-   "id": "4ca0249588af",
-   "zdroj": "web obce",
-   "obec": "Litmanová",
-   "okres": "Stará Ľubovňa",
-   "title": "Zápisnica z 2. zasadnutia Obecného zastupiteľstva v Litmanovej, konaného dňa 14.12.2026",
-   "url": "https://www.litmanova.sk/files/2026-12-23-123449-Z__pisnica_2._OZ_final.pdf",
-   "subory": [
-    {
-     "url": "https://www.litmanova.sk/files/2026-12-23-123449-Z__pisnica_2._OZ_final.pdf",
-     "typ": "dokument",
-     "znakov": 58918
-    }
-   ],
-   "chyba": "",
-   "znakov": 58918,
-   "subor": "data/detaily/2026-12-24/4ca0249588af.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva v Litmanovej, konaného dňa 14.12.2026. ________________________________________________________",
-     "teľa a overovateľov zápisnice, schválenie programu 2. zasadnutia OZ. 2. Kontrola plnenia uznesení z ust",
-     "teľstva obce Litmanová sa začalo o 15.35 hod. v zasadačke Obecného úradu v Litmanovej. Zasadnutie obecn"
-    ],
-    "financovanie": [
-     "dotácie z rozpočtu obce Litmanová – Spišská katolícka charita, FS Majdan, Gréckokatolícka farnosť Litmanová. P r e d k l a d á: Mgr. Monika Tinátov",
-     "nenávratný finančný príspevok za účelom realizácie projektu „Modernizácia miestnej komunikácie v obci Litmanová od rodinného domu č. 5 po rodinný dom č. 191“ realizované"
-    ]
-   }
-  },
-  {
-   "id": "275c377300ea",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/zapisnica-zo-zasadnutia-oz-z-dna-22112026-a22-1030",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/zapisnica-zo-zasadnutia-oz-z-dna-22112026-a22-1030",
-     "typ": "stránka",
-     "znakov": 1359
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "odkaz",
-     "znakov": 1345
-    }
-   ],
-   "chyba": "",
-   "znakov": 6201,
-   "subor": "data/detaily/2026-12-24/275c377300ea.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt"
-    ]
-   }
-  },
-  {
-   "id": "ec107e30c62c",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/pozvanka-na-zasadnutie-obecneho-zastupitelstva-23122026-a22-1041",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/pozvanka-na-zasadnutie-obecneho-zastupitelstva-23122026-a22-1041",
-     "typ": "stránka",
-     "znakov": 1401
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "odkaz",
-     "znakov": 1345
-    }
-   ],
-   "chyba": "",
-   "znakov": 6257,
-   "subor": "data/detaily/2026-12-24/ec107e30c62c.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-23122026-a22-1041 Pozvánka na zasadnutie obecného zastupiteľstva 23.12.2026 | Obec Lomné × Ofic",
-     "teľstva 23.12.2026 20.12.2026 Pozvánka na zasadnutie obecného zastupiteľstva 23.12.2026 | 0.24 Mb Dátum",
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt"
-    ]
-   }
-  },
-  {
-   "id": "60544cfcbf67",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/aktuality",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/aktuality",
-     "typ": "stránka",
-     "znakov": 1198
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "odkaz",
-     "znakov": 1345
-    }
-   ],
-   "chyba": "",
-   "znakov": 5999,
-   "subor": "data/detaily/2026-12-24/60544cfcbf67.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt"
-    ]
-   }
-  },
-  {
-   "id": "5d35f77e1fcd",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "stránka",
-     "znakov": 1345
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/files/2026-12-07-091239-Navrh_rozpoctu_Lomne_2027_upraven__.pdf",
-     "typ": "odkaz",
-     "znakov": 16119
-    }
-   ],
-   "chyba": "",
-   "znakov": 20974,
-   "subor": "data/detaily/2026-12-24/5d35f77e1fcd.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt"
-    ]
-   }
-  },
-  {
-   "id": "fe32c62b85f2",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/oznamenie-o-strategickom-dokumente-obce-minovce-a22-1035",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/oznamenie-o-strategickom-dokumente-obce-minovce-a22-1035",
-     "typ": "stránka",
-     "znakov": 1376
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "odkaz",
-     "znakov": 1345
-    }
-   ],
-   "chyba": "",
-   "znakov": 6224,
-   "subor": "data/detaily/2026-12-24/fe32c62b85f2.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt"
-    ]
-   }
-  },
-  {
-   "id": "557a1e9d4964",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/pozvanka-na-zasadnutie-obecneho-zastupitelstva-01122026-a22-1032",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/pozvanka-na-zasadnutie-obecneho-zastupitelstva-01122026-a22-1032",
-     "typ": "stránka",
-     "znakov": 1401
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "odkaz",
-     "znakov": 1345
-    }
-   ],
-   "chyba": "",
-   "znakov": 6257,
-   "subor": "data/detaily/2026-12-24/557a1e9d4964.txt",
-   "kluc": {
-    "kontakt": [
-     "telstva-01122026-a22-1032 Pozvánka na zasadnutie obecného zastupiteľstva 01.12.2026 | Obec Lomné × Ofic",
-     "teľstva 01.12.2026 28.11.2026 Pozvánka na zasadnutie obecného zastupiteľstva 01.12.2026 | 0.13 Mb Dátum",
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt"
-    ]
-   }
-  },
-  {
-   "id": "28fd89e1d1f5",
-   "zdroj": "web obce",
-   "obec": "Lomné",
-   "okres": "Stropkov",
-   "title": "Nový text na stránke",
-   "url": "https://www.lomne.sk/",
-   "subory": [
-    {
-     "url": "https://www.lomne.sk/",
-     "typ": "stránka",
-     "znakov": 2841
-    },
-    {
-     "url": "https://www.lomne.sk/dodatok-k-vzn-c-12020-o-miestnych-daniach-a-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady--a22-1043",
-     "typ": "odkaz",
-     "znakov": 1653
-    },
-    {
-     "url": "https://www.lomne.sk/rozpocet-obce-lomne-na-rok-2027-s-vyhliadkou-na-roky-2028--2029-a22-1044",
-     "typ": "odkaz",
-     "znakov": 1422
-    },
-    {
-     "url": "https://www.lomne.sk/navrh-rozpoctu-obce-na-roky-2027---2029-a22-1039",
-     "typ": "odkaz",
-     "znakov": 1345
-    }
-   ],
-   "chyba": "",
-   "znakov": 7633,
-   "subor": "data/detaily/2026-12-24/28fd89e1d1f5.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva 23.12.2026 Čítať ďalej Aktuality 12. DEC 2026 Rozhodnutie o vyhlásení karantény z dôvodu výskyt",
-     "teľstva 01.12.2026 Čítať ďalej Aktuality 28. NOV 2026 Prečo bude odpad drahší? Čítať ďalej Aktuality 26",
-     "teľa MŠ Lomné Čítať ďalej Aktuality 21. NOV 2026 Ukončenie volebného obdobia Čítať ďalej Aktuality 16."
-    ]
-   }
-  },
-  {
-   "id": "25b6ed244af6",
-   "zdroj": "web obce",
-   "obec": "Nižná Hutka",
-   "okres": "Košice",
-   "title": "Nový text na stránke",
-   "url": "https://www.niznahutka.sk/",
-   "subory": [
-    {
-     "url": "https://www.niznahutka.sk/",
-     "typ": "stránka",
-     "znakov": 2516
-    },
-    {
-     "url": "https://www.niznahutka.sk/zivot-v-obci/aktuality/vvas-odstavka-pitnej-vody-450sk.html",
-     "typ": "odkaz",
-     "znakov": 1569
-    },
-    {
-     "url": "https://www.niznahutka.sk/zverejnovanie/verejne-obstaravanie/rekonstrukcia-multifunkcneho-ihriska-v-obci-nizna-hutka-333.html",
-     "typ": "odkaz",
-     "znakov": 1717
-    },
-    {
-     "url": "https://www.niznahutka.sk/obec-2/projekty-obce/prestavba-a-znizenie-energetickej-narocnosti-kulturneho-domu-v-obci-nizna-hutka-385sk.html",
-     "typ": "odkaz",
-     "znakov": 1875
-    }
-   ],
-   "chyba": "",
-   "znakov": 8102,
-   "subor": "data/detaily/2026-12-24/25b6ed244af6.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstvo Úradná tabuľa 30. 10. 2024 Rekonštrukcia multifunkčného ihriska v obci Nižná Hutka Verejné obst",
-     "teľstvo - 614 ​ Nadmorská výška - 181 m. n. m. ​​ Reformovaný kostol ​ Rímskokatolícky kostol Úradné ho",
-     "Tel.: 055/685 23 04 E-mail: obecniznahutka@netkosice.sk Obecný úrad Nižná Hutka Ortášska 85 040 18 Košice"
-    ]
-   }
-  },
-  {
-   "id": "c2d712ec7d8f",
-   "zdroj": "web obce",
-   "obec": "Nižná Myšľa",
-   "okres": "Košice",
-   "title": "VZN 12027.pdf",
-   "url": "https://www.niznamysla.sk/e_download.php?file=/data/uredni_deska/obsah661_2.pdf&original=VZN%2012027.pdf",
-   "subory": [
-    {
-     "url": "https://www.niznamysla.sk/e_download.php?file=/data/uredni_deska/obsah661_2.pdf&original=VZN%2012027.pdf",
-     "typ": "dokument",
-     "znakov": 35009
-    }
-   ],
-   "chyba": "",
-   "znakov": 35009,
-   "subor": "data/detaily/2026-12-24/c2d712ec7d8f.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstvo v Nižnej Myšli podľa §11 ods. 4 písm. d) zákona č.369/1990 Zb. o obecnom zriadení v znení nesko",
-     "teľností daň za psa d a ň za užívanie verejného priestranstva daň za ubytovanie daň za predajné automat",
-     "teľností, predmet dane z nehnuteľností, základ dane z nehnuteľností, základné ročné sadzby dane z nehnu"
-    ]
-   }
-  },
-  {
-   "id": "f31279e22551",
-   "zdroj": "web obce",
-   "obec": "Nižná Myšľa",
-   "okres": "Košice",
-   "title": "VZN_Dotacie.pdf",
-   "url": "https://www.niznamysla.sk/e_download.php?file=/data/uredni_deska/obsah662_2.pdf&original=VZN_Dotacie.pdf",
-   "subory": [
-    {
-     "url": "https://www.niznamysla.sk/e_download.php?file=/data/uredni_deska/obsah662_2.pdf&original=VZN_Dotacie.pdf",
-     "typ": "dokument",
-     "znakov": 27363
-    }
-   ],
-   "chyba": "",
-   "znakov": 27363,
-   "subor": "data/detaily/2026-12-24/f31279e22551.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstvo v Nižnej Myšli sa v súlade s § 6 ods. 1 a § 11 ods. 4 písm. g) zákona č. 369/1990 Zb. o obecnom",
-     "teľov, účel dotácií, podávanie, posudzovanie a schvaľovanie žiadostí, poskytovanie, použitie, vyúčtovan",
-     "teľov. (4) Na poskytnutie dotácie nie je právny nárok. §2 Zdroje a rozpočtové krytie dotácií (1) Dotáci"
-    ],
-    "financovanie": [
-     "dotácií z rozpočtu obce Nižná Myšľa Návrh VZN Vyvesený na úradnej tabuli dňa 30.11.2026 Dátum ukončenia pripomienkového konania dňa 14.12.2026 Dátu",
-     "DOTÁCIÍ Z ROZPOČTU OBCE NIŽNÁ MYŠĽA č.: 2/2027 Obecné zastupiteľstvo v Nižnej Myšli sa v súlade s § 6 ods. 1 a § 11 ods. 4 písm. g) zákona č. 369/1",
-     "dotácií z rozpočtu obce Nižná Myšľa (ďalej len „obec“) podľa § 7 ods. 4 zákona č. 583/2004 Z. z. (2) Nariadenie upravuje okruh oprávnených žiadateľ"
-    ]
-   }
-  },
-  {
-   "id": "b22578ba3ba2",
-   "zdroj": "web obce",
-   "obec": "Nižný Hrušov",
-   "okres": "Vranov nad Topľou",
-   "title": "Nový text na stránke",
-   "url": "https://www.niznyhrusov.sk/",
-   "subory": [
-    {
-     "url": "https://www.niznyhrusov.sk/",
-     "typ": "stránka",
-     "znakov": 4752
-    },
-    {
-     "url": "https://www.niznyhrusov.sk/o-obci/zivot-v-obci-1/udalosti-v-obci/vyvoz-tko/zber-bio-odpadu-3034_1166sk.html",
-     "typ": "odkaz",
-     "znakov": 3398
-    },
-    {
-     "url": "https://www.niznyhrusov.sk/aktualne/aktuality/pozvanka-na-zasadnutie-oz-3248sk.html",
-     "typ": "odkaz",
-     "znakov": 3312
-    },
-    {
-     "url": "https://www.niznyhrusov.sk/aktualne/aktuality/vianocny-koncert-muziky-milana-rendosa-3338sk.html",
-     "typ": "odkaz",
-     "znakov": 3016
-    }
-   ],
-   "chyba": "",
-   "znakov": 14843,
-   "subor": "data/detaily/2026-12-24/b22578ba3ba2.txt",
-   "kluc": {
-    "kontakt": [
-     "telefóne Viac o aplikácii Stiahnite si našu mobilnú aplikáciu na Partnerské obce Hatvan - Maďarsko Skolyszy",
-     "telefón: 057/4493200 0905 945 299 e-mail: obec@niznyhrusov.sk hore Logo - Galileo Corporation Technický prev",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ],
-    "stavebny_zamer": [
-     "začatí konania o stavebnom zámere: Peter a Zuzana Kunč 23. 9. 2026 – 9. 10. 2026 Pozvánka na 28.zasadnutie OZ 26. 8. 2026 – 31. 8. 2026 Čerpanie rozpočtu obce k 31.12.2025 10"
-    ]
-   }
-  },
-  {
-   "id": "914d2284acdb",
-   "zdroj": "web obce",
-   "obec": "Okružná",
-   "okres": "Prešov",
-   "title": "Nový text na stránke",
-   "url": "https://www.obecokruzna.sk/",
-   "subory": [
-    {
-     "url": "https://www.obecokruzna.sk/",
-     "typ": "stránka",
-     "znakov": 2789
-    },
-    {
-     "url": "https://www.obecokruzna.sk/zverejnovanie/uradna-tabula/v-okruznej-scelili-pozemky-postavili-skolku-aj-zastavku-198.html",
-     "typ": "odkaz",
-     "znakov": 1045
-    },
-    {
-     "url": "https://www.obecokruzna.sk/zverejnovanie/uradna-tabula/oznamenie-funkcii-zamestnani-cinnosti-a-majetkovych-pomerov-verejneho-funkcionara-270.html",
-     "typ": "odkaz",
-     "znakov": 1206
-    },
-    {
-     "url": "https://www.obecokruzna.sk/obec/sucasnost/okruzna-zaziva-historicky-rozvoj-tvrda-praca-premenila-viziu-na-realitu-96sk.html",
-     "typ": "odkaz",
-     "znakov": 1144
-    }
-   ],
-   "chyba": "",
-   "znakov": 6650,
-   "subor": "data/detaily/2026-12-24/914d2284acdb.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Prešovského samosprávneho kraja 24.10.2026 14. 9. 2026 Zoznam zaregistrovaných kandidátov pre v",
-     "teľstva Prešovského samosprávneho kraja 24.10.2026 Zoznam zaregistrovaných kandidátov pre voľby predsed",
-     "teľstva obce Okružná 24.10.2026 9. 9. 2026 Zoznam zaregistrovaných kandidátov pre voľby do Obecného zas"
-    ]
-   }
-  },
-  {
-   "id": "0ea742ff8080",
-   "zdroj": "web obce",
-   "obec": "Osikov",
-   "okres": "Bardejov",
-   "title": "Nový text na stránke",
-   "url": "https://www.obecosikov.sk/samosprava/uradna-tabula-1/",
-   "subory": [
-    {
-     "url": "https://www.obecosikov.sk/samosprava/uradna-tabula-1/",
-     "typ": "stránka",
-     "znakov": 28701
-    },
-    {
-     "url": "https://www.obecosikov.sk/samosprava/uradna-tabula-1/vyzva-na-predlozenie-cenovej-ponuky-vystavba-multifunkcneho-ihriska-1862.html?kshow=5",
-     "typ": "odkaz",
-     "znakov": 2358
-    },
-    {
-     "url": "https://www.obecosikov.sk/samosprava/uradna-tabula-1/vyzva-na-predlozenie-cenovej-ponuky-zateplenie-materskej-skoly-1861.html?kshow=5",
-     "typ": "odkaz",
-     "znakov": 2106
-    },
-    {
-     "url": "https://www.obecosikov.sk/samosprava/uradna-tabula-1/volby-do-organov-samospravy-obci-pozvanka-1842.html?kshow=5",
-     "typ": "odkaz",
-     "znakov": 2016
-    }
-   ],
-   "chyba": "",
-   "znakov": 35669,
-   "subor": "data/detaily/2026-12-24/0ea742ff8080.txt",
-   "kluc": {
-    "lehota": [
-     "Lehota na predkladanie ponuky je do 11.07.2018 do 10:00 hod. Príloha 1 Príloha 2 Vyvesené: 27. 6. 2018 Dátum zvesenia: 12. 7. 2018 Zodpovedá: Správca Webu Samospráva Pos"
-    ],
-    "kontakt": [
-     "teľa (ky) Základnej školy v Osikove - vyhlásenie Vyvesené: 21. 11. 2025 Dátum zvesenia: 12. 12. 2025 Oz",
-     "teľky Základnej školy Osikov Vyvesené: 3. 7. 2024 Dátum zvesenia: 18. 7. 2024 Oznámenie o strategickom",
-     "teľa (ky) Materskej školy v Osikove - vyhlásenie Vyvesené: 6. 6. 2024 Dátum zvesenia: 26. 6. 2024 Výber"
-    ],
-    "financovanie": [
-     "dotácie na prevádzku a mzdy na žiaka ZUŠ a CVČ Vyvesené: 16. 2. 2023 Dátum zvesenia: 4. 3. 2023 Návrh VZN o príspevkoch v školských zariadeniach Vy",
-     "dotácie v školských zariadeniach Vyvesené: 16. 7. 2019 Dátum zvesenia: 1. 8. 2019 Návrhy a pripomienky Správa o hodnotení strategického dokumentu a"
-    ],
-    "dodavatel": [
-     "zhotoviteľa stavebných prác na dodanie predmetu zákazky s názvom: ,, Výstavba multifunkčného ihriska s umelým trávnikom a mantinelmi"
-    ]
-   }
-  },
-  {
-   "id": "58cb8a67e305",
-   "zdroj": "web obce",
-   "obec": "Pečovská Nová Ves",
-   "okres": "Sabinov",
-   "title": "23.12.2026 Spoločný stavebný úrad v Pečovskej Novej Vsi bude v dňoch 28.12.2026 - 8.1.2027 zatvorený",
-   "url": "https://www.pecovska.sk/zivot-v-obci/aktuality/spolocny-stavebny-urad-v-pecovskej-novej-vsi-bude-v-dnoch-28122026-812027-zatvoreny-a22-1083",
-   "subory": [
-    {
-     "url": "https://www.pecovska.sk/zivot-v-obci/aktuality/spolocny-stavebny-urad-v-pecovskej-novej-vsi-bude-v-dnoch-28122026-812027-zatvoreny-a22-1083",
-     "typ": "stránka",
-     "znakov": 1428
-    },
-    {
-     "url": "https://www.pecovska.sk/zivot-v-obci/aktuality/zivot-v-obci/aktuality/spolocny-stavebny-urad-v-pecovskej-novej-vsi-bude-v-dnoch-28122026-812027-zatvoreny-a22-1083",
-     "typ": "odkaz",
-     "chyba": "HTTPError"
-    },
-    {
-     "url": "https://www.pecovska.sk/zivot-v-obci/aktuality/zivot-v-obci/aktuality/futbalove-ihrisko-s-prislusenstvom-v-lokalite-roven-v-pecovskej-novej-vsi-i-etapa-a22-1072",
-     "typ": "odkaz",
-     "chyba": "HTTPError"
-    },
-    {
-     "url": "https://www.pecovska.sk/zivot-v-obci/aktuality/zivot-v-obci/aktuality/slavnostne-uvitanie-noveho-roka-112027-o-1700-hod--a22-1082",
-     "typ": "odkaz",
-     "chyba": "HTTPError"
-    }
-   ],
-   "chyba": "",
-   "znakov": 1580,
-   "subor": "data/detaily/2026-12-24/58cb8a67e305.txt",
-   "kluc": {}
-  },
-  {
-   "id": "4ef3a2cc831a",
-   "zdroj": "web obce",
-   "obec": "Plaveč",
-   "okres": "Stará Ľubovňa",
-   "title": "Stiahnuť súbor VZN č.4_2026 o miestnych daniach_SCHVALENE Veľkosť a typ súboru 281 KB / PDF",
-   "url": "https://plavec.sk/wp-content/uploads/dokumenty/vzn/vzn-c.4_2026-o-miestnych-daniach_schvalene-8xgh5t.pdf",
-   "subory": [
-    {
-     "url": "https://plavec.sk/wp-content/uploads/dokumenty/vzn/vzn-c.4_2026-o-miestnych-daniach_schvalene-8xgh5t.pdf",
-     "typ": "dokument",
-     "znakov": 15353
-    }
-   ],
-   "chyba": "",
-   "znakov": 15353,
-   "subor": "data/detaily/2026-12-24/4ef3a2cc831a.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstvo obce Plaveč sa podľa § 6 ods. 1 a § 11 ods. 4 písm. g) zákona č. 369/1990 Zb. o obecnom zriaden",
-     "teľností, b) daň za psa, c) daň za užívanie verejného priestranstva, d) daň za ubytovanie, e) daň za pr",
-     "teľnosti a zníženie dane 1. Podľa § 17 ods. 2 zákona o miestnych daniach sa od dane z pozemkov oslobodz"
-    ]
-   }
-  },
-  {
-   "id": "b344a5e86a76",
-   "zdroj": "web obce",
-   "obec": "Ploské",
-   "okres": "Košice",
-   "title": "Zápisnica zo dňa 14.12.2026",
-   "url": "https://www.ploske.sk/modules/file_storage/download.php?file=b941ccdf%7C241&inline=1",
-   "subory": [
-    {
-     "url": "https://www.ploske.sk/modules/file_storage/download.php?file=b941ccdf%7C241&inline=1",
-     "typ": "dokument",
-     "znakov": 23364
-    }
-   ],
-   "chyba": "",
-   "znakov": 23364,
-   "subor": "data/detaily/2026-12-24/b344a5e86a76.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva konaného dňa 14.12.2026 o 18,00 hod. v KD Ploské ––––––––––––––––––––––––––––––––––––––––––––––",
-     "teľa a overovateľov zápisnice 2. Kontrola plnenia uznesení 3. Informácia zhotoviteľa k zmenám a doplnko",
-     "teľstva, ktorý bude oprávnený zvolávať a viesť zasadnutia obecného zastupiteľstva. 19. Poverenie na výk"
-    ],
-    "financovanie": [
-     "dotácie z rozpočtu obce na rok 2027 12. Návrh rozpočtu obce na r. 2027, výhľadový rozpočet na r. 2028 -2029 Stanovisko HKO k návrhu rozpočtu obce n",
-     "financovanie z výziev a uchádzať sa o podporu cez územné investície v rámci UMR Košice. Z verejnosti p. Kőverová uviedla , že je tam orná pôda, ide tam",
-     "financovania na KSK Celkový počet poslancov obecného zastupiteľstva: 7 Prítomný na rokovaní: 7 Neprítomní: 0 ___________________________________________"
-    ],
-    "stavebny_zamer": [
-     "stavebnému zámeru na multifunkčné ihrisko v Ortášoch - O spracovavaní projektu na časť cesty na Ortášoch ku vodojemu a ukončenie prác na Altánku z poskytnutej dotácie 33 000 € z"
-    ],
-    "dodavatel": [
-     "zhotoviteľa k zmenám a doplnkom č. 1 ÚPN obce Ploské 4. Žiadosť a ponuka p. Martina Drabčáka na odkúpenie spoluvlastníckych podielov",
-     "zhotoviteľa k zmenám a doplnkom č. 1 ÚPN obce Ploské Starosta obce informoval , že zhotoviteľom územného plánu bol p. Ing. Marek, kt",
-     "zhotoviteľa k zmenám a doplnkom č. 1 ÚPN obce Ploské K bodu 4 Žiadosť a ponuka p. Martina Drabčáka na odkúpenie spoluvlastníckych po"
-    ]
-   }
-  },
-  {
    "id": "9bbf2438027c",
    "zdroj": "web obce",
    "obec": "Rakúsy",
@@ -2063,27 +293,27 @@
     {
      "url": "https://www.rakusy.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluvy-do-jula-2020/",
      "typ": "stránka",
-     "znakov": 96862
+     "znakov": 96867
     },
     {
      "url": "https://www.rakusy.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluvy-do-jula-2020/1-predmetom-tejto-zmluvy-je-realizacia-zakazky-dodavka-stavebnych-prac-a-materialov-na-435.html?kshow=43",
      "typ": "odkaz",
-     "znakov": 2083
+     "chyba": "ConnectionError"
     },
     {
      "url": "https://www.rakusy.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluvy-do-jula-2020/dodatok-c1-zmluvy-o-zadanie-zakazky-dodanie-traktora-navesu-a-celneho-nakladaca-417.html?kshow=43",
      "typ": "odkaz",
-     "znakov": 2040
+     "znakov": 2045
     },
     {
      "url": "https://www.rakusy.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluvy-do-jula-2020/zmluva-o-dielo-dobudovanie-kanalizacie-nadrz-na-primarny-zachyt-znecistenia-612.html?kshow=43",
      "typ": "odkaz",
-     "znakov": 2061
+     "znakov": 2066
     }
    ],
    "chyba": "",
-   "znakov": 36858,
-   "subor": "data/detaily/2026-12-24/9bbf2438027c.txt",
+   "znakov": 34586,
+   "subor": "data/detaily/2026-12-25/9bbf2438027c.txt",
    "kluc": {
     "kontakt": [
      "teľa o pripojenie do distribučnej... Vyvesené: 5. 3. 2020 Dátum zvesenia: 20. 3. 2020 Nájomná zmluva za",
@@ -2098,22 +328,51 @@
    }
   },
   {
-   "id": "71e64279d763",
+   "id": "eb2f5290a7be",
+   "zdroj": "web obce",
+   "obec": "Ruskov",
+   "okres": "Košice",
+   "title": "Stiahnuť súbor Uznesenia č. 12-29 Veľkosť a typ súboru 350 KB / PDF",
+   "url": "https://obecruskov.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-c.-12-29-kfvvhk.pdf",
+   "subory": [
+    {
+     "url": "https://obecruskov.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-c.-12-29-kfvvhk.pdf",
+     "typ": "dokument",
+     "znakov": 33012
+    }
+   ],
+   "chyba": "",
+   "znakov": 33012,
+   "subor": "data/detaily/2026-12-25/eb2f5290a7be.txt",
+   "kluc": {
+    "kontakt": [
+     "TEĽSTVA OBCE RUSKOV č. 12/2026 zo zasadnutia OZ dňa 14.12.2026 K bodu 2: Schválenie programu zasadnutia",
+     "teľa a určenie overovateľov zápisnice Obecné zastupiteľstvo v Ruskove A/ - schválilo program zasadnutia",
+     "teľa: Mgr. Matúš Smrčo C/ - z v o l i l o overovateľov zápisnice: Ing. Ladislav Kočiš, Ing. Matúš Sijut"
+    ],
+    "financovanie": [
+     "dotácie z rozpočtu obce Obecné zastupiteľstvo v Ruskove schvaľuje – poskytnutie dotácie z rozpočtu obce nasledovne: A) TJ Lokomotíva Ruskov: 3 000",
+     "dotácie na podporu výchovy k stravovacím návykom dieťaťa a o určení príspevku na čiastočnú úhradu nákladov v školských jedálňach, ktorých zriaďovat"
+    ]
+   }
+  },
+  {
+   "id": "331d0de1e7f3",
    "zdroj": "web obce",
    "obec": "Sabinov",
    "okres": "Sabinov",
    "title": "Hlasovací lístok - Participatívny rozpočet 2024 - Sabinov.pdf",
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=fe7292049a95f14a098d3ca83a7ed718",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=b3be1099a41be38fcd379618ac3fbe49",
    "subory": [
     {
-     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=fe7292049a95f14a098d3ca83a7ed718",
+     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=b3be1099a41be38fcd379618ac3fbe49",
      "typ": "dokument",
      "znakov": 2643
     }
    ],
    "chyba": "",
    "znakov": 2643,
-   "subor": "data/detaily/2026-12-24/71e64279d763.txt",
+   "subor": "data/detaily/2026-12-25/331d0de1e7f3.txt",
    "kluc": {
     "kontakt": [
      "teľnosti spĺňajú všetky tri. Keďže všetky zaslané nápady sa finančne zmestia do vyčleneného balíka vo v",
@@ -2123,41 +382,41 @@
    }
   },
   {
-   "id": "5365a9e9d24b",
+   "id": "ccdecee7b605",
    "zdroj": "web obce",
    "obec": "Sabinov",
    "okres": "Sabinov",
    "title": "jozkova-lavicka.jpg",
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=fe7292049a95f14a098d3ca83a7ed718",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=b3be1099a41be38fcd379618ac3fbe49",
    "subory": [
     {
-     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=fe7292049a95f14a098d3ca83a7ed718",
+     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=b3be1099a41be38fcd379618ac3fbe49",
      "typ": "dokument",
      "znakov": 20000
     }
    ],
    "chyba": "",
    "znakov": 20000,
-   "subor": "data/detaily/2026-12-24/5365a9e9d24b.txt",
+   "subor": "data/detaily/2026-12-25/ccdecee7b605.txt",
    "kluc": {}
   },
   {
-   "id": "c180ae1a7172",
+   "id": "b03b40f36ad1",
    "zdroj": "web obce",
    "obec": "Sabinov",
    "okres": "Sabinov",
    "title": "Statut-participatineho-rozpoctu-Mesta-Sabinov po zmene v roku 2025.pdf",
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=fe7292049a95f14a098d3ca83a7ed718",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=b3be1099a41be38fcd379618ac3fbe49",
    "subory": [
     {
-     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=fe7292049a95f14a098d3ca83a7ed718",
+     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=b3be1099a41be38fcd379618ac3fbe49",
      "typ": "dokument",
      "znakov": 9475
     }
    ],
    "chyba": "",
    "znakov": 9475,
-   "subor": "data/detaily/2026-12-24/c180ae1a7172.txt",
+   "subor": "data/detaily/2026-12-25/b03b40f36ad1.txt",
    "kluc": {
     "kontakt": [
      "teľov mesta do procesu rozhodovania o účele využití verejných zdrojov, zvýšiť záujem o veci verejné, zl",
@@ -2170,22 +429,22 @@
    }
   },
   {
-   "id": "2486c0dac1c0",
+   "id": "ac9554c4c5e8",
    "zdroj": "web obce",
    "obec": "Sabinov",
    "okres": "Sabinov",
    "title": "Štatút participatívneho rozpočtu Mesta Sabinov.pdf",
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=fe7292049a95f14a098d3ca83a7ed718",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=b3be1099a41be38fcd379618ac3fbe49",
    "subory": [
     {
-     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=fe7292049a95f14a098d3ca83a7ed718",
+     "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=b3be1099a41be38fcd379618ac3fbe49",
      "typ": "dokument",
      "znakov": 9132
     }
    ],
    "chyba": "",
    "znakov": 9132,
-   "subor": "data/detaily/2026-12-24/2486c0dac1c0.txt",
+   "subor": "data/detaily/2026-12-25/ac9554c4c5e8.txt",
    "kluc": {
     "kontakt": [
      "teľov mesta do procesu rozhodovania o účele využití verejných zdrojov, zvýšiť záujem o veci verejné, zl",
@@ -2194,71 +453,6 @@
     ],
     "financovanie": [
      "dotáciu v rámci PR žiada právnická osoba, nie je možné získať na realizáciu rovnakej alebo obdobnej aktivity dotáciu aj z inej dotačnej schémy Mest"
-    ]
-   }
-  },
-  {
-   "id": "0d3dd88de8a7",
-   "zdroj": "web obce",
-   "obec": "Sačurov",
-   "okres": "Vranov nad Topľou",
-   "title": "Stiahnuť sacurov december 2026 web",
-   "url": "https://sacurov.sk/wp-content/uploads/2026/12/sacurov-december-2026-web.pdf",
-   "subory": [
-    {
-     "url": "https://sacurov.sk/wp-content/uploads/2026/12/sacurov-december-2026-web.pdf",
-     "typ": "dokument",
-     "znakov": 33329
-    }
-   ],
-   "chyba": "",
-   "znakov": 33329,
-   "subor": "data/detaily/2026-12-24/0d3dd88de8a7.txt",
-   "kluc": {
-    "kontakt": [
-     "telia, blížiace sa vianočné sviatky a záver kalendárneho roka sú prirodzenou príležitosťou na bilancova",
-     "teľstva uplynulého volebného obdobia za ich prácu a spoluprácu, zamestnancom obce, ale každučký deň v r",
-     "telocvične. • Rekonštrukcia čistiarne odpadových vôd vrátane Celková hodnota rozpracovaných projektov v"
-    ]
-   }
-  },
-  {
-   "id": "558c2c4378ec",
-   "zdroj": "web obce",
-   "obec": "Seňa",
-   "okres": "Košice",
-   "title": "Pozvánka na OZ 30.12.2026 Na úradnej tabuli je nová výveska. https://obecsena.sk?p=15308 24. decembra 2026 03:59",
-   "url": "https://obecsena.sk/mobilny-rozhlas/?message=6b2c98ab9bcb3f6000b3dc77",
-   "subory": [
-    {
-     "url": "https://obecsena.sk/mobilny-rozhlas/?message=6b2c98ab9bcb3f6000b3dc77",
-     "typ": "stránka",
-     "znakov": 3395
-    },
-    {
-     "url": "https://obecsena.sk/wp-content/uploads/2026/12/Umrtie-Helena_RADVANYIOVA.pdf",
-     "typ": "odkaz",
-     "znakov": 282
-    },
-    {
-     "url": "https://obecsena.sk/wp-content/uploads/2026/12/Umrtie-Ladislav_MOLNAR.pdf",
-     "typ": "odkaz",
-     "znakov": 284
-    },
-    {
-     "url": "https://obecsena.sk/wp-content/uploads/2026/12/oznamenie_o_odstavke.26237852.24zvs0000.pdf",
-     "typ": "odkaz",
-     "znakov": 11275
-    }
-   ],
-   "chyba": "",
-   "znakov": 15596,
-   "subor": "data/detaily/2026-12-24/558c2c4378ec.txt",
-   "kluc": {
-    "kontakt": [
-     "E-mail . Správy z Rozhlasu môžete odoberať aj v mobilnej appke . Odoberať rozhlas Odhlásiť sa alebo zmeniť",
-     "ľom nevzniká nárok na náhradu škody spôsobenej v dôsledku prerušenia distribúcie elektriny. Potrebujete",
-     "mailom. Vypadla Vám elektrina? Ste si istí, že nejde o poruchu u Vás? Možno ide o plánované prerušenie. Al"
     ]
    }
   },
@@ -2288,7 +482,7 @@
    ],
    "chyba": "",
    "znakov": 33025,
-   "subor": "data/detaily/2026-12-24/4015e28b8ef7.txt",
+   "subor": "data/detaily/2026-12-25/4015e28b8ef7.txt",
    "kluc": {
     "kontakt": [
      "teľstvo Poslanci, komisie, účasť poslancov Dokumenty OZ Hlavný kontrolór Oznamovanie protispoločenskej",
@@ -2307,356 +501,40 @@
    }
   },
   {
-   "id": "d5b11dafbb4c",
-   "zdroj": "web obce",
-   "obec": "Slatvina",
-   "okres": "Spišská Nová Ves",
-   "title": "Stiahnuť súbor Zápisnica z 2. zasadnutia OZ konaného dňa 25.11.2026 Veľkosť a typ súboru 293 KB / PDF",
-   "url": "https://slatvina.eu/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-z-2.-zasadnutia-oz-konaneho-dna-25.11.2026-qz76hp.pdf",
-   "subory": [
-    {
-     "url": "https://slatvina.eu/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-z-2.-zasadnutia-oz-konaneho-dna-25.11.2026-qz76hp.pdf",
-     "typ": "dokument",
-     "znakov": 10238
-    }
-   ],
-   "chyba": "",
-   "znakov": 10238,
-   "subor": "data/detaily/2026-12-24/d5b11dafbb4c.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva v Slatvine konaného dňa 25.11.2026 ( streda) o 18.00 hod. _____________________________________",
-     "teľa a overovateľov zápisnice 3. Voľba návrhovej komisie 4. Schválenie programu 5. Kontrola plnenia uzn",
-     "teľstva bol zverejnený na úradnej tabuli v obci a na webovom sídle obce dňa 20.11.2026 Starostka konšta"
-    ],
-    "financovanie": [
-     "dotácie v oblasti kultúry, • predkladá obecnému zastupiteľstvu návrhy a podnety v oblasti svojej pôsobnosti. 2. Stavebná komisia Predseda komisie:",
-     "dotácie v oblasti výstavby a technickej infraštruktúry. Návrh uznesenia: OZ – a.) zriaďuje v súlade s § 15 zákona č. 369/1990 Zb. o obecnom zriaden"
-    ]
-   }
-  },
-  {
-   "id": "db48df1eefc8",
-   "zdroj": "web obce",
-   "obec": "Slovenská Ves",
-   "okres": "Kežmarok",
-   "title": "Zápisnica 072026",
-   "url": "https://www.slovenskaves.info/modules/file_storage/download.php?file=9433734b%7C401",
-   "subory": [
-    {
-     "url": "https://www.slovenskaves.info/modules/file_storage/download.php?file=9433734b%7C401",
-     "typ": "dokument",
-     "znakov": 11418
-    }
-   ],
-   "chyba": "",
-   "znakov": 11418,
-   "subor": "data/detaily/2026-12-24/db48df1eefc8.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva zo dňa 14.07.2026 Slovenská Ves 16.07.2026 Program rokovania OZ: Program : 1. Otvorenie zasadnu",
-     "teľstva. 2. Určenie zapisovateľa. 3. Určenie overovateľov zápisnice a voľba návrhovej komisie. 4. Kontr",
-     "teľstva Rokovanie OZ otvoril a viedol starosta obce Slovenská Ves p. Stanislav Gallik. Počet prítomných"
-    ]
-   }
-  },
-  {
-   "id": "39ec46216219",
-   "zdroj": "web obce",
-   "obec": "Smolnícka Huta",
-   "okres": "Gelnica",
-   "title": "Zápisnica OZ 18.12.2026",
-   "url": "https://www.smolnickahuta.sk/zverejnovanie/uradna-tabula/zapisnica-oz-18122026-484.html?kshow=4",
-   "subory": [
-    {
-     "url": "https://www.smolnickahuta.sk/zverejnovanie/uradna-tabula/zapisnica-oz-18122026-484.html?kshow=4",
-     "typ": "stránka",
-     "znakov": 2446
-    },
-    {
-     "url": "https://www.smolnickahuta.sk/e_download.php?file=/data/uredni_deska/obsah445_1.pdf&original=11b%20Z%C3%A1pisnica%20OZ%2018.12.2026.pdf",
-     "typ": "odkaz",
-     "znakov": 32430
-    },
-    {
-     "url": "https://www.smolnickahuta.sk/obecny-urad/dokumenty/komunitny-plan-socialnych-sluzieb-obce-smolnicka-huta-na-roky-2023-2027/",
-     "typ": "odkaz",
-     "znakov": 2354
-    },
-    {
-     "url": "https://www.smolnickahuta.sk/obec/projekty/zlepsenie-dostupnosti-sluzieb-prostrednictvom-skvalitnenia-zakladnej-infrastruktury-v-obci-smolnicka-huta/",
-     "typ": "odkaz",
-     "znakov": 2379
-    }
-   ],
-   "chyba": "",
-   "znakov": 40162,
-   "subor": "data/detaily/2026-12-24/39ec46216219.txt",
-   "kluc": {
-    "kontakt": [
-     "teľov obce Smolnícka Huta Koncepcia turistického ruchu Rekonštrukcia a údržba odvodňovacieho kanála Zle",
-     "Tel.: +421 53 / 488 77 04 Email: obec@smolnickahuta.sk Úradné hodiny Pondelok – Piatok: 7:00 – 15:00 Logo",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ],
-    "financovanie": [
-     "financovanie podstatnej časti týchto nákladov z ostatných príjmov obce by obmedzovalo možnosti financovania ďalších potrieb, verejných služieb a rozvojo",
-     "financovanie poskytovania služby Centra zdieľaných služieb Margecany na úseku stavebného poriadku a vyjadrovania v zmysle osobitných predpisov v zmysle",
-     "nenávratný finančný príspevok (NFP) v rámci výzvy Ministerstva financií SR „Individuálne potreby obcí“ nebola schválená a obec nemohla v rámci výzvy MIRRI SR „Prioritné"
-    ]
-   }
-  },
-  {
-   "id": "6496b6153950",
-   "zdroj": "web obce",
-   "obec": "Smolnícka Huta",
-   "okres": "Gelnica",
-   "title": "23. 12. 2026 Zápisnica OZ 18.12.2026 Úradná tabuľa",
-   "url": "https://www.smolnickahuta.sk/zverejnovanie/uradna-tabula/zapisnica-oz-18122026-484.html",
-   "subory": [
-    {
-     "url": "https://www.smolnickahuta.sk/zverejnovanie/uradna-tabula/zapisnica-oz-18122026-484.html",
-     "typ": "stránka",
-     "znakov": 2336
-    },
-    {
-     "url": "https://www.smolnickahuta.sk/e_download.php?file=/data/uredni_deska/obsah445_1.pdf&original=11b%20Z%C3%A1pisnica%20OZ%2018.12.2026.pdf",
-     "typ": "odkaz",
-     "znakov": 32430
-    },
-    {
-     "url": "https://www.smolnickahuta.sk/obecny-urad/dokumenty/komunitny-plan-socialnych-sluzieb-obce-smolnicka-huta-na-roky-2023-2027/",
-     "typ": "odkaz",
-     "znakov": 2392
-    },
-    {
-     "url": "https://www.smolnickahuta.sk/obec/projekty/zlepsenie-dostupnosti-sluzieb-prostrednictvom-skvalitnenia-zakladnej-infrastruktury-v-obci-smolnicka-huta/",
-     "typ": "odkaz",
-     "znakov": 2361
-    }
-   ],
-   "chyba": "",
-   "znakov": 40064,
-   "subor": "data/detaily/2026-12-24/6496b6153950.txt",
-   "kluc": {
-    "kontakt": [
-     "teľov obce Smolnícka Huta Koncepcia turistického ruchu Rekonštrukcia a údržba odvodňovacieho kanála Zle",
-     "Tel.: +421 53 / 488 77 04 Email: obec@smolnickahuta.sk Úradné hodiny Pondelok – Piatok: 7:00 – 15:00 Logo",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ],
-    "financovanie": [
-     "financovanie podstatnej časti týchto nákladov z ostatných príjmov obce by obmedzovalo možnosti financovania ďalších potrieb, verejných služieb a rozvojo",
-     "financovanie poskytovania služby Centra zdieľaných služieb Margecany na úseku stavebného poriadku a vyjadrovania v zmysle osobitných predpisov v zmysle",
-     "nenávratný finančný príspevok (NFP) v rámci výzvy Ministerstva financií SR „Individuálne potreby obcí“ nebola schválená a obec nemohla v rámci výzvy MIRRI SR „Prioritné"
-    ]
-   }
-  },
-  {
-   "id": "cab22b7f40e9",
-   "zdroj": "web obce",
-   "obec": "Spišské Bystré",
-   "okres": "Poprad",
-   "title": "Nový text na stránke",
-   "url": "https://www.spisskebystre.sk/",
-   "subory": [
-    {
-     "url": "https://www.spisskebystre.sk/",
-     "typ": "stránka",
-     "znakov": 4180
-    },
-    {
-     "url": "https://www.spisskebystre.sk/zivot-v-obci/aktuality/zmena-zastavky-autobusovych-spojov-svit-poprad-hranovnica-vikartovce-2210sk.html",
-     "typ": "odkaz",
-     "znakov": 3472
-    },
-    {
-     "url": "https://www.spisskebystre.sk/zivot-v-obci/aktuality/zmena-cestovnych-poriadkov-13122026-ids-vychod-sro-2218sk.html",
-     "typ": "odkaz",
-     "znakov": 2696
-    },
-    {
-     "url": "https://www.spisskebystre.sk/urad/verejna-kanalizacia/plan-obnovy-verejnej-kanalizacie-v-obci-spisske-bystre-od-01012017-do-31122026/",
-     "typ": "odkaz",
-     "znakov": 2301
-    }
-   ],
-   "chyba": "",
-   "znakov": 13109,
-   "subor": "data/detaily/2026-12-24/cab22b7f40e9.txt",
-   "kluc": {
-    "kontakt": [
-     "telefónne číslo 0902 919 741, 0902 919 745. Detail Vianočné želanie - predstavenie - 30.12.2026 18. 12. 202",
-     "Tel.: +421 52 77 921 97 E-mail: obec@spisskebystre.sk IČO: 00 326 542 DIČ: 2020674975 Úradné hodiny Po: 7",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ]
-   }
-  },
-  {
-   "id": "d96803818713",
+   "id": "317a1f07b272",
    "zdroj": "web obce",
    "obec": "Spišské Podhradie",
    "okres": "Levoča",
    "title": "Nový text na stránke",
-   "url": "https://www.spisskepodhradie.sk/samosprava/mestske-zastupitelstvo/harmonogram-zasadnuti-mz/2019/",
+   "url": "https://www.spisskepodhradie.sk/samosprava/mestske-zastupitelstvo/harmonogram-zasadnuti-mz/2026/",
    "subory": [
     {
-     "url": "https://www.spisskepodhradie.sk/samosprava/mestske-zastupitelstvo/harmonogram-zasadnuti-mz/2019/",
+     "url": "https://www.spisskepodhradie.sk/samosprava/mestske-zastupitelstvo/harmonogram-zasadnuti-mz/2026/",
      "typ": "stránka",
-     "znakov": 1761
+     "znakov": 1927
     }
    ],
    "chyba": "",
-   "znakov": 1870,
-   "subor": "data/detaily/2026-12-24/d96803818713.txt",
+   "znakov": 2036,
+   "subor": "data/detaily/2026-12-25/317a1f07b272.txt",
    "kluc": {
     "kontakt": [
-     "telstvo/harmonogram-zasadnuti-mz/2019/ 2019 - Oficiálne stránky mesta Spišské Podhradie Rovno na obsah",
+     "telstvo/harmonogram-zasadnuti-mz/2026/ 2026 - Oficiálne stránky mesta Spišské Podhradie Rovno na obsah",
+     "teľstva v Spišskom Podhradí na rok 2026 19.02.2026 19.03.2026 23.04.2026 14.05.2026 18.06.2026 17.09.20",
      "Tel.: +421 53 41 951 11 E-mai: info@spisskepodhradie.sk Úradné hodiny Pondelok: 08:00-11:00 12:00-15:00 U"
     ]
    }
   },
   {
-   "id": "8692fd7b94ef",
+   "id": "6dd8c4244381",
    "zdroj": "web obce",
-   "obec": "Spišský Štiavnik",
-   "okres": "Poprad",
-   "title": "Zápisnica zo zasadnutia komisie pre financovanie, spravovanie obecného majetku, obchodu a služieb v Spišskom Štiavniku zo dňa 01.12.2026",
-   "url": "https://www.spisskystiavnik.sk/modules/file_storage/download.php?file=57a230e3%7C367&inline=1",
-   "subory": [
-    {
-     "url": "https://www.spisskystiavnik.sk/modules/file_storage/download.php?file=57a230e3%7C367&inline=1",
-     "typ": "dokument",
-     "znakov": 2352
-    }
-   ],
-   "chyba": "",
-   "znakov": 2352,
-   "subor": "data/detaily/2026-12-24/8692fd7b94ef.txt",
-   "kluc": {
-    "kontakt": [
-     "teľa. 3. Návrh programového rozpočtu obce Spišský Štiavnik na roky 2027 – 2029. 4. Záver. 1 1. Otvoreni",
-     "teľa. Predseda komisie určil za zapisovateľa p. Róberta Martinka. 3. Návrh programového rozpočtu obce S",
-     "teľku základnej školy Mgr. Máriu Martinkovú o vysvetlenie položiek v predloženej žiadosti o dotáciu z r"
-    ],
-    "financovanie": [
-     "financovanie, spravovanie obecného majetku, obchodu a služieb v Spišskom Štiavniku zo dňa 01.12.2026 Prítomní: Mgr. Peter Parák, Ing. Matúš Korheľ, Dani",
-     "dotáciu z rozpočtu obce pre Základnú školu. Riaditeľka školy Mgr. Mária Martinková oboznámila prítomných s predloženou žiadosťou. Predseda komisie"
-    ]
-   }
-  },
-  {
-   "id": "609f6bda56d5",
-   "zdroj": "web obce",
-   "obec": "Svit",
-   "okres": "Poprad",
-   "title": "Uznesenia z 1. zasadnutia MsZ mesta Svit zo dňa 16. decembra 2026 (89/2026 – 100/2026)",
-   "url": "https://www.svit.sk/modules/file_storage/download.php?file=19170a27%7C1726&inline=1",
-   "subory": [
-    {
-     "url": "https://www.svit.sk/modules/file_storage/download.php?file=19170a27%7C1726&inline=1",
-     "typ": "dokument",
-     "znakov": 60000
-    }
-   ],
-   "chyba": "",
-   "znakov": 60000,
-   "subor": "data/detaily/2026-12-24/609f6bda56d5.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva mesta Svit zo dňa 16. decembra 2026 (89/2026 – 100/2026) Mestské zastupiteľstvo mesta Svit na s",
-     "teľstve mesta Svit. 8. Návrh na zmenu rozpočtu Mesta Svit na rok 2026. 9. Návrh na zmenu doby nájmu neb",
-     "teľstva mesta Svit v kalendárnom roku 2027. Program 1. zasadnutia Mestského zastupiteľstva mesta Svit d"
-    ],
-    "financovanie": [
-     "Financovanie neštátnych škôl 840 nábož, a iné spol. služby - súkromné školy 600 600 - bežné výdavky 743 158,75 561 027,92 694 887 691 244,00 810 446 578"
-    ]
-   }
-  },
-  {
-   "id": "45597f3b0bc9",
-   "zdroj": "web obce",
-   "obec": "Vechec",
-   "okres": "Vranov nad Topľou",
+   "obec": "Geča",
+   "okres": "Košice",
    "title": "Nový text na stránke",
-   "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/",
-   "subory": [
-    {
-     "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/",
-     "typ": "stránka",
-     "znakov": 4560
-    },
-    {
-     "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluva-192026-dodatok-c5-562.html",
-     "typ": "odkaz",
-     "znakov": 1784
-    },
-    {
-     "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluva-192025-dodatok-c4-517.html",
-     "typ": "odkaz",
-     "znakov": 1944
-    },
-    {
-     "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluva-202026-dodatok-c3-565.html",
-     "typ": "odkaz",
-     "znakov": 1935
-    }
-   ],
-   "chyba": "",
-   "znakov": 10638,
-   "subor": "data/detaily/2026-12-24/45597f3b0bc9.txt",
-   "kluc": {
-    "kontakt": [
-     "Telekom, a.s. Obec Vechec 27. 5. 2026 092026 Obec Vechec - Kúpna zmluva - C-KN 1125_3 092026 1 380,00 E",
-     "tel.: 057/ 488 85 21 email: podatelna@obecvechec.sk Kedy ? Po 8:00 - 16:00 Ut 8:00 - 18:00 St 8:00 - 16:0"
-    ],
-    "financovanie": [
-     "dotácie z prostriedkov Dobrovoľnej požiarnej ochrany SR, č. 1426 439 082026 1 400,00 EUR Dobrovoľná požiarna ochrana SR Obec Vechec 27. 5. 2026 072",
-     "dotácie, DSS MIMA ,n.o 232025 1 200,00 EUR MIMA, n.o. Obec Vechec 10. 2. 2026 222025 Obec Vechec - Darovacia zmluva - Nadácia 365 Banka 222025 3 50"
-    ]
-   }
-  },
-  {
-   "id": "faf5c2f433a4",
-   "zdroj": "web obce",
-   "obec": "Vechec",
-   "okres": "Vranov nad Topľou",
-   "title": "192026 Obec Vechec - Dodatok č.5 k Zmluve o poskytnutí služieb č.6857 - Gecom - Ihrisko",
-   "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluva-192026-dodatok-c5-562.html",
-   "subory": [
-    {
-     "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluva-192026-dodatok-c5-562.html",
-     "typ": "stránka",
-     "znakov": 1833
-    },
-    {
-     "url": "https://www.obecvechec.sk/data/fso/soubory/192026-obec-vechec-dodatok-c5-k-zmluve-o-poskytnuti-sluzieb-c6857-gecom-ihrisko.pdf",
-     "typ": "odkaz",
-     "znakov": 1
-    },
-    {
-     "url": "https://www.obecvechec.sk/e_download.php?file=data/editor/mini15sk_3.jpg&original=Otvaracie%20hodiny%20Po%C5%A1ta.jpg",
-     "typ": "odkaz",
-     "znakov": 20000
-    },
-    {
-     "url": "https://www.obecvechec.sk/zverejnovanie/zmluvy-faktury-objednavky/",
-     "typ": "odkaz",
-     "znakov": 4566
-    }
-   ],
-   "chyba": "",
-   "znakov": 26860,
-   "subor": "data/detaily/2026-12-24/faf5c2f433a4.txt",
-   "kluc": {
-    "kontakt": [
-     "tel.: 057/ 488 85 21 email: podatelna@obecvechec.sk Kedy ? Po 8:00 - 16:00 Ut 8:00 - 18:00 St 8:00 - 16:0",
-     ". 2026 082026 Obec Vechec - Zmluva o poskytnutí dotácie z prostriedkov Dobrovoľnej požiarnej ochrany SR",
-     ":00 - 12:00 12:00 - 12:30 obedňajšia prestávka"
-    ],
-    "financovanie": [
-     "27. 5. 2026 072026 Obec Vechec - Kúpna zmluva - C-KN 1125_3, 1125_4 072026 1 770,00 EUR V texte Obec Vechec 27. 5. 2026 062026 Obec Vechec - Zmluv",
-     "anka 222025 3 500,00 EUR 365.nadácia Obec Vechec 10. 2. 2026 212025 Obec Vechec - Zmluva o nakladaní a odbere drobného stavebného odpadu SBK Vranov"
-    ]
-   }
+   "url": "https://www.obecgeca.sk/zverejnovanie/zmluvy-faktury-objednavky/cintorin-najomne-zmluvy/",
+   "subory": [],
+   "chyba": "ConnectionError",
+   "znakov": 0
   },
   {
    "id": "3ffc7a4c910b",
@@ -2665,565 +543,19 @@
    "okres": "Trebišov",
    "title": "Nový text na stránke",
    "url": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/",
-   "subory": [
-    {
-     "url": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/",
-     "typ": "stránka",
-     "znakov": 55509
-    },
-    {
-     "url": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/vybudovanie-vodozadrznych-prvkov-opatreni-a-systemov-v-krajine-pre-zabezpecenie-znizenia-rizik-povodni-v-ku-obce-velke-ozorovce-2-realizacny-projekt-programu-revitalizacie-krajiny-a-integrovaneho-manazmentu-povodi-sr-pre-rok-2011-125.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 4307
-    },
-    {
-     "url": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/dodatok-c1-2012-k-zmluve-c-1956-2011-druhy-realizacny-projekt-programu-revitalizacie-krajiny-a-integrovaneho-manazmentu-npovodi-sr-pre-rok-2011-dodatok-c-1-2012-127.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 4146
-    },
-    {
-     "url": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/dodatok-c-2-dz221401205750102-k-zmluve-o-poskytnuti-nenavratneho-financneho-prispevku-cislo-z2214012057501-2-dz221401205750102-140.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 4035
-    }
-   ],
-   "chyba": "",
-   "znakov": 43554,
-   "subor": "data/detaily/2026-12-24/3ffc7a4c910b.txt",
-   "kluc": {
-    "kontakt": [
-     "teľného odpadu, Zmluva Vyvesené: 16. 2. 2022 Dátum zvesenia: 31. 12. 2022 Prepojenie z www stránok na C",
-     "teľného kuchynského a reštauračného odpadu, ZM-KO-OD-22-0012 Vyvesené: 29. 12. 2021 Dátum zvesenia: 31.",
-     "teľom obce a ostatnej verejnosti Vyvesené: 26. 5. 2021 Dátum zvesenia: 31. 12. 2021 Finančný dar za úče"
-    ],
-    "financovanie": [
-     "dotácie na záujmové vzdelávanie detí a mládeže, Zmluva Vyvesené: 7. 3. 2022 Dátum zvesenia: 31. 12. 2022 poskytnutie služieb riadenia projektu s ná",
-     "dotácie na záujmové vzdelávanie detí a mládeže, Zmluva Vyvesené: 13. 12. 2021 Dátum zvesenia: 31. 12. 2021 Umiestnenie Z-BOXU, Zmluva Vyvesené: 7.",
-     "dotácie na materiálno-technické vybavenie DHZO, 1421 454 Vyvesené: 13. 5. 2021 Dátum zvesenia: 31. 12. 2021 poskytnutie služieb v nadväznosti na ak"
-    ],
-    "dodavatel": [
-     "zhotoviteľa zabezpečiť bezchybnú prevádzku redakčného systému a webového sídla objednávateľa www.velkeozorovce.sk, Zmluva Vyvesené:",
-     "dodávateľa: NALIM s.r.o , Sečovce Adresa dodávateľa: Dargov 229 , 076 61 IČO dodávateľa: 31 731 970 Predmet zmluvy: Vybudovanie vod",
-     "dodávateľa: Úrad vlády Slovenskej republiky Adresa dodávateľa: Námestie slobody 1, 813 70 Bratislava 1 IČO dodávateľa: 00151513 Pre"
-    ]
-   }
-  },
-  {
-   "id": "67da40ff43c4",
-   "zdroj": "web obce",
-   "obec": "Vojčice",
-   "okres": "Trebišov",
-   "title": "23. 12. 2026 Zápisnica č. 1 zo dňa 16.12.2026 Úradná tabuľa",
-   "url": "https://www.obecvojcice.sk/uradna-tabula/zapisnica-c-1-zo-dna-16122026-1471.html",
-   "subory": [
-    {
-     "url": "https://www.obecvojcice.sk/uradna-tabula/zapisnica-c-1-zo-dna-16122026-1471.html",
-     "typ": "stránka",
-     "znakov": 2051
-    },
-    {
-     "url": "https://www.obecvojcice.sk/e_download.php?file=/data/uredni_deska/obsah1148_2.pdf&original=Z%C3%A1pisnica%20%C4%8D.%201%20zo%20d%C5%88a%2016.12.2026.pdf",
-     "typ": "odkaz",
-     "znakov": 46090
-    },
-    {
-     "url": "https://www.obecvojcice.sk/obec-1/skst-sokol-vojcice/",
-     "typ": "odkaz",
-     "znakov": 1915
-    },
-    {
-     "url": "https://www.obecvojcice.sk/obec-1/obecny-futbalovy-klub-vojcice/",
-     "typ": "odkaz",
-     "znakov": 1937
-    }
-   ],
-   "chyba": "",
-   "znakov": 46304,
-   "subor": "data/detaily/2026-12-24/67da40ff43c4.txt",
-   "kluc": {
-    "kontakt": [
-     "tel.: +421 56 676 11 38 e-mail: referent1@obecvojcice.sk Úradné hodiny Po: 7.30 - 12.00 12.30 - 15.30 Ut:",
-     "telefóne Viac o aplikácii Stiahnite si našu mobilnú aplikáciu na Logo - Galileo Corporation Technický prevá",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ],
-    "financovanie": [
-     "dotácie z rozpočtu obce na rok 2027 – Klub dôchodcov Vojčice – prerokovanie 18. Žiadosť o poskytnutie dotácie z rozpočtu obce na rok 2027 – OFK Voj",
-     "dotácie z rozpočtu obce na rok 2027 – ŠKST Sokol Vojčice – prerokovanie 20. Žiadosť o poskytnutie dotácie z rozpočtu obce na rok 2027 - Folklórna s",
-     "dotácie z rozpočtu obce na rok 2027 – Klub dôchodcov Vojčice – prerokovanie Klub dôchodcov Vojčice písomne požiadal obec Vojčice o poskytnutie fina"
-    ]
-   }
-  },
-  {
-   "id": "6219173dfe9a",
-   "zdroj": "web obce",
-   "obec": "Vojčice",
-   "okres": "Trebišov",
-   "title": "Zápisnica č. 1 zo dňa 16.12.2026",
-   "url": "https://www.obecvojcice.sk/uradna-tabula/zapisnica-c-1-zo-dna-16122026-1471.html?kshow=1",
-   "subory": [
-    {
-     "url": "https://www.obecvojcice.sk/uradna-tabula/zapisnica-c-1-zo-dna-16122026-1471.html?kshow=1",
-     "typ": "stránka",
-     "znakov": 2051
-    },
-    {
-     "url": "https://www.obecvojcice.sk/e_download.php?file=/data/uredni_deska/obsah1148_2.pdf&original=Z%C3%A1pisnica%20%C4%8D.%201%20zo%20d%C5%88a%2016.12.2026.pdf",
-     "typ": "odkaz",
-     "znakov": 46090
-    },
-    {
-     "url": "https://www.obecvojcice.sk/obec-1/skst-sokol-vojcice/",
-     "typ": "odkaz",
-     "znakov": 1915
-    },
-    {
-     "url": "https://www.obecvojcice.sk/obec-1/obecny-futbalovy-klub-vojcice/",
-     "typ": "odkaz",
-     "znakov": 1937
-    }
-   ],
-   "chyba": "",
-   "znakov": 46312,
-   "subor": "data/detaily/2026-12-24/6219173dfe9a.txt",
-   "kluc": {
-    "kontakt": [
-     "tel.: +421 56 676 11 38 e-mail: referent1@obecvojcice.sk Úradné hodiny Po: 7.30 - 12.00 12.30 - 15.30 Ut:",
-     "telefóne Viac o aplikácii Stiahnite si našu mobilnú aplikáciu na Logo - Galileo Corporation Technický prevá",
-     "teľ: Galileo Corporation s.r.o., Čierna Voda 468, 925 06 Kontakt: Galileo Corporation s.r.o. Posledná ak"
-    ],
-    "financovanie": [
-     "dotácie z rozpočtu obce na rok 2027 – Klub dôchodcov Vojčice – prerokovanie 18. Žiadosť o poskytnutie dotácie z rozpočtu obce na rok 2027 – OFK Voj",
-     "dotácie z rozpočtu obce na rok 2027 – ŠKST Sokol Vojčice – prerokovanie 20. Žiadosť o poskytnutie dotácie z rozpočtu obce na rok 2027 - Folklórna s",
-     "dotácie z rozpočtu obce na rok 2027 – Klub dôchodcov Vojčice – prerokovanie Klub dôchodcov Vojčice písomne požiadal obec Vojčice o poskytnutie fina"
-    ]
-   }
-  },
-  {
-   "id": "fb681008322a",
-   "zdroj": "web obce",
-   "obec": "Vyšná Kamenica",
-   "okres": "Košice",
-   "title": "Nový text na stránke",
-   "url": "https://www.vysnakamenica.sk/zverejnovanie/zmluvy",
-   "subory": [
-    {
-     "url": "https://www.vysnakamenica.sk/zverejnovanie/zmluvy",
-     "typ": "stránka",
-     "znakov": 4739
-    },
-    {
-     "url": "https://www.vysnakamenica.sk",
-     "typ": "odkaz",
-     "znakov": 5411
-    }
-   ],
-   "chyba": "",
-   "znakov": 10253,
-   "subor": "data/detaily/2026-12-24/fb681008322a.txt",
-   "kluc": {
-    "kontakt": [
-     "teľné cookies uložíme len s vaším súhlasom – potrebujeme ich napríklad na zobrazenie videí z YouTube al",
-     "teľ : Obec Vyšná Kamenica Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie SR 9",
-     "teľ : Obec Vyšná Kamenica Dodávateľ : Ing. Ľubomír Šimko 3 000.00 € 20/2026 poskytovanie doručovacej služ"
-    ],
-    "financovanie": [
-     "dotácie Odberateľ : Vyšná Kamenica Dodávateľ : Košický samosprávny kraj 2 700.00 € 14/2026 zámena pozemkov Odberateľ : Milan Sabadoš Dodávateľ : Vy"
-    ],
-    "dodavatel": [
-     "Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie SR 9 000.00 € 21/2026 kúpa vozidla Odberateľ : Obec Vyšn",
-     "Dodávateľ : Ing. Ľubomír Šimko 3 000.00 € 20/2026 poskytovanie doručovacej služby elektronických faktúr Odberateľ : Obec Vyšná Kame",
-     "Dodávateľ : Flowis, s. r. o. 132.69 € 19/2026 Rekonštrukcia vstupu do budovy komunitného centra a obecného úradu v obci Vyšná Kamen"
-    ]
-   }
-  },
-  {
-   "id": "cdc87ab5198f",
-   "zdroj": "web obce",
-   "obec": "Vyšná Kamenica",
-   "okres": "Košice",
-   "title": "22/2026",
-   "url": "https://www.vysnakamenica.sk/zverejnovanie/zmluvy/226123",
-   "subory": [
-    {
-     "url": "https://www.vysnakamenica.sk/zverejnovanie/zmluvy/226123",
-     "typ": "stránka",
-     "znakov": 3742
-    },
-    {
-     "url": "https://www.uradne.sk/user/contract/file/1624128",
-     "typ": "odkaz",
-     "znakov": 60000
-    },
-    {
-     "url": "https://www.crz.gov.sk/zmluva/13281065",
-     "typ": "odkaz",
-     "znakov": 980
-    },
-    {
-     "url": "https://www.vysnakamenica.sk/zverejnovanie/ochrana-osobnych-udajov",
-     "typ": "odkaz",
-     "znakov": 3089
-    }
-   ],
-   "chyba": "",
-   "znakov": 48071,
-   "subor": "data/detaily/2026-12-24/cdc87ab5198f.txt",
-   "kluc": {
-    "kontakt": [
-     "teľné cookies uložíme len s vaším súhlasom – potrebujeme ich napríklad na zobrazenie videí z YouTube al",
-     "teľ : Obec Vyšná Kamenica, IČO: 00324906, Adresa: Vyšná Kamenica 39, Mesto: Bidovce, PSČ: 04445 Dodávateľ",
-     "teľ platcom DPH, cena je vrátane DPH. späť Generované portálom Uradne.sk (otvorí sa v novej karte) Boli"
-    ],
-    "financovanie": [
-     "financovaný alebo spolufinancovaný aj z iných verejných alebo súkromných zdrojov, prijímateľ je povinný zabezpečiť, aby nedošlo k dvojitému financovani",
-     "financovania vyplývajúce z príslušnej podporovanej aktivity, Výzvy alebo iného finančného nástroja tým nie sú dotknuté. 4. Po preskúmaní splnenia podmie",
-     "financovaného z kapitoly Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky na základe schválenej žiadosti o poskytnutie"
-    ],
-    "dodavatel": [
-     "Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie SR, IČO: 50349287, Adresa: Pribinova 4195/25, Mesto: Bra",
-     "dodávateľ platcom DPH, cena je vrátane DPH. späť Generované portálom Uradne.sk (otvorí sa v novej karte) Boli tieto informácie pre",
-     "dodávateľa tovarov, služieb a stavebných prác v podporenom projekte; o) Vyúčtovanie – vyčíslenie a zdokumentovanie skutočných nákla"
-    ]
-   }
-  },
-  {
-   "id": "00971a6b8333",
-   "zdroj": "web obce",
-   "obec": "Vyšný Orlík",
-   "okres": "Svidník",
-   "title": "2026-12-23 - Rozpočet obce na roky 2027-2029 | 0.37 Mb",
-   "url": "https://www.vysnyorlik.sk/files/dokumenty/ostatne-dokumenty/2026-12-23-211441-2026-12-23_-_ROZPO__ET_NA_ROKY_2027-2029.pdf",
-   "subory": [
-    {
-     "url": "https://www.vysnyorlik.sk/files/dokumenty/ostatne-dokumenty/2026-12-23-211441-2026-12-23_-_ROZPO__ET_NA_ROKY_2027-2029.pdf",
-     "typ": "dokument",
-     "znakov": 51562
-    }
-   ],
-   "chyba": "",
-   "znakov": 51562,
-   "subor": "data/detaily/2026-12-24/00971a6b8333.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstve dňa 16.12.2026, č. uznesenia 18/12/2026 Klasifikácia Kód zdroja Text 2027 2028 2029 funkčná eko",
-     "Telefón 1 000,00 € 1 000,00 € 1 000,00 € 0111 632006 41 Elektrina 2 000,00 € 3 000,00 € 3 000,00 € 0111 6320",
-     "Telekomunikačné služby 2,00 € 2,00 € 2,00 € 0320 633004 41 Prevádzkové stroje 0,00 € 0,00 € 0,00 € 0320"
-    ]
-   }
-  },
-  {
-   "id": "d5f0eb99e58d",
-   "zdroj": "web obce",
-   "obec": "Vyšný Orlík",
-   "okres": "Svidník",
-   "title": "Nový text na stránke",
-   "url": "https://www.vysnyorlik.sk/rozpocet-obce",
-   "subory": [
-    {
-     "url": "https://www.vysnyorlik.sk/rozpocet-obce",
-     "typ": "stránka",
-     "znakov": 17267
-    }
-   ],
-   "chyba": "",
-   "znakov": 17319,
-   "subor": "data/detaily/2026-12-24/d5f0eb99e58d.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstve dňa 16.12.2026, č. uznesenia 18/12/2026 Klasifikácia Kód zdroja Text 2027 2028 2029 funkčná eko",
-     "Telefón 1 000,00 € 0111 632006 41 Elektrina 2 000,00 € 3 000,00 € 0111 632007 41 Plyn 4 500,00 € 0111 633001",
-     "Telekomunikačné služby 2,00 € 0320 633004 41 Prevádzkové stroje 0,00 € 0320 633006 41 Všeobecný materiá"
-    ]
-   }
-  },
-  {
-   "id": "75fcc76ea194",
-   "zdroj": "web obce",
-   "obec": "Zbudské Dlhé",
-   "okres": "Humenné",
-   "title": "Uznesenie OZ zo dňa 27.03.2026 | 0.4 Mb",
-   "url": "https://www.zbudskedlhe.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/2026-12-23-082956-Uznesenie_OZ_27.3.2026_.pdf",
-   "subory": [
-    {
-     "url": "https://www.zbudskedlhe.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/2026-12-23-082956-Uznesenie_OZ_27.3.2026_.pdf",
-     "typ": "dokument",
-     "znakov": 14988
-    }
-   ],
-   "chyba": "",
-   "znakov": 14988,
-   "subor": "data/detaily/2026-12-24/75fcc76ea194.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva obce Zbudské Dlhé zo dňa 27.03.2026 (269 - 280 ) Uznesenie č. 269/2026 z rokovania Obecného zas",
-     "teľstva Obce Zbudské Dlhé zo dňa 27.03.2026 K bodu č. 1a) Schválenie programu rokovania Obecné zastupit",
-     "teľstva : 1. Otvorenie a) Schválenie programu rokovania b) Voľba návrhovej komisie c) Určenie overovate"
-    ],
-    "financovanie": [
-     "dotácie na individuálne potreby obce - predloženie na schválenie 9. Výstavba bytových domov v obci Zbudské Dlhé – predloženie na schválenie 10. Nák",
-     "dotácie z Environmentálneho fondu vo výške 439 000 EUR ( v súlade s bodom č.1) na financovanie projektu, 3. Zabezpečenie finančných prostriedkov z",
-     "financovanie Projektu, a to minimálne vo výške 5 % z oprávnených nákladov Projektu a ich použitie na spolufinancovanie Projektu, 4. Návrh zmluvy o posky"
-    ]
-   }
-  },
-  {
-   "id": "333baba1b761",
-   "zdroj": "web obce",
-   "obec": "Zbudské Dlhé",
-   "okres": "Humenné",
-   "title": "Zápisnica z OZ dňa 28.03.2026 | 0.44 Mb",
-   "url": "https://www.zbudskedlhe.sk/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-083037-Z__pisnica_z_OZ_27.03..2026_doc.pdf",
-   "subory": [
-    {
-     "url": "https://www.zbudskedlhe.sk/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-23-083037-Z__pisnica_z_OZ_27.03..2026_doc.pdf",
-     "typ": "dokument",
-     "znakov": 17240
-    }
-   ],
-   "chyba": "",
-   "znakov": 17240,
-   "subor": "data/detaily/2026-12-24/333baba1b761.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva Obce Zbudské Dlhé, konaného dňa 27.03.2026 o 18:00 hod. v zasadačke Obecného úradu v Zbudskom D",
-     "teľstva : Gejza Danko, Július Danko, Milan Dráb, Juraj Goroľ, Emil Grundza, Zdenek Ferenc, Bohuslav Kop",
-     "teľov zápisnice 2. Kontrola plnenia uznesení obecného zastupiteľstva (trvalé úlohy, úlohy v plnení, spl"
-    ],
-    "financovanie": [
-     "dotácie na individuálne potreby obce - predloženie na schválenie 9. Výstavba bytových domov v obci Zbudské Dlhé – predloženie na schválenie 10. Nák",
-     "dotácie „Zvyšovanie energetickej účinnosti verejných budov“. Maximálna žiadaná dotácia je 5000 000,00 EUR. Minimálne spolufinancovanie je 5,0 % z c",
-     "dotáciu z Environmentálneho fondu (príloha č. 3 tejto zápisnice). Návrhová komisia navrhla prijať uznesenie. OZ prijalo nasledovné uznesenie č. 274"
-    ]
-   }
-  },
-  {
-   "id": "3abcac6f80c2",
-   "zdroj": "web obce",
-   "obec": "Šarišské Michaľany",
-   "okres": "Sabinov",
-   "title": "Nový text na stránke",
-   "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
-   "subory": [
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
-     "typ": "stránka",
-     "znakov": 75476
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/oznamenie-o-zacati-konania-o-predlzeni-platnosti-uzemneho-rozhodnutia-na-stavbu-i-68-sarisske-michalany-presov-rekonstrukcia-cesty-zverejnenie-verejnou-vyhlaskou-204.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 1773
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/upovedomenie-o-podani-odvolania-vo-veci-stavebneho-povolenia-stavby-multifunkcne-ihrisko-zverejnenie-verejnou-vyhlaskou-213.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 1638
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/rozhodnutie-o-zamietnuti-odvolania-a-potvrdeni-stavebneho-povolenia-multifunkcne-ihrisko-zverejnenie-verejnou-vyhlaskou-203.html?kshow=9",
-     "typ": "odkaz",
-     "znakov": 1699
-    }
-   ],
-   "chyba": "",
-   "znakov": 35908,
-   "subor": "data/detaily/2026-12-24/3abcac6f80c2.txt",
-   "kluc": {
-    "kontakt": [
-     "teľskej pôsobnosti obce Šarišské Michaľany Vyvesené: 17. 8. 2026 Dátum zvesenia: 1. 9. 2026 Rozhodnutie",
-     "teľskej pôsobnosti obce Šarišské Michaľany Vyvesené: 29. 7. 2026 Dátum zvesenia: 13. 8. 2026 Návrh VZN",
-     "teľskej pôsobnosti obce Šarišské Michaľany Vyvesené: 11. 2. 2026 Dátum zvesenia: 26. 2. 2026 Rozhodnuti"
-    ],
-    "financovanie": [
-     "dotácií z rozpočtu obce Šarišské Michaľany Vyvesené: 1. 9. 2025 Dátum zvesenia: 16. 9. 2025 Rozhodnutie zo zisťovacieho konania - Strategický dokum",
-     "dotácií z rozpočtu obce Šarišské Michaľany Vyvesené: 11. 8. 2025 Dátum zvesenia: 26. 8. 2025 Oznámenie o začatí zlúčeného územného a stavebného kon"
-    ],
-    "stavebny_zamer": [
-     "stavebnom zámere, Silnoprúdové el. rozvody, TS - Verejná vyhláška Vyvesené: 23. 12. 2026 Dátum zvesenia: 7. 1. 2027 VZN 08-2026 o miestnych daniach a miestnom poplatku za komun",
-     "Stavebný zámer - Rodinný dom, rozšírenie splaškovej kanalizácie a vodovodu v lokalite Západ - 1. etapa - verejná vyhláška Vyvesené: 9. 11. 2026 Dátum zvesenia: 24. 11. 2026 R",
-     "stavebnom zámere - Šarišské Michaľany 16 RD - verejná vyhláška Vyvesené: 5. 11. 2026 Dátum zvesenia: 20. 11. 2026 Oznámenie o začatí konania-nariadenie ústneho konania na výrub"
-    ]
-   }
-  },
-  {
-   "id": "a43f7f0cc5c1",
-   "zdroj": "web obce",
-   "obec": "Šarišské Michaľany",
-   "okres": "Sabinov",
-   "title": "Rozhodnutie o stavebnom zámere, Silnoprúdové el. rozvody, TS - Verejná vyhláška",
-   "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/rozhodnutie-o-stavebnom-zamere-silnoprudove-el-rozvody-ts-verejna-vyhlaska-900.html?kshow=9",
-   "subory": [
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/rozhodnutie-o-stavebnom-zamere-silnoprudove-el-rozvody-ts-verejna-vyhlaska-900.html?kshow=9",
-     "typ": "stránka",
-     "znakov": 1619
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/e_download.php?file=/data/uredni_deska/obsah870_1.pdf&original=Rozhodnutie%20o%20stavebnom%20z%C3%A1mere%20-%20Verejn%C3%A1%20vyhl%C3%A1%C5%A1ka.pdf",
-     "typ": "odkaz",
-     "znakov": 11262
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/komisie-oz/komisia-zivotneho-prostredia-a-verejnych-priestranstiev/",
-     "typ": "odkaz",
-     "znakov": 6149
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/komisie-oz/komisia-na-ochranu-verejneho-zaujmu/",
-     "typ": "odkaz",
-     "znakov": 4077
-    }
-   ],
-   "chyba": "",
-   "znakov": 23707,
-   "subor": "data/detaily/2026-12-24/a43f7f0cc5c1.txt",
-   "kluc": {
-    "kontakt": [
-     "teľov. Obcou preteká rieka Torysa. Prvá písomná zmienka o obci pochádza z roku 1248 pod názvom Szent Mi",
-     "l.: 051 4582 216 (pevná linka) obec: obec@sarisskemichalany.sk starosta: starosta@sarisskemichalany.sk Úr",
-     "ľnú súčasť tohto rozhodnutia. Projektovú dokumentáciu vypracoval MJ projekt s.r.o., Ing. Jakub Mikloš,"
-    ],
-    "stavebny_zamer": [
-     "stavebnom zámere, Silnoprúdové el. rozvody, TS - Verejná vyhláška - Oficiálna stránka obce Šarišské Michaľany Rozhodnutie o stavebnom zámere, Silnoprúdové el. rozvody, TS - Ver",
-     "stavebnom zámere - Verejná vyhláška.pdf Typ: PDF dokument, Veľkosť: 212.26 kB Vyvesené: 23. 12. 2026 Dátum zvesenia: 7. 1. 2027 Samospráva Kalendár December 2026 Po Ut St Št Pi",
-     "avebnom zámere líniovej stavby: ,,SO 01 Silnoprúdové elektrické rozvody, PS 01 Trafostanica“ umiestnenej na pozemkoch KN-C parc. č. 573/4, 573/13, 573/23, 573/42, 146/205, 500/"
-    ],
-    "dodavatel": [
-     "dávateľsky. 11. Pre stavbu sa môžu používať iba výrobky, ktoré majú také vlastnosti, že je zabezpečená hospodárnosť výstavby, požiad"
-    ]
-   }
-  },
-  {
-   "id": "662c8c55d3f2",
-   "zdroj": "web obce",
-   "obec": "Šarišské Michaľany",
-   "okres": "Sabinov",
-   "title": "23. 12. 2026 Rozhodnutie o stavebnom zámere, Silnoprúdové el. rozvody, TS - Verejná vyhláška Úradná tabuľa",
-   "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/rozhodnutie-o-stavebnom-zamere-silnoprudove-el-rozvody-ts-verejna-vyhlaska-900.html",
-   "subory": [
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/rozhodnutie-o-stavebnom-zamere-silnoprudove-el-rozvody-ts-verejna-vyhlaska-900.html",
-     "typ": "stránka",
-     "znakov": 1619
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/e_download.php?file=/data/uredni_deska/obsah870_1.pdf&original=Rozhodnutie%20o%20stavebnom%20z%C3%A1mere%20-%20Verejn%C3%A1%20vyhl%C3%A1%C5%A1ka.pdf",
-     "typ": "odkaz",
-     "znakov": 11262
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
-     "typ": "odkaz",
-     "znakov": 75476
-    },
-    {
-     "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/zmluvy-faktury-objednavky-2026/",
-     "typ": "odkaz",
-     "znakov": 4742
-    }
-   ],
-   "chyba": "",
-   "znakov": 58176,
-   "subor": "data/detaily/2026-12-24/662c8c55d3f2.txt",
-   "kluc": {
-    "kontakt": [
-     "teľov. Obcou preteká rieka Torysa. Prvá písomná zmienka o obci pochádza z roku 1248 pod názvom Szent Mi",
-     "l.: 051 4582 216 (pevná linka) obec: obec@sarisskemichalany.sk starosta: starosta@sarisskemichalany.sk Úr",
-     "ľnú súčasť tohto rozhodnutia. Projektovú dokumentáciu vypracoval MJ projekt s.r.o., Ing. Jakub Mikloš,"
-    ],
-    "financovanie": [
-     "tácií z rozpočtu obce Šarišské Michaľany Vyvesené: 1. 9. 2025 Dátum zvesenia: 16. 9. 2025 Rozhodnutie zo zisťovacieho konania - Strategický dokumen",
-     "tácií z rozpočtu obce Šarišské Michaľany Vyvesené: 11. 8. 2025 Dátum zvesenia: 26. 8. 2025 Oznámenie o začatí zlúčeného územného a stavebného konan",
-     "tácie na prevádzku a mzdy pre materskú školu a školské zariadenia v zriaďovateľskej pôsobnosti Obce Šarišské Michaľany na kalendárny rok 2023, ktor"
-    ],
-    "stavebny_zamer": [
-     "stavebnom zámere, Silnoprúdové el. rozvody, TS - Verejná vyhláška - Oficiálna stránka obce Šarišské Michaľany Rozhodnutie o stavebnom zámere, Silnoprúdové el. rozvody, TS - Ver",
-     "stavebnom zámere - Verejná vyhláška.pdf Typ: PDF dokument, Veľkosť: 212.26 kB Vyvesené: 23. 12. 2026 Dátum zvesenia: 7. 1. 2027 Samospráva Kalendár December 2026 Po Ut St Št Pi",
-     "avebnom zámere líniovej stavby: ,,SO 01 Silnoprúdové elektrické rozvody, PS 01 Trafostanica“ umiestnenej na pozemkoch KN-C parc. č. 573/4, 573/13, 573/23, 573/42, 146/205, 500/"
-    ],
-    "dodavatel": [
-     "dávateľsky. 11. Pre stavbu sa môžu používať iba výrobky, ktoré majú také vlastnosti, že je zabezpečená hospodárnosť výstavby, požiad"
-    ]
-   }
-  },
-  {
-   "id": "934213ecebbe",
-   "zdroj": "web obce",
-   "obec": "Široké",
-   "okres": "Prešov",
-   "title": "Stiahnuť súbor Zápisnica z II. riadneho zasadnutia OZ 17.12.2026 Veľkosť a typ súboru 623 KB / PDF",
-   "url": "https://siroke.sk/wp-content/uploads/dokumenty/zapisnice-a-uznesenia-oz/zapisnica-z-ii.-riadneho-zasadnutia-oz-17.12.2026-p15drg.pdf",
-   "subory": [
-    {
-     "url": "https://siroke.sk/wp-content/uploads/dokumenty/zapisnice-a-uznesenia-oz/zapisnica-z-ii.-riadneho-zasadnutia-oz-17.12.2026-p15drg.pdf",
-     "typ": "dokument",
-     "znakov": 38216
-    }
-   ],
-   "chyba": "",
-   "znakov": 38216,
-   "subor": "data/detaily/2026-12-24/934213ecebbe.txt",
-   "kluc": {
-    "kontakt": [
-     "teľstva , konaného dňa 17.12.2026 v zasadacej miestnosti OcÚ v Širokom V Širokom dňa 21.12.2026 Zápisni",
-     "teľstva , konaného dňa 17.12.2026 v zasadacej miestnosti OcÚ v Širokom Prítomní: podľa prezenčnej listi",
-     "teľov zápisnice 3. Prerokovanie Návrhu Dodatku č. 1 rokovacieho poriadku OZ 4. Voľba hlavného kontrolór"
-    ],
-    "financovanie": [
-     "dotácie z rozpočtu obce na rok 2026 7. Prerokovanie žiadosti Futbalového klubu Široké o poskytnutie dotácie z rozpočtu obce na rok 2027 8. Prerokov",
-     "dotácie z rozpočtu obce na rok 2027 9. Prerokovanie žiadosti Dedinskej folklórnej skupiny Širočan Široké o poskytnutie dotácie z rozpočtu obce na r",
-     "dotácie z rozpočtu obce na rok 2027 11. Prerokovanie žiadosti SZZ Široké o poskytnutie dotácie z rozpočtu obce na rok 2027 12. Prerokovanie žiadost"
-    ]
-   }
-  },
-  {
-   "id": "9ee40e9e4734",
-   "zdroj": "web obce",
-   "obec": "Švábovce",
-   "okres": "Poprad",
-   "title": "Futbalový zápas FK Švábovce – Futbalový klub Svit Šport Miesto: futbalové ihrisko Švábovce Čas: 18 apr 16:30",
-   "url": "https://obecsvabovce.sk/udalosti/sport/futbalovy-zapas-fk-svabovce-futbalovy-klub-svit-2/",
-   "subory": [
-    {
-     "url": "https://obecsvabovce.sk/udalosti/sport/futbalovy-zapas-fk-svabovce-futbalovy-klub-svit-2/",
-     "typ": "stránka",
-     "znakov": 1596
-    },
-    {
-     "url": "https://obecsvabovce.sk/udalosti/sport/futbalovy-zapas-fk-svabovce-tj-partizan-vernar-3/",
-     "typ": "odkaz",
-     "znakov": 1594
-    },
-    {
-     "url": "https://obecsvabovce.sk",
-     "typ": "odkaz",
-     "znakov": 8019
-    },
-    {
-     "url": "https://obecsvabovce.sk/obec/sport/",
-     "typ": "odkaz",
-     "znakov": 2559
-    }
-   ],
-   "chyba": "",
-   "znakov": 14055,
-   "subor": "data/detaily/2026-12-24/9ee40e9e4734.txt",
-   "kluc": {
-    "kontakt": [
-     "teľňa tlačív Pre občanov Zvoz odpadu Kalendár Najbližšie udalosti Silvester 2026 Podujatia Miesto: Náme",
-     "teľňa tlačív Pre občanov Oznam – Stavebný úrad Stavebný úrad 23. 12. a 28. 12. – 31. 12. 2026 neúraduje"
-    ]
-   }
-  },
-  {
-   "id": "e9cd7f5b4356",
-   "zdroj": "web obce",
-   "obec": "Pečovská Nová Ves",
-   "okres": "Sabinov",
-   "title": "23.12.2026 Spoločný stavebný úrad v Pečovskej Novej Vsi bude v dňoch 28.12.2026 - 8.1.2027 zatvorený",
-   "url": "https://www.pecovska.sk/zivot-v-obci/aktuality/zivot-v-obci/aktuality/spolocny-stavebny-urad-v-pecovskej-novej-vsi-bude-v-dnoch-28122026-812027-zatvoreny-a22-1083",
    "subory": [],
-   "chyba": "HTTPError",
+   "chyba": "ConnectionError",
+   "znakov": 0
+  },
+  {
+   "id": "39a8dd89766c",
+   "zdroj": "web obce",
+   "obec": "Vlková",
+   "okres": "Kežmarok",
+   "title": "Nový text na stránke",
+   "url": "https://www.vlkova.sk/zverejnovanie/uradna-tabula/rozpocet-na-roky-2022-2024-18.html",
+   "subory": [],
+   "chyba": "ConnectionError",
    "znakov": 0
   }
  ]

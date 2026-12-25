@@ -1,33 +1,8 @@
 {
- "datum": "2026-12-24",
+ "datum": "2026-12-25",
  "obstaravania": [],
  "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [
-  {
-   "kategoria": "fond",
-   "nazov": "Vody – výzva č. B1 (2027)",
-   "temy": [],
-   "url": "https://envirofond.sk/vody-vyzva-c-b1-2027/",
-   "zdroj": "Environmentálny fond",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "fond",
-   "nazov": "Výzva č. B-1 2027 pre oblasť B: Ochrana a využívanie vôd",
-   "temy": [],
-   "url": "https://envirofond.sk/2026/12/23/vyzva-c-b-1-2027-pre-oblast-b-ochrana-a-vyuzivanie-vod/",
-   "zdroj": "Environmentálny fond",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "ministerstvo",
-   "nazov": "Informácia o zmenách v zberovom module IS SoS od januára 2027 v súvislosti s účinnosťou zákona o príspevku na pomoc pri odkázanosti",
-   "temy": [],
-   "url": "https://www.employment.gov.sk/files/sk/rodina-socialna-pomoc/prispevok-pomoc-pri-odkazanosti/informacie-poskytovatelov-starostlivosti/zmeny-zm_is-sos_0127.pdf",
-   "zdroj": "MPSVR SR (Ihrisko pre každé dieťa)",
-   "zhoda_tem": false
-  }
- ],
+ "vyzvy": [],
  "zmluvy": []
 }
