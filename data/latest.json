@@ -1,6 +1,29 @@
 {
- "datum": "2026-12-25",
+ "datum": "2026-12-26",
  "nalezy": [
+  {
+   "firmy": [],
+   "kod": "543705",
+   "kraj": "Košický kraj",
+   "obec": "Veľký Folkmar",
+   "okres": "Gelnica",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…e životného prostredia a skvalitnenie verejného športového priestoru vo Veľkom Folkmari prostredníctvom výsadby stromov v okolí futbalového ihriska a obnovy futbalového trávnika. dnes, sobota 26. 12. 2026 zajtra, nedeľa 27. 12. 2026 zamračené, slabý severný vietor Najvyššia teplota 5° Najnižšia teplota -2°…"
+   ],
+   "url": "https://www.velkyfolkmar.sk/",
+   "zdroj": "https://www.velkyfolkmar.sk/",
+   "zmena_stranky": true
+  },
   {
    "firmy": [],
    "kod": "521370",
@@ -18,8 +41,8 @@
    "ukazky": [
     "…Futbalové ihrisko-príprava na oslavy 760.výročie obce Geča…"
    ],
-   "url": "https://www.obecgeca.sk/zverejnovanie/zmluvy-faktury-objednavky/cintorin-najomne-zmluvy/",
-   "zdroj": "https://www.obecgeca.sk/zverejnovanie/zmluvy-faktury-objednavky/cintorin-najomne-zmluvy/",
+   "url": "https://www.obecgeca.sk/obec/projekty-obce/",
+   "zdroj": "https://www.obecgeca.sk/obec/projekty-obce/",
    "zmena_stranky": true
   },
   {
@@ -83,24 +106,75 @@
   },
   {
    "firmy": [],
-   "kod": "521957",
+   "kod": "525634",
    "kraj": "Košický kraj",
-   "obec": "Ruskov",
-   "okres": "Košice",
+   "obec": "Dobšiná",
+   "okres": "Rožňava",
+   "projekcia": false,
+   "statut": "MESTO",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Mobiliár"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…ZAKÚPENIE A OSADENIE LAVIČIEK, ODPADKOVÝCH KOŠOV, STOJANOV NA BICYKLE A VSTUPNÝCH BRÁNOK NA NOVOVYBUDOVANOM DETSKOM DOPRAVNOM IHRISKU A NA NÁMESTÍ V MESTE DOBŠINÁ Program, opatrenie: Výnos Ministerstva financií SR číslo 26825/2005-441 z 9. decembra 2005 o poskytovaní dotácií v pôsobnosti Mini…",
+    "…ZAKÚPENIE A OSADENIE LAVIČIEK, ODPADKOVÝCH KOŠOV, STOJANOV NA BICYKLE A VSTUPNÝCH BRÁNOK NA NOVOVYBUDOVANOM DETSKOM DOPRAVNOM IHRISKU A NA NÁMESTÍ V MESTE DOBŠINÁ Program, opatrenie: Výnos …",
+    "…ZAKÚPENIE A OSADENIE LAVIČIEK, ODPADKOVÝCH KOŠOV, STOJANOV NA BICYKLE A VSTUPNÝCH BRÁNOK NA NOVOVYBUDOVANOM DETSKOM DOPRAVNOM IHRISKU A NA NÁMESTÍ V MESTE DOBŠINÁ Program, opatrenie: Výnos Ministerstva financ…"
+   ],
+   "url": "https://dobsina.sk/rozvoj/projekty-s-podporou",
+   "zdroj": "https://dobsina.sk/rozvoj/projekty-s-podporou",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "525871",
+   "kraj": "Košický kraj",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "prilohy": [
+    "https://www.obeckrasnohorskepodhradie.sk/files/2022-02-04-101843-V__ZVA_NA_PREDKLADANIE_PON__K__Interi__rov___vybavenie.pdf",
+    "https://www.obeckrasnohorskepodhradie.sk/files/2022-02-04-101907-__pecifik__cia__interi__rov___vybavenie.pdf",
+    "https://www.obeckrasnohorskepodhradie.sk/files/2022-02-04-101856-K__pna__zmluva_N__vrh_Interi__rov____vybavenie.pdf"
+   ],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Športovisko",
+    "Dotácia / výzva"
+   ],
+   "title": "Verejné obstarávanie",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Verejné obstarávanie",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "… resp. kvality, ako je uvedený vo výzve resp. Pri časti 1 ELEKTROTECHNIKA, sa požaduje napísať v ponuke konkrétny typ PC zostavy ,Monitoru, Multifunkčného zariadenia , Televízora , DVD prehrávača pre porovnanie ponuky s požadovanými parametrami. Príloha č.2 PONUKA predložená podľa § 117 zák.č. 343/2015 Z.z. o ver…",
+    "…cd, DVI, repro, čierny Specifikacia: Uhlopriečka: 24 palcov Vstupy: analog VGA D-SUB, DVI Typ panelu: TFT / TN Rozlíšenie:1920 x 1080 bodov Multifunkčné zariadenie Tlačová technológia: Laserová 1 ks Tlač: čiernobiela Rýchlosť tlače: 18 str/min Maximálne rozlíšenie: 600 Max.mesačné zaťaženie: 5000 sek./mes. Max.…",
+    "…ných komunít v mestských a vidieckych oblastiach . Č. zmluvy : ZM_SEP-IMRK2-2018-002547 • S ohľadom na tú skutočnosť, že predmet zákazky je spolufinancovaný z fondov EÚ, verejný obstarávateľ informuje uchádzačov/záujemcov, resp. iné hospodárske subjekty o stanovení osobitných podmienok plnenia zmluvy a to: • Vzhľad…",
+    "…áujemcov, resp. iné hospodárske subjekty o stanovení osobitných podmienok plnenia zmluvy a to: • Vzhľadom na to, že predmet tejto zmluvy je spolufinancovaný z rozpočtu EÚ, zhotoviteľ sa zaväzuje strpieť výkon kontroly/auditu súvisiaceho s realizáciou predmetu zákazky zo strany akýchkoľvek oprávnených osôb a poskytn…"
+   ],
+   "url": "https://www.obeckrasnohorskepodhradie.sk/verejne-obstaravanie",
+   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/"
+  },
+  {
+   "firmy": [],
+   "kod": "525871",
+   "kraj": "Košický kraj",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
-   "sumy_eur": [
-    358686.0,
-    348635.0,
-    348365.0,
-    52000.0,
-    40000.0
-   ],
+   "sumy_eur": [],
    "temy": [
     "Dotácia / výzva"
    ],
-   "title": "Stiahnuť súbor Uznesenia č. 12-29 Veľkosť a typ súboru 350 KB / PDF",
+   "title": "Zasadnutie obecného zastupiteľstva",
    "typ": [
     "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
@@ -108,10 +182,11 @@
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…. Martin Smrčo starosta obce OBEC RUSKOV UZNESENIE OBECNÉHO ZASTUPITEĽSTVA OBCE RUSKOV č. 13/2026 zo zasadnutia OZ dňa 14.12.2026 K bodu 4: Žiadosti o dotácie z rozpočtu obce Obecné zastupiteľstvo v Ruskove schvaľuje – poskytnutie dotácie z rozpočtu obce nasledovne: A) TJ Lokomotíva Ruskov: 3 000 € Hlasovanie: ZA: 6 …"
+    "…udka – Zmluva o prenájme 12. Zámer vytvorenia sociálneho podniku (s.r.o.) – nové uznesenie pre zmenu legislatívy 13. Environmentálny fond – žiadosť o dotáciu, oblasť: Program obnovy dediny (POD) 14. Vysporiadanie pozemku pod objektom MŠ (Pačanská 684) par. číslo KN-C 2606/9 15. Slovenská pošta, a.s – Žiadosť o súhla…",
+    "…. Zámer vytvorenia sociálneho podniku (s.r.o.) – nové uznesenie pre zmenu legislatívy 13. Environmentálny fond – žiadosť o dotáciu, oblasť: Program obnovy dediny (POD) 14. Vysporiadanie pozemku pod objektom MŠ (Pačanská 684) par. číslo KN-C 2606/9 15. Slovenská pošta, a.s – Žiadosť o súhlas so zriadením ON LINE zberne T…"
    ],
-   "url": "https://obecruskov.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-c.-12-29-kfvvhk.pdf",
-   "zdroj": "https://obecruskov.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2026-06-10-224936-Pozv__nka_OZ_na___15.6.2026.pdf",
+   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/pozvanky-na-zasadnutie-oz"
   },
   {
    "firmy": [],
@@ -240,6 +315,126 @@
   },
   {
    "firmy": [],
+   "kod": "519057",
+   "kraj": "Prešovský kraj",
+   "obec": "Becherov",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Workout / fitness"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Verejné obstarávanie"
+   ],
+   "ukazky": [
+    "…v Dodávateľ : HARPEX, s.r.o. Gravírované tabuľky na vojnový cintorín Odberateľ : Obec Becherov Dodávateľ : H&H Slovakia, s.r.o. Exteriérové fitness stroje Odberateľ : Obec Becherov Dodávateľ : BRANO, s.r.o. Práce a materiál - Pevná hasičská základňa Odberateľ : Obec Becherov Dodávateľ : Fedan, s.r.o. Oprav…"
+   ],
+   "url": "https://www.obecbecherov.sk/objednavky",
+   "zdroj": "https://www.obecbecherov.sk/objednavky",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519359",
+   "kraj": "Prešovský kraj",
+   "obec": "Kochanovce",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…č.1 | PDF | 0.33 Mb Dátum vyvesenia: 16.12.2019 Publicita | PDF | 0.06 Mb Dátum vyvesenia: 11.11.2019 Vybudovanie detského a multifunkčného ihriska v obci Kochanovce Dodatok č.1 | PDF | 4.09 Mb Dátum vyvesenia: 14.08.2019 Stavebné úpravy OcÚ Kochanovce Zmluva o dieo2562019 | PDF | 1.06 Mb Dátum vyvesenia: …",
+    "…vere - Dodatok č.1 | PDF | 0.33 Mb Dátum vyvesenia: 16.12.2019 Publicita | PDF | 0.06 Mb Dátum vyvesenia: 11.11.2019 Vybudovanie detského a multifunkčného ihriska v obci Kochanovce Dodatok č.1 | PDF | 4.09 Mb Dátum vyvesenia: 14.08.2019 Stavebné úpravy OcÚ Kochanovce Zmluva o dieo2562019 | PDF | 1.06 Mb Dátum vyv…",
+    "…Mb Dátum vyvesenia: 10.12.2021 Dátum vyvesenia: 09.12.2021 Zmluva 1445/2021 | PDF | 2.36 Mb Dátum vyvesenia: 08.12.2021 Zmluva o poskytnutí regionálneho príspevku Zmluva o poskytnutí FP | PDF | 5.17 Mb Dátum vyvesenia: 18.11.2021 č. IROP-CLLD-AJA7-512-001-007 Zmluva o grantovom účte | PDF | 0.07 Mb Dátum vyvesenia: 04.11…"
+   ],
+   "url": "https://www.obeckochanovce.sk/archiv-zmluv",
+   "zdroj": "https://www.obeckochanovce.sk/archiv-zmluv",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519359",
+   "kraj": "Prešovský kraj",
+   "obec": "Kochanovce",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Verejné obstarávanie"
+   ],
+   "ukazky": [
+    "… Rekonštrukcia spevnených plôch pri obecnom úrade Výzva na predkladanie cenových ponúk | PDF | 0.93 Mb Dátum vyvesenia: 06.04.2024 Pohybovo oddychová zóna v obci Kochanovce Výzva na predkladanie cenových ponúk | PDF | 0.99 Mb Revitalizácia zelene pred obecným úradom Dátum vyvesenia: 14.05.2019 Revitalizácia parku…",
+    "… | PDF | 0.93 Mb Dátum vyvesenia: 06.04.2024 Pohybovo oddychová zóna v obci Kochanovce Výzva na predkladanie cenových ponúk | PDF | 0.99 Mb Revitalizácia zelene pred obecným úradom Dátum vyvesenia: 14.05.2019 Revitalizácia parku v obci Kochanovce | ZIP | 7.49 Mb Dátum vyvesenia: 11.05.2018 Výzva na predkladanie …"
+   ],
+   "url": "https://www.obeckochanovce.sk/verejne-obstaravanie",
+   "zdroj": "https://www.obeckochanovce.sk/verejne-obstaravanie",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519979",
+   "kraj": "Prešovský kraj",
+   "obec": "Zlaté",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu"
+   ],
+   "ukazky": [
+    "…ácia Volkswagen z finančnou podporou z rozpočtu obce Zlaté a príspevku Urbárskej spoločnosti obyvateľov obce Zlaté Cieľ projektu: - Podpora voľnočasových aktivít detí ZŠ s MŠ a možnosť organizovania spoločných podujatí s cieľom spájať viaceré generácie detí, rodičov a seniorov obce - sústredenie časti vyučovania…",
+    "…97,- EUR - obnoviť materiálne zabezpečenie pre športové aktivity v obci formou nákupu nových hracích stolov - zlepšiť podmienky pre šport a voľnočasové aktivity detí, mládeže a dospelých v obci Zlaté - umožniť záujemcom aktívne sa zapájať do športu a zároveň \"spájať \" viaceré generácie bez rozdielu - poskytnúť…",
+    "…9 Projekt: Vyšportuj si zlato v Zlatom Finančný zdroj : Dotácia z rozpočtu Prešovského samosprávneho kraja Výška podpory PSK : 1000,- EUR , spolufinancovanie z rozpočtu obce Zlaté : 297,- EUR - obnoviť materiálne zabezpečenie pre športové aktivity v obci formou nákupu nových hracích stolov - zlepšiť podmienky pre šp…",
+    "…rojekt : Rekonštrukcia hygienických zariadení v ZŠ s MŠ Zlaté Finančný zdroj : Dotácia Ministerstva financií SR Výška podpory: 8000,- EUR , spolufinancovanie obce Zlaté : 6 578,- EUR - Zlepšenie hygienických podmienok pobytu detí Základnej a materskej školy - Skrášlenie prostredia v interiéri školy - Renovácia zdrav…"
+   ],
+   "url": "https://www.obeczlate.sk/projekty",
+   "zdroj": "https://www.obeczlate.sk/projekty",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "520055",
+   "kraj": "Prešovský kraj",
+   "obec": "Brekov",
+   "okres": "Humenné",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "… | PDF | 0.07 Mb Dátum vyvesenia: 25.04.2023 Kanalizácia Brekov - stokový systém západ | PDF | 0.35 Mb Dátum vyvesenia: 23.06.2023 Športovo-oddychová zóna | PDF | 4.55 Mb Dátum vyvesenia: 08.11.2022 Národný projekt ĽUDIA A HRADY | PDF | 0.12 Mb Dátum vyvesenia: 17.10.2022 Modernizácia kuchyne kultúrneho domu v Br…"
+   ],
+   "url": "https://www.brekov.sk/projekty",
+   "zdroj": "https://www.brekov.sk/projekty",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
    "kod": "520276",
    "kraj": "Prešovský kraj",
    "obec": "Jabloň",
@@ -298,6 +493,63 @@
   },
   {
    "firmy": [],
+   "kod": "528897",
+   "kraj": "Prešovský kraj",
+   "obec": "Nižná Sitnica",
+   "okres": "Humenné",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Oplotenie",
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…: Obec Nižná Sitnica Dodávateľ : KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group Poskytnutie dotácie - Revitalizácia plochy pri futbalovom ihrisku Odberateľ : Obec Nižná Sitnica Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky Rozpis služieb a jednotkových ci…",
+    "…, a.s. Údržba verejných priestranstiev a budov obce Odberateľ : Obec Nižná Sitnica Dodávateľ : Vladimír Magej Realizácia stavebných práce \" Oplotenie pozemku, dodávka a montáž plechového skladu v obci Nižná Sitnica Odberateľ : Obec Nižná Sitnica Dodávateľ : MOPOSTAV, s.r.o. Zabezpečenie praktického vyučovani…",
+    "…ná Sitnica- stavebná časť Odberateľ : Obec Nižná Sitnica Dodávateľ : KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group Poskytnutie dotácie - Revitalizácia plochy pri futbalovom ihrisku Odberateľ : Obec Nižná Sitnica Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky Ro…",
+    "… služieb a jednotkových cien- príloha č.1 Odberateľ : Obec Nižná Sitnica Dodávateľ : KOSIT EAST s.r.o. Poskytnutie úveru-predfinancovanie a spolufinancovanie projektu s názvom: \"Na bicykli alebo na koni po poľsko-slovenskom pohraničí\" Odberateľ : Obec Nižná Sitnica Dodávateľ : Prima banka Slovensko, a.s. Údržba vere…"
+   ],
+   "url": "https://www.niznasitnica.sk/zverejnovanie/zmluvy",
+   "zdroj": "https://www.niznasitnica.sk/zverejnovanie/zmluvy",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "528897",
+   "kraj": "Prešovský kraj",
+   "obec": "Nižná Sitnica",
+   "okres": "Humenné",
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Oplotenie",
+    "Edukačné tabule"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Verejné obstarávanie",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…1.2019 \"Rekonštrukcia miestnych komunikácií v obci Nižná Sitnica Záznam z prieskumu trhu | PDF | 0.18 Mb Dátum vyvesenia: 16.10.2019 „Areál detského ihriska v obci Nižná Sitnica“ Súhrnné štvrťročné správy o zákazkách z nízkou hodnotou a s cena Súhrnná správa za I. štvrťrok 2022 | PDF | 0.11 Mb Dátum vyvesenia: 18.0…",
+    "…ej len „zákon“), REKONŠTRUKCIA MIESTNYCH KOMUNIKÁCIÍ V OBCI NIŽNÁ SITNICA | PDF | 0.04 Mb Objekt : SO 01 MIESTNE KOMUNIKÁCIE, vetva G Areál detského ihriska v obci Nižná Sitnica | PDF | 0.34 Mb Dátum vyvesenia: 02.10.2019 Areál detského ihriska v obci Nižná Sitnica | DOC | 0.09 Mb Areál detského ihriska v obci Nižn…",
+    "…Areál detského ihriska v obci Nižná Sitnica | PDF | 0.25 Mb Areál detského ihriska v obci Nižná Sitnica | PDF | 0.24 Mb Výstavba chodníkov, oplotenia, osvetlenia a informačnej tabule na cintoríne v obci Nižná Sitnica | PDF | 0.22 Mb Dátum vyvesenia: 22.10.2018 Zákazka s nízkou hodnotou-výzva na predkladanie …",
+    "… v obci Nižná Sitnica | PDF | 0.22 Mb Dátum vyvesenia: 22.10.2018 Zákazka s nízkou hodnotou-výzva na predkladanie ponuk Výstavba chodníkov, oplotenia, osvetlenia a informačnej tabule na cintoríne v obci Nižná Sitnica | PDF | 0.12 Mb Zákazka s nízkou hodnotou-návrh na plnenie kritéria Výstavba chodníkov, oplo…",
+    "… obci Nižná Sitnica | PDF | 0.25 Mb Areál detského ihriska v obci Nižná Sitnica | PDF | 0.24 Mb Výstavba chodníkov, oplotenia, osvetlenia a informačnej tabule na cintoríne v obci Nižná Sitnica | PDF | 0.22 Mb Dátum vyvesenia: 22.10.2018 Zákazka s nízkou hodnotou-výzva na predkladanie ponuk Výstavba chodníkov, oploten…"
+   ],
+   "url": "https://www.niznasitnica.sk/zverejnovanie/verejne-obstaravanie",
+   "zdroj": "https://www.niznasitnica.sk/zverejnovanie/verejne-obstaravanie",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
    "kod": "523798",
    "kraj": "Prešovský kraj",
    "obec": "Rakúsy",
@@ -333,10 +585,373 @@
   },
   {
    "firmy": [],
-   "kod": "524042",
+   "kod": "520187",
    "kraj": "Prešovský kraj",
-   "obec": "Vlková",
-   "okres": "Kežmarok",
+   "obec": "Habura",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Mobiliár"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Pozvánka na zastupiteľstvo"
+   ],
+   "ukazky": [
+    "…ustanovujúce zasadnutie obecného zastupiteľstva | PDF | 0.2 Mb Dátum vyvesenia: 16.11.2026 MIKULÁŠ PRICHÁDZA DO HABURY! Odhalenie VASIĽOVEJ LAVIČKY Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru…"
+   ],
+   "url": "https://www.habura.sk/zivot-v-obci/aktuality/ustanovujuce-zasadnutie-obecneho-zastupitelstva-a22-866",
+   "zdroj": "https://www.habura.sk/zivot-v-obci/aktuality/ustanovujuce-zasadnutie-obecneho-zastupitelstva-a22-866",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "520187",
+   "kraj": "Prešovský kraj",
+   "obec": "Habura",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Mobiliár"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Pozvánka na zastupiteľstvo"
+   ],
+   "ukazky": [
+    "…MIKULÁŠ PRICHÁDZA DO HABURY! Ustanovujúce zasadnutie obecného zastupiteľstva Odhalenie VASIĽOVEJ LAVIČKY Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru Ozvučovacia technika na zabezpečovanie kultúrono-spoločenských podujatí v interiéroch a exteriéroch obc…"
+   ],
+   "url": "https://www.habura.sk/",
+   "zdroj": "https://www.habura.sk/",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "521078",
+   "kraj": "Prešovský kraj",
+   "obec": "Zbudská Belá",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…Oficiálne stránky Obec Zbudská Belá Rozšírenie detského ihriska v obci Voľba hlavného kontrolóra obce Arboristické práce, ošetrenie drevín Zbudská Belá Nové schody na obecnom úrade Obecná turistická ubytovňa…"
+   ],
+   "url": "https://www.zbudskabela.sk/pozvanka-mikulas-a22-789",
+   "zdroj": "https://www.zbudskabela.sk/pozvanka-mikulas-a22-789",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "521078",
+   "kraj": "Prešovský kraj",
+   "obec": "Zbudská Belá",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…Oficiálne stránky Obec Zbudská Belá Rozšírenie detského ihriska v obci Voľba hlavného kontrolóra obce Arboristické práce, ošetrenie drevín Zbudská Belá Nové schody na obecnom úrade Obecná turistická ubytovňa Letecké snímky …"
+   ],
+   "url": "https://www.zbudskabela.sk/",
+   "zdroj": "https://www.zbudskabela.sk/",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "521078",
+   "kraj": "Prešovský kraj",
+   "obec": "Zbudská Belá",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…í NFP č.309070Y948 | 0.68 Mb Dátum vyvesenia: 03.02.2022 Fúra. Dodatok č. 1/2022 | 0.26 Mb Dátum vyvesenia: 10.02.2022 Zmluva č. E152908U03 Envirofond | 0.61 Mb Dátum vyvesenia: 19.11.2021 Zmluva o poskytnutí F P č.21-311-00092 | 0.83 Mb Dátum vyvesenia: 28.10.2021 Kúpna zmluva KOCHT | 2.77 Mb Dátum vyvesenia…",
+    "…kytnutí dotácie z rezervy úradu vlády SR | 0.65 Mb Dátum vyvesenia: 09.02.2015 Zmluva o kúpe cenných papierov | 0.26 Mb Zmluva o poskytnutí nenávratného finančného príspevku | 5.79 Mb Zmluva o zriadení záložného práva na pohľadávky z účtu | 1.14 Mb Zmluva o vyplňovacom práve k blankozmenke | 0.96 Mb Zmluva o termínovanom úvere | 0.…"
+   ],
+   "url": "https://www.zbudskabela.sk/archiv",
+   "zdroj": "https://www.zbudskabela.sk/archiv",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "521078",
+   "kraj": "Prešovský kraj",
+   "obec": "Zbudská Belá",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…Oficiálne stránky Obec Zbudská Belá Rekonštrukcia mosta a lávok, výstavba parkoviska a detského ihriska | 0.04 Mb Dátum vyvesenia: 12.06.2015 Zhotovenie prektovej dokumentácie Obchodná verejná súťaž Predaj V3S | 0.54 Mb Dátum vyvesenia: 25.06.2018 Obchodná ver. s…"
+   ],
+   "url": "https://www.zbudskabela.sk/verejne-obstaravanie",
+   "zdroj": "https://www.zbudskabela.sk/verejne-obstaravanie",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "521078",
+   "kraj": "Prešovský kraj",
+   "obec": "Zbudská Belá",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu"
+   ],
+   "ukazky": [
+    "…Oficiálne stránky Obec Zbudská Belá Rozšírenie detského ihriska v obci V Auguste 2025 bolo v obci rozšírené detské ihrisko o nové prvky: detský kolotoč, preklápacia hojdačka a herný stôl na stolové hry. Tento projekt bol po…",
+    "…Oficiálne stránky Obec Zbudská Belá Rozšírenie detského ihriska v obci V Auguste 2025 bolo v obci rozšírené detské ihrisko o nové prvky: detský kolotoč, preklápacia hojdačka a herný stôl na stolové hry. Tento projekt bol podporený z rozpočtu Prešovského samosprávneho kraja. Voľba h…"
+   ],
+   "url": "https://www.zbudskabela.sk/rozsirenie-detskeho-ihriska-v-obci-a22-786",
+   "zdroj": "https://www.zbudskabela.sk/rozsirenie-detskeho-ihriska-v-obci-a22-786",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "521078",
+   "kraj": "Prešovský kraj",
+   "obec": "Zbudská Belá",
+   "okres": "Medzilaborce",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…Oficiálne stránky Obec Zbudská Belá S pomocou Európskeho poľnohospodárskeho fondu pre rozvoj vidieka sa v obci vybudovalo detské ihrisko, ktoré slúži deťom pri ich voľnočasových aktivitách. Rozšírenie detského ihriska v obci Voľba hlavného kontrolóra obce Arboristické práce, ošetrenie drevín Zbu…",
+    "…ohospodárskeho fondu pre rozvoj vidieka sa v obci vybudovalo detské ihrisko, ktoré slúži deťom pri ich voľnočasových aktivitách. Rozšírenie detského ihriska v obci Voľba hlavného kontrolóra obce Arboristické práce, ošetrenie drevín Zbudská Belá Nové schody na obecnom úrade Obecná turistická ubytovňa…",
+    "…budská Belá S pomocou Európskeho poľnohospodárskeho fondu pre rozvoj vidieka sa v obci vybudovalo detské ihrisko, ktoré slúži deťom pri ich voľnočasových aktivitách. Rozšírenie detského ihriska v obci Voľba hlavného kontrolóra obce Arboristické práce, ošetrenie drevín Zbudská Belá Nové schody na obecnom úrade Ob…"
+   ],
+   "url": "https://www.zbudskabela.sk/detske-ihrisko-a22-768",
+   "zdroj": "https://www.zbudskabela.sk/detske-ihrisko-a22-768",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524395",
+   "kraj": "Prešovský kraj",
+   "obec": "Fintice",
+   "okres": "Prešov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu"
+   ],
+   "ukazky": [
+    "…porený z rozpočtu Prešovského samosprávneho kraja Výmena historických okien a dverí v panskom sklepe v kaštieli vo Finticiach Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na …",
+    "…ja Výmena historických okien a dverí v panskom sklepe v kaštieli vo Finticiach Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizá…",
+    "…vom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizácia športovej infraštruktúry v obci Fintice Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie multifunkčného minibágra s príslušenstvom Zvýšenie kapacít ma…",
+    "…ho obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizácia športovej infraštruktúry v obci Fintice Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie multifunkčného minibágra s príslušenstvom Zvýšenie kapacít materskej školy Fintice…"
+   ],
+   "url": "https://www.fintice.sk/samosprava/projekty/projekt-podporeny-z-rozpoctu-presovskeho-samospravneho-kraja-a398-846",
+   "zdroj": "https://www.fintice.sk/samosprava/projekty/projekt-podporeny-z-rozpoctu-presovskeho-samospravneho-kraja-a398-846",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524395",
+   "kraj": "Prešovský kraj",
+   "obec": "Fintice",
+   "okres": "Prešov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu"
+   ],
+   "ukazky": [
+    "… poslancov Oznamovanie protispoločenskej činnosti Výmena historických okien a dverí v panskom sklepe v kaštieli vo Finticiach Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na …",
+    "…ti Výmena historických okien a dverí v panskom sklepe v kaštieli vo Finticiach Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizá…",
+    "…vom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizácia športovej infraštruktúry v obci Fintice Projekt podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie …",
+    "…nštrukcia a modernizácia športovej infraštruktúry v obci Fintice Projekt podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie multifunkčného minibágra s príslušenstvom Zvýšenie kapacít materskej školy Fintice…"
+   ],
+   "url": "https://www.fintice.sk/samosprava/projekty",
+   "zdroj": "https://www.fintice.sk/samosprava/projekty",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524395",
+   "kraj": "Prešovský kraj",
+   "obec": "Fintice",
+   "okres": "Prešov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu"
+   ],
+   "ukazky": [
+    "…ckých okien a dverí v panskom sklepe v kaštieli vo Finticiach Projekt je podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na …",
+    "… vo Finticiach Projekt je podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizá…",
+    "…vom - Obec Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizácia športovej infraštruktúry v obci Fintice Projekt podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie …",
+    "…nštrukcia a modernizácia športovej infraštruktúry v obci Fintice Projekt podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie multifunkčného minibágra s príslušenstvom Zvýšenie kapacít materskej školy Fintice…"
+   ],
+   "url": "https://www.fintice.sk/samosprava/projekty/vymena-historickych-okien-a-dveri-v-panskom-sklepe-v-kastieli-vo-finticiach-a398-1132",
+   "zdroj": "https://www.fintice.sk/samosprava/projekty/vymena-historickych-okien-a-dveri-v-panskom-sklepe-v-kastieli-vo-finticiach-a398-1132",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524395",
+   "kraj": "Prešovský kraj",
+   "obec": "Fintice",
+   "okres": "Prešov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Park / oddych"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…byvateľov, zaistí sa ochrana životného prostredia Výmena historických okien a dverí v panskom sklepe v kaštieli vo Finticiach Rekonštrukcia ihriska a telocvične pri ZŠ Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizácia športovej …",
+    "…Poslanci, komisie, účasť poslancov Oznamovanie protispoločenskej činnosti Obstaranie multifunkčného minibágra s príslušenstvom - Obec Fintice Cieľ a prínosy projektu: Cieľom projektu je intenzifikácia zberu a nakladania s vyprodukovanými zložkami komunálneho …",
+    "…čne pri ZŠ Fintice Tretia etapa reštaurovania barokového obrazu hrdinu Dessewa na koni pred pevnosťou Belehrad Rekonštrukcia a modernizácia športovej infraštruktúry v obci Fintice Projekt podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie …",
+    "…ystému zberu zložiek komunálneho odpadu, ako aj na činnosti nehospodárskeho charakteru vo verejnom záujme, pre verejnú infraštruktúru a pre verejné priestranstvá. Realizáciou sa zabezpečí zvýšenie kvality života obyvateľov, zaistí sa ochrana životného prostredia Výmena historických okien a dverí v panskom sklepe v kašti…",
+    "…nštrukcia a modernizácia športovej infraštruktúry v obci Fintice Projekt podporený z rozpočtu Prešovského samosprávneho kraja Rekonštrukcia verejného priestranstva - predpolia na vchode do kaštieľa Obstaranie multifunkčného minibágra s príslušenstvom Zvýšenie kapacít materskej školy Fintice…"
+   ],
+   "url": "https://www.fintice.sk/samosprava/projekty/obstaranie-multifunkcneho-minibagra-s-prislusenstvom-obec-fintice-a398-850",
+   "zdroj": "https://www.fintice.sk/samosprava/projekty/obstaranie-multifunkcneho-minibagra-s-prislusenstvom-obec-fintice-a398-850",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524620",
+   "kraj": "Prešovský kraj",
+   "obec": "Kapušany",
+   "okres": "Prešov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…ovanie protispoločenskej činnosti Údaje Štatistického úradu MOJA OBEC Malý zdroj znečistenia ovzdušia Kniha ku knihe a bude novšia knižnica Ihrisko pre každé dieťa - Ministerstvom práce, sociálnych vecí a rodiny SR Ľudia a hrady - krok k sociálnej ekonomike II. Fond na podporu umenia (výzva č. 2/2026) - KF…",
+    "…ovanie protispoločenskej činnosti Údaje Štatistického úradu MOJA OBEC Malý zdroj znečistenia ovzdušia Kniha ku knihe a bude novšia knižnica Ihrisko pre každé dieťa - Ministerstvom práce, sociálnych vecí a rodiny SR Ľudia a hrady - krok k sociálnej ekonomike II. Fond na podporu umenia (výzva č. 2/2026) - KFD 2026 Fond na p…"
+   ],
+   "url": "https://www.kapusany.sk/informacie-o-projektoch-eu-dotaciach",
+   "zdroj": "https://www.kapusany.sk/informacie-o-projektoch-eu-dotaciach",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "525499",
+   "kraj": "Prešovský kraj",
+   "obec": "Žehňa",
+   "okres": "Prešov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Workout / fitness"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…čet položiek na stránke: 10 20 50 100 Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 194) Vybudovanie workoutového ihriska s detským ihriskom Odberateľ : Obec Žehňa Dodávateľ : Ministerstvo financií Slovenskej republiky dodatok - poskytovanie právnych služieb Odberateľ : Obec Žehňa…",
+    "…ek na stránke: 10 20 50 100 Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 194) Vybudovanie workoutového ihriska s detským ihriskom Odberateľ : Obec Žehňa Dodávateľ : Ministerstvo financií Slovenskej republiky dodatok - poskytovanie právnych služieb Odberateľ : Obec Žehňa Dodávateľ : Advoká…",
+    "…k k zmluve Počet položiek na stránke: 10 20 50 100 Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 194) Vybudovanie workoutového ihriska s detským ihriskom Odberateľ : Obec Žehňa Dodávateľ : Ministerstvo financií Slovenskej republiky dodatok - poskytovanie právnych služieb Odberateľ : Ob…"
+   ],
+   "url": "https://www.obec-zehna.sk/zmluvy",
+   "zdroj": "https://www.obec-zehna.sk/zmluvy",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524182",
+   "kraj": "Prešovský kraj",
+   "obec": "Bajerovce",
+   "okres": "Sabinov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Oplotenie",
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…stupnosti Projekt „Riešenie potravinovej dostupnosti“ Projekt: „Zakúpenie veľkokapacitného stanu pre konanie kultúrnych podujatí“ Projekt: „Oplotenie cintorína“…",
+    "…unálneho odpadu v obci Bajerovce Názov príjemcu: Obec Bajerovce Výška poskytnutej dotácie: 33 961,- eur Rok poskytnutia dotácie: 2026 Výška spolufinancovania obce: 343,70 eur. Projekt podporený z Environmentálneho fondu. Čiastočné financovanie nákladov projektu: Bajerovce-vodný zdroj pre bytový dom Projekt Rusínsky …"
+   ],
+   "url": "https://www.bajerovce.sk/samosprava/projekty/nakup-malotraktora-pre-spracovanie-biologicky-rozlozitelneho-komunalneho-odpadu-v-obci-bajerovce-a398-905",
+   "zdroj": "https://www.bajerovce.sk/samosprava/projekty/nakup-malotraktora-pre-spracovanie-biologicky-rozlozitelneho-komunalneho-odpadu-v-obci-bajerovce-a398-905",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "524573",
+   "kraj": "Prešovský kraj",
+   "obec": "Jakubovany",
+   "okres": "Sabinov",
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
@@ -344,33 +959,15 @@
     "Park / oddych"
    ],
    "title": "Nový text na stránke",
-   "typ": [],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
    "ukazky": [
-    "…Revitalizácia historického parku…"
+    "…00 Zb., v znení neskorších predpisov Stiahnuté: 844 x | 04.10.2017 Žiadosť o vydanie rozhodnutia na zvláštne užívanie miestnej komunikácie/ verejného priestranstva Stiahnuté: 1,088 x | 04.10.2017 Žiadosť o výrub stromov Stiahnuté: 306 x | 25.03.2024 ONLINE: 1 DNES: 226 TÝŽDEŇ: 2562 CELKOM: 1031977…"
    ],
-   "url": "https://www.vlkova.sk/zverejnovanie/uradna-tabula/rozpocet-na-roky-2022-2024-18.html",
-   "zdroj": "https://www.vlkova.sk/zverejnovanie/uradna-tabula/rozpocet-na-roky-2022-2024-18.html",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "543578",
-   "kraj": "Prešovský kraj",
-   "obec": "Spišské Podhradie",
-   "okres": "Levoča",
-   "projekcia": false,
-   "statut": "MESTO",
-   "sumy_eur": [],
-   "temy": [
-    "Park / oddych"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…Revitalizácia národnej kultúrnej pamiatky - Biskupskej záhrady…"
-   ],
-   "url": "https://www.spisskepodhradie.sk/samosprava/mestske-zastupitelstvo/harmonogram-zasadnuti-mz/2026/",
-   "zdroj": "https://www.spisskepodhradie.sk/samosprava/mestske-zastupitelstvo/harmonogram-zasadnuti-mz/2026/",
+   "url": "https://www.obecjakubovany.sk/obecny-urad/dokumenty-na-stiahnutie/",
+   "zdroj": "https://www.obecjakubovany.sk/obecny-urad/dokumenty-na-stiahnutie/",
    "zmena_stranky": true
   },
   {
@@ -396,7 +993,7 @@
    "ukazky": [
     "…aný za realizovateľný. 5. Projekt môže byť zameraný na: a) úpravy verejného priestoru, zlepšenie životného prostredia a jeho zveľadenie, b) voľnočasové aktivity zamerané na kultúrne a pohybové aktivity, záujmové a tvorivé aktivity, c) infraštruktúru, občiansku vybavenosť a aktivity na zlepšenie sociálnych väzi…"
    ],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=b3be1099a41be38fcd379618ac3fbe49",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=803f9f3d9b26a8b5808773e460eb0d82",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
   },
   {
@@ -421,7 +1018,7 @@
    "ukazky": [
     "…kať viac informácií o svojich právach: www.sabinov.sk. Označte iba jednu elipsu. áno nie 7. HLASOVANIE: * Označte iba jednu elipsu. Jožkova lavička Virtuálne prehliadky histórie Sabinova Virtuálna galéria obrazov Teodora Csontváryho-Kostku 8. Ďakujeme za Váš hlas. Zároveň na tomto mieste môžete uviesť podn…"
    ],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=b3be1099a41be38fcd379618ac3fbe49",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=803f9f3d9b26a8b5808773e460eb0d82",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
   },
   {
@@ -440,7 +1037,7 @@
    "title": "jozkova-lavicka.jpg",
    "typ": [],
    "ukazky": [],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=b3be1099a41be38fcd379618ac3fbe49",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=803f9f3d9b26a8b5808773e460eb0d82",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
   },
   {
@@ -466,8 +1063,38 @@
    "ukazky": [
     "…aný za realizovateľný. 5. Projekt môže byť zameraný na: a) úpravy verejného priestoru, zlepšenie životného prostredia a jeho zveľadenie, b) voľnočasové aktivity zamerané na kultúrne a pohybové aktivity, záujmové a tvorivé aktivity, c) infraštruktúru, občiansku vybavenosť a aktivity na zlepšenie sociálnych väzi…"
    ],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=b3be1099a41be38fcd379618ac3fbe49",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=803f9f3d9b26a8b5808773e460eb0d82",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
+  },
+  {
+   "firmy": [],
+   "kod": "525235",
+   "kraj": "Prešovský kraj",
+   "obec": "Šarišské Michaľany",
+   "okres": "Sabinov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…haľany Vyvesené: 22. 11. 2019 Dátum zvesenia: 8. 12. 2019 Rozhodnutie o zamietnutí odvolania a potvrdení stavebného povolenia „Multifunkčné ihrisko“ – zverejnenie verejnou vyhláškou Vyvesené: 15. 11. 2019 Dátum zvesenia: 1. 12. 2019 Oznámenie o začatí konania o predĺžení platnosti územného rozhodnutia na s…",
+    "…yhláškou Vyvesené: 6. 9. 2019 Dátum zvesenia: 22. 9. 2019 Upovedomenie o podaní odvolania vo veci stavebného povolenia stavby „Multifunkčné ihrisko“- zverejnenie verejnou vyhláškou Vyvesené: 19. 8. 2019 Dátum zvesenia: 4. 9. 2019 Plán práce hlavného kontrolóra obce na II. polrok 2019 – zverejnenie Vyvesené…",
+    "…u prenájmu majetku obce - Packeta Slovakia s. r. o. -automat k vydávaniu zásielok Zverejnenie zámeru prenájmu majetku obce -FK, OŠSK, DHZ - športový areál Verejná vyhláška - kolaudácia bytového domu Vyvesené: 10. 9. 2021 Dátum zvesenia: 26. 9. 2021 Vyvesené: 6. 9. 2021 Dátum zvesenia: 22. 9. 2021 Vyvesené: 18. 8.…",
+    "… Šarišské Michaľany Vyvesené: 22. 11. 2019 Dátum zvesenia: 8. 12. 2019 Rozhodnutie o zamietnutí odvolania a potvrdení stavebného povolenia „Multifunkčné ihrisko“ – zverejnenie verejnou vyhláškou Vyvesené: 15. 11. 2019 Dátum zvesenia: 1. 12. 2019 Oznámenie o začatí konania o predĺžení platnosti územného rozhodnu…"
+   ],
+   "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
+   "zdroj": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
+   "zmena_stranky": true
   },
   {
    "firmy": [],
@@ -504,10 +1131,37 @@
    "title": "Nový text na stránke",
    "typ": [],
    "ukazky": [
-    "…Fico - Otváranie multifunkčného ihriska…"
+    "…Bukovecký kláštor rádu sv. Bazila Veľkého Fico - Otváranie multifunkčného ihriska…"
    ],
-   "url": "https://www.obecbukovce.sk/samosprava",
-   "zdroj": "https://www.obecbukovce.sk/samosprava",
+   "url": "https://www.obecbukovce.sk/pozvanka-na-zasadnutie-obecneho-zastupitelstva-a22-297",
+   "zdroj": "https://www.obecbukovce.sk/pozvanka-na-zasadnutie-obecneho-zastupitelstva-a22-297",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "544213",
+   "kraj": "Prešovský kraj",
+   "obec": "Hanušovce Nad Topľou",
+   "okres": "Vranov nad Topľou",
+   "projekcia": false,
+   "statut": "MESTO",
+   "sumy_eur": [
+    224883.84
+   ],
+   "temy": [
+    "Športovisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica"
+   ],
+   "ukazky": [
+    "….883,84 Eur „Projekt je financovaný z prostriedkov Fondu na podporu cestovného ruchu“ Ministerstvo cestovného ruchu a športu ,,Skvalitnenie športovej infraštruktúry v areáli ZŠ\" Schválené prostriedky zo štátneho rozpočtu v roku 2025: Výška príspevku zo štátneho rozpočtu: Mierová 333/3 094 31 Hanušovce nad Topľou Telefón: 0…"
+   ],
+   "url": "https://www.hanusovce.sk/samosprava-a-urad/mestske-zastupitelstvo-1/zasadania-msz/",
+   "zdroj": "https://www.hanusovce.sk/samosprava-a-urad/mestske-zastupitelstvo-1/zasadania-msz/",
    "zmena_stranky": true
   }
  ],
@@ -592,6 +1246,7 @@
   "Strihovce (Snina): bez webu",
   "Svätuš (Sobrance): bez webu",
   "Tarnov (Bardejov): web nedostupný: HTTPError",
+  "Tatranská Javorina (Poprad): web nedostupný: ConnectTimeout",
   "Topoľa (Snina): bez webu",
   "Vagrinec (Svidník): web nedostupný: ConnectionError",
   "Valentovce (Medzilaborce): bez webu",
@@ -605,10 +1260,10 @@
   "Šarbov (Svidník): bez webu",
   "Šmigovec (Snina): bez webu"
  ],
- "obci_nedostupnych": 92,
+ "obci_nedostupnych": 93,
  "obci_prvy_beh": 0,
- "obci_skontrolovanych": 1036,
+ "obci_skontrolovanych": 1035,
  "obci_spolu": 1128,
- "trvanie_s": 3927,
- "vygenerovane": "2026-12-25T07:38:55"
+ "trvanie_s": 2915,
+ "vygenerovane": "2026-12-26T07:06:57"
 }

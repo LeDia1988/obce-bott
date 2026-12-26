@@ -23,7 +23,7 @@
  },
  "513806": {
   "base": "https://velkatrna.webnode.sk/",
-  "discovered": "2026-12-19",
+  "discovered": "2026-12-26",
   "pages": [
    "https://velkatrna.webnode.sk/samosprava2/uradna-tabula/",
    "https://velkatrna.webnode.sk/samosprava2/uradna-tabula/volby-do-nr-sr/",
@@ -19975,12 +19975,8 @@
   "status": "ok"
  },
  "580368": {
-  "base": "http://www.tjavorina.eu/",
-  "discovered": "2026-12-19",
-  "pages": [
-   "http://www.tjavorina.eu/"
-  ],
-  "status": "ok"
+  "pages": [],
+  "status": "web nedostupný: ConnectTimeout"
  },
  "580601": {
   "base": "https://www.dukovce.sk/",
@@ -20409,7 +20405,7 @@
  },
  "599883": {
   "base": "https://www.mckvp.sk/",
-  "discovered": "2026-12-19",
+  "discovered": "2026-12-26",
   "pages": [
    "https://www.mckvp.sk/detail/uradna-tabula/pozvanka-na-ii.-zasadnutie-miestneho-zastupitelstva-v-mimoriadnom-termine",
    "https://www.mckvp.sk/detail/uradna-tabula/pozvanka-na-i.-zasadnutie-miestneho-zastupitelstva---ustanovujuce",
@@ -20463,7 +20459,7 @@
  },
  "599981": {
   "base": "https://www.kosice.sk/",
-  "discovered": "2026-12-19",
+  "discovered": "2026-12-26",
   "pages": [
    "https://www.kosice.sk/clanky/skupina/uradna-tabula",
    "https://www.kosice.sk/mesto/samosprava/mestske-zastupitelstvo",
@@ -20472,13 +20468,13 @@
    "https://www.kosice.sk/clanky/skupina/projekty-mesta",
    "https://static.kosice.sk/files/manual/noviny/Vizie_investicie_vysledky/index.html",
    "https://static.kosice.sk/files/manual/noviny/VysledkyPreKosice_brozura/index.html",
-   "https://www.kosice.sk/clanok/schvalena-3-zmena-vzn-c-253-o-poskytovani-socialnych-sluzieb-v-posobnosti-uzemnej-samospravy-mesta-kosice-a-urcovani-uhrad-za-ich-poskytovanie",
    "https://www.kosice.sk/obcan/uzemne-planovanie",
    "https://www.kosice.sk/mesto/regionalny-rozvoj",
    "https://www.kosice.sk/mesto/programove-obdobie-2021-2027-udrzatelny-mestsky-rozvoj",
    "https://www.kosice.sk/mesto/samosprava",
    "https://www.kosice.sk/obcan/verejne-obstaravania",
    "https://www.kosice.sk/transparentne-mesto/oznamovanie-protispolocenskej-cinnosti-zakon-c-54-2019-z-z-",
+   "https://www.kosice.sk/transparentne-mesto/dotacie-a-granty",
    "https://www.kosice.sk/"
   ],
   "status": "ok"
