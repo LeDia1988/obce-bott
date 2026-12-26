@@ -1,0 +1,26 @@
+[
+ {
+  "who": "Obec Kechnec (starosta, starosta@kechnec.sk, +421 55 728 25 12)",
+  "task": "Zavolať starostovi, či už má ihrisko z IPKD 2026 dodávateľa, a ak nie, ponúknuť inkluzívnu zostavu.",
+  "deal": "KE-Z-051, dotácia MPSVR 45 000 €, v CRZ exportoch zmluva o dielo nie je.",
+  "typ": "Zavolať",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ },
+ {
+  "who": "Obec Pakostov (obecný úrad, +421 57 449 82 22)",
+  "task": "Otvoriť zákazku ÚVO 545926 a overiť, či je to výzva s lehotou alebo už výsledok.",
+  "deal": "PO-Z-080, multifunkčné ihrisko, typ oznámenia a hodnota neoverené.",
+  "typ": "Iné",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ },
+ {
+  "who": "Mesto Michalovce (Miroslav Bočinec, +421 905 289 212)",
+  "task": "Pozrieť v EVO výsledok súťaže Hrádok II. etapa a víťazovi ponúknuť subdodávku mobiliáru a tabúľ.",
+  "deal": "KE-Z-137, PHZ 843 832,91 € bez DPH, lehota ponúk bola 9. 12. 2026.",
+  "typ": "Iné",
+  "term": "2026-12-28",
+  "druh": "preverit"
+ }
+]
