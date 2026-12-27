@@ -1,14 +1,12 @@
 {
- "datum": "2026-12-26",
- "vygenerovane": "2026-12-26T07:14:02",
- "obdobie_od": "2026-12-23",
+ "datum": "2026-12-27",
+ "vygenerovane": "2026-12-27T06:57:26",
+ "obdobie_od": "2026-12-24",
  "prvy_beh": false,
- "strany": 1,
- "dokumenty": 0,
- "nasich": 0,
- "chyby": [
-  "strana 1 bez položiek – HTML uložené do data/cuet_debug.html"
- ],
+ "strany": 2,
+ "dokumenty": 7,
+ "nasich": 1,
+ "chyby": [],
  "fulltext_ihrisko": 0,
  "fulltext_ihriska": 0,
  "fulltext_workout": 0,
@@ -23,7 +21,13 @@
  "fulltext_pumptrack": 0,
  "fulltext_stavebný zámer": 0,
  "fulltext_dopadová plocha": 0,
- "nezaradene_ukazka": [],
+ "nezaradene_ukazka": [
+  "Obec Vyhne - Zverejňovanie na CUET",
+  "CÚET – Obec Vyšný Čaj(NEDORUČOVAŤ)",
+  "CÚET – Obec Omastiná(NEDORUČOVAŤ)",
+  "Obec Radôstka (OVM)",
+  "Mesto Dunajská Streda (OVM)"
+ ],
  "rss_en": 0,
  "nalezy": []
 }
