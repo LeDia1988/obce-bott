@@ -1,14 +1,14 @@
 {
- "datum": "2026-12-27",
- "vygenerovane": "2026-12-27T06:57:26",
- "obdobie_od": "2026-12-24",
+ "datum": "2026-12-28",
+ "vygenerovane": "2026-12-28T07:51:02",
+ "obdobie_od": "2026-12-25",
  "prvy_beh": false,
- "strany": 2,
- "dokumenty": 7,
- "nasich": 1,
+ "strany": 26,
+ "dokumenty": 246,
+ "nasich": 7,
  "chyby": [],
  "fulltext_ihrisko": 0,
- "fulltext_ihriska": 0,
+ "fulltext_ihriska": 2,
  "fulltext_workout": 0,
  "fulltext_multifunkčné": 0,
  "fulltext_oplotenie": 0,
@@ -16,18 +16,106 @@
  "fulltext_lavičky": 0,
  "fulltext_zastávka": 0,
  "fulltext_revitalizácia": 0,
- "fulltext_oddychová zóna": 0,
- "fulltext_náučný chodník": 0,
+ "fulltext_oddychová zóna": 3,
+ "fulltext_náučný chodník": 1,
  "fulltext_pumptrack": 0,
- "fulltext_stavebný zámer": 0,
- "fulltext_dopadová plocha": 0,
+ "fulltext_stavebný zámer": 8,
+ "fulltext_dopadová plocha": 5,
  "nezaradene_ukazka": [
+  "Okresný súd Banská Bystrica",
+  "Mestský súd Bratislava IV",
+  "Okresný súd Galanta",
+  "Mestský súd Bratislava II",
+  "Okresný súd Poprad",
+  "Okresný súd Žilina",
+  "Mestský súd Košice",
+  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Košice",
+  "Okresný súd Nové Zámky",
+  "Okresný súd Zvolen",
+  "Okresný súd Trnava",
+  "Obec Dlhá nad Oravou - Zverejňovanie na CUET",
+  "Okresný súd Prešov",
+  "Okresný súd Trenčín",
+  "Mesto Zlaté Moravce - Zverejňovanie na CUET",
+  "Okresný súd Lučenec",
+  "Mesto Zvolen",
+  "Okresný súd Martin",
   "Obec Vyhne - Zverejňovanie na CUET",
-  "CÚET – Obec Vyšný Čaj(NEDORUČOVAŤ)",
-  "CÚET – Obec Omastiná(NEDORUČOVAŤ)",
-  "Obec Radôstka (OVM)",
-  "Mesto Dunajská Streda (OVM)"
+  "Okresný súd Nitra",
+  "Okresný súd Dunajská Streda",
+  "Zverejňovanie na CUET - Obec Jablonica",
+  "Zverejňovanie na CUET - obec Smolinské",
+  "Mesto Lučenec",
+  "Zverejňovanie na CUET - obec Dolná Strehová"
  ],
  "rss_en": 0,
- "nalezy": []
+ "nalezy": [
+  {
+   "zdroj": "CUET",
+   "obec": "Záborské",
+   "statut": "OBEC",
+   "okres": "Prešov",
+   "kraj": "Prešovský kraj",
+   "kod": "525448",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Záborské",
+   "nejednoznacny_nazov": false,
+   "title": "Zasadnutie OZ 15.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/dad829e9-7545-4f11-aff4-e08a755511bb",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/59da6bec-f071-40b3-b401-6e41ebff7e0d",
+    "https://cuet.slovensko.sk/en/priloha/uloz/560d962b-02b9-46f4-8e97-d1356840968c"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…novené nasledovne: Rozdelenie poslaneckých obvodov: Mgr. Lucia Baranová Maliňáková • Pri kaštieli • Pri parku • Husiarka • Záhradná ulica • Ku ihrisku • Petrovianska Róbert Kakaščik • Brezová ulica • Lúčna ulica • Smreková ulica • Veterná ulica • Ulica J. Tatrana Ing. Jakub Murman • Hlavná ulica • Ulica J.…",
+    "…senie č. 5/2/2026- sleduje sa ďalej Žiadosť o vysporiadanie pozemku parc. CKN – 285/10- sleduje sa ďalej (Tabák, Harčár) Uznesenie č. 3/8/2026 Spolufinancovanie projektu – Bezpečné Záborské - cyklocesta – sleduje sa ďalej Uznesenie č. 5/8/2026 Schválenie názvu novej ulice- vypúšťa sa zo sledovania Uznesenie č. 1/9/2…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Nová Lesná",
+   "statut": "OBEC",
+   "okres": "Poprad",
+   "kraj": "Prešovský kraj",
+   "kod": "523763",
+   "institucia_cuet": "Obec Nová Lesná - Zverejňovanie na CUET",
+   "nejednoznacny_nazov": false,
+   "title": "VZN 2/2026 Dodatok 2/2026 k VZN 10/2023 o miestnom poplatku za komunálny odpad",
+   "url": "https://cuet.slovensko.sk/en/dokument/ed1a096d-cd3d-4699-a3c8-4914ea8a661d",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/49a24de2-5321-453b-adcc-2220dc76157c"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Park / oddych"
+   ],
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…026 k Všeobecne záväznému nariadeniu mení znenie: §6 Odsek 4 - Nádoby so zmesovým komunálnym odpadom je pôvodca odpadu povinný pristaviť na verejné priestranstvo, ktoré je dostupné pre zvozové vozidlo zberovej spoločnosti. Na verejné priestranstvo sa nádoby so zmesovým komunálnym odpadom pristavujú najneskôr o 6:00 hod.…",
+    "…nálnym odpadom je pôvodca odpadu povinný pristaviť na verejné priestranstvo, ktoré je dostupné pre zvozové vozidlo zberovej spoločnosti. Na verejné priestranstvo sa nádoby so zmesovým komunálnym odpadom pristavujú najneskôr o 6:00 hod. dňa zvozu a odstraňujú najskôr do 17:00 hod. dňa, kedy sa zvoz uskutoční; mimo uveden…"
+   ]
+  }
+ ]
 }
