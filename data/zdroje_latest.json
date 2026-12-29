@@ -1,8 +1,42 @@
 {
- "datum": "2026-12-28",
- "obstaravania": [],
+ "datum": "2026-12-29",
+ "obstaravania": [
+  {
+   "cpv": "",
+   "datum": "28.12.2026",
+   "nazov": "Nakladanie s komunálnym odpadom v obci Raslavice na rok 2027",
+   "nuts": "",
+   "obec": "Raslavice",
+   "obstaravatel": "Obec Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/569256?cHash=33566099dd72c4029898c2d09b70acfb",
+   "zdroj": "ÚVO"
+  }
+ ],
  "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [],
- "zmluvy": []
+ "vyzvy": [
+  {
+   "kategoria": "kraj",
+   "nazov": "28.12.2026 Vo vidieckom dome v Ižkovciach vzniká múzeum ARAD. Priblíži historické a prírodné dedičstvo Dolného Zemplína Projekt získal podporu cez Radu partnerstva Košického kraja.",
+   "temy": [],
+   "url": "https://www.kosickazupa.sk/smart-region/aktuality/vo-vidieckom-dome-v-izkovciach-vznika-muzeum-arad-priblizi-historicke-a-prirodne-dedicstvo-dolneho-zemplina-a22-16461",
+   "zdroj": "Košický samosprávny kraj",
+   "zhoda_tem": false
+  }
+ ],
+ "zmluvy": [
+  {
+   "datum": "28. December 2026",
+   "dodavatel": "Ministerstvo financií Slovenskej republiky",
+   "nazov": "ZMLUVA O POSKYTNUTÍ DOTÁCIE- WORKOUTOVÉ IHRISKO SPOJENÉ S DETSKÝM IHRISKOM 28/12/2026",
+   "obec": "Seňa",
+   "objednavatel": "Obec Seňa",
+   "okres": "Košice",
+   "projekcia": false,
+   "suma": "40 000,00 €",
+   "url": "https://www.crz.gov.sk/zmluva/13286647/"
+  }
+ ]
 }

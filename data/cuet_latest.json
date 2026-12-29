@@ -1,74 +1,148 @@
 {
- "datum": "2026-12-28",
- "vygenerovane": "2026-12-28T07:51:02",
- "obdobie_od": "2026-12-25",
+ "datum": "2026-12-29",
+ "vygenerovane": "2026-12-29T08:49:22",
+ "obdobie_od": "2026-12-26",
  "prvy_beh": false,
- "strany": 26,
- "dokumenty": 246,
- "nasich": 7,
+ "strany": 80,
+ "dokumenty": 793,
+ "nasich": 76,
  "chyby": [],
- "fulltext_ihrisko": 0,
- "fulltext_ihriska": 2,
+ "fulltext_ihrisko": 7,
+ "fulltext_ihriska": 10,
  "fulltext_workout": 0,
- "fulltext_multifunkčné": 0,
- "fulltext_oplotenie": 0,
- "fulltext_mobiliár": 0,
- "fulltext_lavičky": 0,
- "fulltext_zastávka": 0,
- "fulltext_revitalizácia": 0,
- "fulltext_oddychová zóna": 3,
- "fulltext_náučný chodník": 1,
+ "fulltext_multifunkčné": 2,
+ "fulltext_oplotenie": 8,
+ "fulltext_mobiliár": 1,
+ "fulltext_lavičky": 3,
+ "fulltext_zastávka": 1,
+ "fulltext_revitalizácia": 3,
+ "fulltext_oddychová zóna": 9,
+ "fulltext_náučný chodník": 7,
  "fulltext_pumptrack": 0,
- "fulltext_stavebný zámer": 8,
- "fulltext_dopadová plocha": 5,
+ "fulltext_stavebný zámer": 50,
+ "fulltext_dopadová plocha": 40,
  "nezaradene_ukazka": [
   "Okresný súd Banská Bystrica",
   "Mestský súd Bratislava IV",
-  "Okresný súd Galanta",
-  "Mestský súd Bratislava II",
-  "Okresný súd Poprad",
-  "Okresný súd Žilina",
-  "Mestský súd Košice",
   "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Košice",
-  "Okresný súd Nové Zámky",
-  "Okresný súd Zvolen",
+  "Mestský súd Bratislava II",
+  "Okresný súd Galanta",
+  "Okresný súd Žilina",
   "Okresný súd Trnava",
-  "Obec Dlhá nad Oravou - Zverejňovanie na CUET",
-  "Okresný súd Prešov",
-  "Okresný súd Trenčín",
-  "Mesto Zlaté Moravce - Zverejňovanie na CUET",
-  "Okresný súd Lučenec",
-  "Mesto Zvolen",
-  "Okresný súd Martin",
-  "Obec Vyhne - Zverejňovanie na CUET",
-  "Okresný súd Nitra",
+  "Mesto Trenčín (OVM)",
+  "Okresný súd Poprad",
+  "Mesto Prievidza (OVM)",
+  "Mesto Považská Bystrica (OVM)",
+  "Mesto Brezno (OVM)",
+  "CÚET – Obec Nová Bašta(NEDORUČOVAŤ)",
+  "CÚET – Obec Zlaté(NEDORUČOVAŤ)",
+  "Okresný súd Vranov nad Topľou",
+  "Mesto Trnava",
+  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Galanta",
+  "Okresný súd Zvolen",
+  "Mestská časť Bratislava - Nové Mesto (OVM)",
+  "Zverejňovanie na CUET - Obec Veľké Úľany",
+  "Mestský súd Košice",
   "Okresný súd Dunajská Streda",
-  "Zverejňovanie na CUET - Obec Jablonica",
-  "Zverejňovanie na CUET - obec Smolinské",
-  "Mesto Lučenec",
-  "Zverejňovanie na CUET - obec Dolná Strehová"
+  "Okresný súd Trenčín",
+  "Okresný súd Lučenec",
+  "Mesto Martin (OVM)"
  ],
  "rss_en": 0,
  "nalezy": [
   {
    "zdroj": "CUET",
-   "obec": "Záborské",
+   "obec": "Nová Ľubovňa",
    "statut": "OBEC",
-   "okres": "Prešov",
+   "okres": "Stará Ľubovňa",
    "kraj": "Prešovský kraj",
-   "kod": "525448",
-   "institucia_cuet": "Zverejňovanie na CUET - Obec Záborské",
+   "kod": "526924",
+   "institucia_cuet": "Obec Nová Ľubovňa (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Zasadnutie OZ 15.12.2026",
-   "url": "https://cuet.slovensko.sk/en/dokument/dad829e9-7545-4f11-aff4-e08a755511bb",
+   "title": "Rozpočet obce Nová Ľubovňa",
+   "url": "https://cuet.slovensko.sk/en/dokument/d451704c-b13a-4483-b51c-f95a8306e8e1",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/59da6bec-f071-40b3-b401-6e41ebff7e0d",
-    "https://cuet.slovensko.sk/en/priloha/uloz/560d962b-02b9-46f4-8e97-d1356840968c"
+    "https://cuet.slovensko.sk/en/priloha/uloz/dab8cd93-6591-455b-aaf6-9d456a2bc107"
+   ],
+   "zverejnene": "2026-12-29",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Park / oddych"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…60,00 2 660,00 2 660,00 2 660,00 2 660,00 6.3 Kultúrne a športové podujatia 18 000,00 18 000,00 18 000,00 18 000,00 18 000,00 18 000,00 6.4 Ihriská 3 200,00 3 200,00 3 200,00 3 200,00 3 200,00 3 200,00 6.5 Podpora činnosti klubov a združení 29 380,00 29 380,00 29 380,00 29 380,00 29 380,00 29 380,00 *6 Kul…",
+    "… 80 000,00 85 000,00 85 000,00 *4 Odpadové hospodárstvo 80 000,00 85 000,00 85 000,00 80 000,00 85 000,00 85 000,00 5 Miestne komunikácie a verejné priestranstvo 5.1 Údržba ciest a chodníkov 12 000,00 12 000,00 12 000,00 12 000,00 12 000,00 12 000,00 5.2 Údržba verejného priestranstva 31 250,00 31 250,00 31 250,00 31 25…",
+    "…tne komunikácie a verejné priestranstvo 5.1 Údržba ciest a chodníkov 12 000,00 12 000,00 12 000,00 12 000,00 12 000,00 12 000,00 5.2 Údržba verejného priestranstva 31 250,00 31 250,00 31 250,00 31 250,00 31 250,00 31 250,00 *5 Miestne komunikácie a verejné priestranstvo 43 250,00 43 250,00 43 250,00 43 250,00 43 250,00 43…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Odorín",
+   "statut": "OBEC",
+   "okres": "Spišská Nová Ves",
+   "kraj": "Košický kraj",
+   "kod": "543403",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Odorín",
+   "nejednoznacny_nazov": false,
+   "title": "Záverečný účet obce za rok 2025 - schválený",
+   "url": "https://cuet.slovensko.sk/en/dokument/78698b90-0452-4f48-a384-67be5691ce60",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/7cd5b814-aae7-4365-b96a-19c7a6693dd3"
    ],
    "zverejnene": "2026-12-28",
    "spis": "",
    "temy": [
-    "Detské ihrisko",
+    "Oplotenie",
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [
+    3544530.31,
+    3340370.77,
+    1618044.15,
+    1586914.15,
+    1414724.15
+   ],
+   "ukazky": [
+    "… rozpočtovaných 88 546,92 EUR bolo skutočne vyčerpané k 31.12.2025 v sume 88 546,92 EUR, čo predstavuje 100,00 % čerpanie. f) Rekonštrukcia oplotenia cintorína Z rozpočtovaných 19 135,17 EUR bolo skutočne vyčerpané k 31.12.2025 v sume 18 685,17 EUR, čo predstavuje 97,65 % čerpanie. 7 g) Prípravná a projektov…",
+    "…ávky na dani z nehnuteľnosti celkom 271,76 EUR. Príjem za ostatné druhy miestnych daní a poplatkov: Daň za psa - 999,98 EUR Daň za užívanie verejného priestranstva – 18 562,50 EUR Daň za predajné automaty - 50,00 EUR Daň za ubytovanie – 46,00 EUR Poplatok za komunálny odpad a drobný stavebný odpad - 21 334,99 EUR b) nedaň…",
+    "…komunikácií Z rozpočtovaných 310 838,60 EUR bolo skutočne vyčerpané k 31.12.2025 v sume 309 428,07 EUR, čo predstavuje 99,55 % čerpanie. d) Revitalizácia centra obce Z rozpočtovaných 113 923,26 EUR bolo skutočne vyčerpané k 31.12.2025 v sume 113 923,26 EUR, čo predstavuje 100,00 % čerpanie. e) Zastrešené pódium …",
+    "…ácie miestnych komunikácií, na ktorý je zmluva o poskytnutí dotácie. V roku 2025 obec tiež čerpala dlhodobý úver vo výške 100 000,00 EUR na spolufinancovanie kapitálových výdavkov. Bankový úver v sume 203 320,00 EUR a z Environmentálneho fondu SR 378 647,04 EUR nezapočítavajú sa do dlhu obce. Dodržiavanie pravidiel …"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Jovice",
+   "statut": "OBEC",
+   "okres": "Rožňava",
+   "kraj": "Košický kraj",
+   "kod": "560049",
+   "institucia_cuet": "Obec Jovice",
+   "nejednoznacny_nazov": false,
+   "title": "Uznesenia z 3. zasadnutia OZ zo dňa 18.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/851695a8-e312-46b5-b9dc-06e20319f305",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/a9c10b81-d543-4419-8271-5d22f0b3d659"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
     "Dotácia / výzva"
    ],
    "typ": [
@@ -81,40 +155,290 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…novené nasledovne: Rozdelenie poslaneckých obvodov: Mgr. Lucia Baranová Maliňáková • Pri kaštieli • Pri parku • Husiarka • Záhradná ulica • Ku ihrisku • Petrovianska Róbert Kakaščik • Brezová ulica • Lúčna ulica • Smreková ulica • Veterná ulica • Ulica J. Tatrana Ing. Jakub Murman • Hlavná ulica • Ulica J.…",
-    "…senie č. 5/2/2026- sleduje sa ďalej Žiadosť o vysporiadanie pozemku parc. CKN – 285/10- sleduje sa ďalej (Tabák, Harčár) Uznesenie č. 3/8/2026 Spolufinancovanie projektu – Bezpečné Záborské - cyklocesta – sleduje sa ďalej Uznesenie č. 5/8/2026 Schválenie názvu novej ulice- vypúšťa sa zo sledovania Uznesenie č. 1/9/2…"
+    "…adnutia, schválenie programu 2. Určenie zapisovateľa a overovateľov zápisnice 3. Kontrola plnenia uznesení z predchádzajúceho zasadnutia 4. Žiadosť o dotáciu z rozpočtu Obce Jovice na rok 2027– Občianské združenie Andreas Cházár, Jovice 5. Stanovisko hlavného kontrolóra k návrhu viacročného rozpočtu obce na roky 202…",
+    "…álenie, • zmenou poradia prerokovania jednotlivých bodov programu na návrh hlavného kontrolóra obce, ktorý navrhol presunúť bod týkajúci sa žiadosti o dotáciu z rozpočtu obce až za prerokovanie stano- viska hlavného kontrolóra k návrhu rozpočtu a schválenie návrhu rozpočtu obce na rok 2027 -2029. Pôvodné body program…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Nová Lesná",
+   "obec": "Liptovská Teplička",
    "statut": "OBEC",
    "okres": "Poprad",
    "kraj": "Prešovský kraj",
-   "kod": "523763",
-   "institucia_cuet": "Obec Nová Lesná - Zverejňovanie na CUET",
+   "kod": "523631",
+   "institucia_cuet": "Obec Liptovská Teplička (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "VZN 2/2026 Dodatok 2/2026 k VZN 10/2023 o miestnom poplatku za komunálny odpad",
-   "url": "https://cuet.slovensko.sk/en/dokument/ed1a096d-cd3d-4699-a3c8-4914ea8a661d",
+   "title": "Zápisnica OZ zo dňa 9.12.2026",
+   "url": "https://cuet.slovensko.sk/en/dokument/a878504d-17c1-4bac-a13b-37da3fc294e8",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/49a24de2-5321-453b-adcc-2220dc76157c"
+    "https://cuet.slovensko.sk/en/priloha/uloz/f771e2db-74fd-4a70-9a82-0b290cd4cf77"
    ],
    "zverejnene": "2026-12-28",
    "spis": "",
    "temy": [
-    "Park / oddych"
+    "Dotácia / výzva"
    ],
    "typ": [
     "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [
+    2980667.0,
+    2917369.0,
+    1073479.0,
+    200781.0,
+    186392.0
+   ],
+   "ukazky": [
+    "…Anna Štrbková sa pýtala na financovanie projektu „Virtuálna pozvánka do obce“. Ekonómka potvrdila, že plánovaný výdavok 150 000 € zahŕňa aj spolufinancovanie obce. Poslankyňa Mgr. Jana Smolárová, MBA sa pýtala na navýšenie výdavkov na SMS správy o 600 € a na rozdiel medzi rozpočtovanou a očakávanou skutočnosťou. Eko…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Lenartov",
+   "statut": "OBEC",
+   "okres": "Bardejov",
+   "kraj": "Prešovský kraj",
+   "kod": "519481",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Lenartov",
+   "nejednoznacny_nazov": false,
+   "title": "Uznesenie - 2 (14.12.2026) 9-21",
+   "url": "https://cuet.slovensko.sk/en/dokument/d58f899a-0c05-4549-829e-272a02a42eed",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/64e6f6d2-c9f7-4e56-a702-3d38c0a5cf2b"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Zastávka"
+   ],
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "projekcia": false,
    "firmy": [],
+   "sumy_eur": [
+    2201331.0,
+    1949346.0,
+    901500.0,
+    900000.0,
+    590000.0
+   ],
+   "ukazky": [
+    "… o obecnom zriadení v z. n. p. berie na vedomie - sťažnosť občanov na skládku dreva p. Ladislava Bilého, Lenartov 103; - vybudovať ohrady s prístreškom na smetné koše na rómskej osady, aby tam rómovia triedili odpad; - kontaktovať LESY SR ohľadom náletových drevín – vyčistiť dreviny okolo ciest; - zvýšiť osvet…",
+    "…ny okolo ciest; - zvýšiť osvetovú činnosť o separácií odpadu v spolupráci s komunitným centrom; - získanie informácií od SAD Prešov ohľadom zastávky pri rómskej osade smer BJ-SL; - informácie ohľadom pozemkov na rómskej osade; - informácie ohľadom projektu DOM.ov – 15.12. je porada a podajú nám nové informá…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Lukačovce",
+   "statut": "OBEC",
+   "okres": "Humenné",
+   "kraj": "Prešovský kraj",
+   "kod": "520462",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Lukačovce",
+   "nejednoznacny_nazov": false,
+   "title": "Výročná správa",
+   "url": "https://cuet.slovensko.sk/en/dokument/4dc679fe-d570-475a-83b2-d8a4a1b76fb7",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/46472299-3f64-4226-8ecd-2718b515b851"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Mobiliár",
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [
+    97621.27,
+    96515.64,
+    69468.69,
+    27046.95,
+    4585.13
+   ],
+   "ukazky": [
+    "…jú v okresom meste Humenné 6.5. Hospodárstvo Služby v obci poskytujú:  Predajňa potravinárskeho tovaru  Pohostinské stredisko  Futbalové ihrisko  Slovenská pošta  Komunálny odpad  Využívaný komunálny odpad  Zneškodňovaný komunálny odpad  Materská škola 7 7. Informácia o vývoji obce z pohľadu rozpoč…",
+    "…- Realizácia projektu prostriedok pre odpadové hospodárstvo - Prípravne práce pre realizáciu projektu Vodovod - Čistenie okolia futbalového ihriska 10.4. Predpokladaný budúci vývoj činnosti v nasledujúcom roku sú plánované významné investičné akcie: - Dokončenie rekonštrukcie kultúrneho domu a obecného úra…",
+    "…lej ZŠ - Vysporiadanie pozemkov pod obecnými cestami - Práce pre realizáciu projektu Vodovod, stavebný zámer - Podanie projektu na výstavbu multifunkčného ihriska - Realizácia projektu mobilné pódium a lavičky - Revitalizácia oddychovej zóny pri kultúrnom dome. 10.5. Udalosti osobitného významu po skončení účtovn…",
+    "… transfery V roku 2025 obec prijala nasledovné granty a transfery: Poskytovateľ dotácie Suma v EUR Účel Poznámka MIRRI SR 2 584,00 Prenosné lavice MIRRI SR 23 916,00 Mobilné pódium RÚŠS 77 940,50 Materská škola MF SR 5 884,00 Dofinancovanie-odmeny RÚŠS 600,00 Predškoláci ÚPÚPV SR 1 825,18 Stavebný úrad MV…",
+    "…re realizáciu projektu Vodovod, stavebný zámer - Podanie projektu na výstavbu multifunkčného ihriska - Realizácia projektu mobilné pódium a lavičky - Revitalizácia oddychovej zóny pri kultúrnom dome. 10.5. Udalosti osobitného významu po skončení účtovného obdobia Obec nezaznamenala žiadnu udalosť osobitnéh…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Lukačovce",
+   "statut": "OBEC",
+   "okres": "Humenné",
+   "kraj": "Prešovský kraj",
+   "kod": "520462",
+   "institucia_cuet": "Zverejňovanie na CUET - obec Lukačovce",
+   "nejednoznacny_nazov": false,
+   "title": "Záverečný účet",
+   "url": "https://cuet.slovensko.sk/en/dokument/0969e474-5a29-4b79-b976-9e489af76b1e",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/ddd16145-cba9-4b09-b2ce-6ff873f9f5d1"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Mobiliár",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Verejné obstarávanie",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [
+    1149083.04,
+    1030666.5,
+    1002513.92,
+    632779.83,
+    608715.83
+   ],
+   "ukazky": [
+    "…8,08 49 000,00 20.12.2033 úrok Obec uzatvorila 21.12.2023 Zmluvu o termínovanom úvere č.41/010/23 na vyplatenie záväzkov, spolufinancovanie detského ihriska. Úver je dlhodobý s dobou splatnosti do 20.12.2033, splátky istiny a úrokov sú mesačné. 12 Obec uzatvorila 21.12.2023 Zmluvu o termínovanom úvere č.41/009/23 n…",
+    "… Prijaté bežné granty a transfery: Poskytovateľ dotácie Suma v EUR Účel Poznámka MF SR 77 940,50 Financovanie MŠ MIRRI SR 2 584,00 Prenosné lavičky ÚPSVaR 909,54 Projekt-práca na skúšku MF SR 4 600,80 Odmeny RÚŠS 600,00 Predškoláci UPÚPV SR 1 825,18 Stavebný úrad . MV SR 165,50 RA a Regob ÚPSVaR 18 712,70 …",
+    "…icipálny úver. V decembri 2025 boli na účet obce prijaté finančné prostriedky súvisiace s projektom obstarania mobilného pódia a prenosných lavíc v celkovej výške 26 500,00 €. 3. Rozbor čerpania výdavkov za rok 2025 Schválený Schválený rozpočet Skutočné % čerpania výdavkov rozpočet po poslednej zmene čer…",
+    "…edstavuje 100,00 % plnenie. Prijaté bežné granty a transfery: Poskytovateľ dotácie Suma v EUR Účel Poznámka MF SR 77 940,50 Financovanie MŠ MIRRI SR 2 584,00 Prenosné lavičky ÚPSVaR 909,54 Projekt-práca na skúšku MF SR 4 600,80 Odmeny RÚŠS 600,00 Predškoláci UPÚPV SR 1 825,18 Stavebný úrad . MV SR 165,50…",
+    "…počtu po zmenách 868 473,04 632 779,83 632 779,83 100,00 Poskytovateľ dotácie Suma v EUR Účel Poznámka 150,00 Odpredaj pozemku Slobodníková MIRRI SR 23 916,00 Mobilné pódium MŽP SR-Environ.fond 0,00 Traktorik MIRRI SR 517 408,76 Rekonštr.OcÚ a KD Prostr.EÚ - EFRR MIRRI SR 91 307,07 Rekonštr.OcÚ a KD Spol…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Ďačov",
+   "statut": "OBEC",
+   "okres": "Sabinov",
+   "kraj": "Prešovský kraj",
+   "kod": "524310",
+   "institucia_cuet": "Obec Ďačov",
+   "nejednoznacny_nazov": false,
+   "title": "Uzemnoplánovacia dokumentácia Územný plán obce Krivany",
+   "url": "https://cuet.slovensko.sk/en/dokument/b643065b-c538-4ff9-953d-a739edcc8b63",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/99973df7-c766-4ad8-9fda-881933ffcf77"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Športovisko",
+    "Mobiliár",
+    "Park / oddych",
+    "Turistická infraštruktúra"
+   ],
+   "typ": [
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "projekcia": true,
+   "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…026 k Všeobecne záväznému nariadeniu mení znenie: §6 Odsek 4 - Nádoby so zmesovým komunálnym odpadom je pôvodca odpadu povinný pristaviť na verejné priestranstvo, ktoré je dostupné pre zvozové vozidlo zberovej spoločnosti. Na verejné priestranstvo sa nádoby so zmesovým komunálnym odpadom pristavujú najneskôr o 6:00 hod.…",
-    "…nálnym odpadom je pôvodca odpadu povinný pristaviť na verejné priestranstvo, ktoré je dostupné pre zvozové vozidlo zberovej spoločnosti. Na verejné priestranstvo sa nádoby so zmesovým komunálnym odpadom pristavujú najneskôr o 6:00 hod. dňa zvozu a odstraňujú najskôr do 17:00 hod. dňa, kedy sa zvoz uskutoční; mimo uveden…"
+    "…mcov z okolia, -využiť existujúci bytový fond na jeho prestavbu – obnovu, -v rozvojových územiach navrhnúť plochy pre občiansku vybavenosť, športoviská a zeleň, -navrhnúť možnosť krátkodobého ubytovania v objektoch rodinných domov s možnosťou poskytovania prislúchajúcich služieb (stravovanie), -navrhnúť možnos…",
+    "…ie a turizmu na inú funkciu, predovšetkým na bývanie. 4.19. Podporovať rozvoj príslušnej rekreačnej vybavenosti a umiestňovanie rekreačného mobiliáru pri cyklistických trasách a ich križovaní, v obciach a turisticky zaujímavých lokalitách (rekreačný mobiliár, stravovacie a ubytovacie zariadenia). 4.20. Podpo…",
+    "…i a umiestňovanie rekreačného mobiliáru pri cyklistických trasách a ich križovaní, v obciach a turisticky zaujímavých lokalitách (rekreačný mobiliár, stravovacie a ubytovacie zariadenia). 4.20. Podporovať rozvoj agroturistických aktivít, rekonštrukcie nevyužívaných poľnohospodárskych/prevádzkových dvorov na…",
+    "…oja obcí primárnym využívaním voľných, nezastavaných územných častí zastavaného územia obcí. Pri umiestňovaní investícií prioritne využívať revitalizované opustené hospodársky využívané územia (tzv. hnedé plochy – brownfield). 2.2. V oblasti poľnohospodárstva, lesného hospodárstva a rybného hospodárstva 2.2.1. Po…",
+    "…a udržiavania ekologickej stability 6.2.3. Podporovať výsadbu pôvodných druhov drevín a krovín na plochách náchylných na eróziu. Podporovať revitalizáciu upravených tokov na území PSK, kompletizovať alebo doplniť sprievodnú vegetáciu výsadbou domácich pôvodných druhov drevín a krovín pozdĺž tokov, zvýšiť podiel …"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Krompachy",
+   "statut": "MESTO",
+   "okres": "Spišská Nová Ves",
+   "kraj": "Košický kraj",
+   "kod": "543268",
+   "institucia_cuet": "Mesto Krompachy (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Oznámenie o strategickom dokumente - ÚP Galmus",
+   "url": "https://cuet.slovensko.sk/en/dokument/d0f9b274-b56f-4995-8d80-c2b93e739e2f",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/f90f8e56-a170-4ea4-a289-918cdc841891",
+    "https://cuet.slovensko.sk/en/priloha/uloz/25ab4c60-3682-4ebf-b1ff-2c29db1c96ca",
+    "https://cuet.slovensko.sk/en/priloha/uloz/35f6f6e0-511b-4078-869b-fc72825492be"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Oplotenie",
+    "Park / oddych",
+    "Turistická infraštruktúra",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [
+    1531.0
+   ],
+   "ukazky": [
+    "…ré by mohla voda počas povodne poškodiť alebo odplaviť (§ 20 ods. 5 zákona č. 7/2010 Z. z.). V inundačnom území je ďalej zakázané zriaďovať oplotenie, živý plot alebo inú obdobnú prekážku, ktorá zhoršuje podmienky na odtok povrchových vôd, ťažiť zeminu, piesok, štrk alebo nerasty bez povolenia podľa osobitné…",
+    "… počas povodne poškodiť alebo odplaviť (§ 20 ods. 5 zákona č. 7/2010 Z. z.). V inundačnom území je ďalej zakázané zriaďovať oplotenie, živý plot alebo inú obdobnú prekážku, ktorá zhoršuje podmienky na odtok povrchových vôd, ťažiť zeminu, piesok, štrk alebo nerasty bez povolenia podľa osobitného predpisu…",
+    "… dostupnosti občianskej vybavenosti. • Prednostná prestavba a regenerácia: Rozvoj zástavby bude smerovaný najmä do prestavby, regenerácie a revitalizácie brownfieldov a degradovaných území, rozšírenie zastavaného územia sa len v nevyhnutnom prípade. • Ochrana krajiny a ekologickej stability: Riešenie jednotne za…",
+    "…pišská Nová Ves, odbor starostlivosti o životné prostredie: • Ochranu územia pred povodňami riešiť prioritne prírode blízkymi opatreniami a revitalizáciou vodných tokov, pričom technické opatrenia uplatňovať len v prípade bezprostredného ohrozenia zastavaného územia. Energie Prenosovou sústavou elektrickej energi…",
+    "…voja: o rozšírenie a zahustenie zastavaného územia obce, o budovanie technickej infraštruktúry, o rozvoj cestovného ruchu, oddychových zón, cyklotrás a Svätojakubskej cesty. 08 Hlavné požiadavky na územie mikroregiónu z hľadiska priestorového usporiadania a funkčného využívania územia POŽIADAVKY NA ROZVRHNUT…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Krompachy",
+   "statut": "MESTO",
+   "okres": "Spišská Nová Ves",
+   "kraj": "Košický kraj",
+   "kod": "543268",
+   "institucia_cuet": "Mesto Krompachy (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "ZÁVÄZNÉ STANOVISKO ZO ZISŤOVACIEHO KONANIA",
+   "url": "https://cuet.slovensko.sk/en/dokument/b9d7825e-1757-43ac-92de-5fa811c6197a",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/a8a12678-6657-408f-a2c6-72a444302e58"
+   ],
+   "zverejnene": "2026-12-28",
+   "spis": "",
+   "temy": [
+    "Oplotenie",
+    "Mobiliár",
+    "Zastávka"
+   ],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": true,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "… opodstatnených prípadoch inštalovať na komíny komínové hlavice, ktoré zamedzia vniknutiu vtáctva a netopierov do komínov. 10. Nerealizovať oplotenia, ktoré by znemožňovali navedenie živočíchov na migračné objekty. 11. Zachovať existujúce a zabezpečiť navrhované prístupové komunikácie k objektom a zariadenia…",
+    "…erologické posudky. i) Na prípadné komíny nainštalovať komínové hlavice, ktoré zamedzia vniknutiu vtáctva a netopierov do komínov. j) Zákaz oplotenia znemožňujúceho navedenie živočíchov na migračné objekty. k) Pod mostnými objektmi vybudovať obojbrežné lavice v šírke minimálne 40 cm pre migráciu viacerých dr…",
+    "…ierov do komínov. j) Zákaz oplotenia znemožňujúceho navedenie živočíchov na migračné objekty. k) Pod mostnými objektmi vybudovať obojbrežné lavice v šírke minimálne 40 cm pre migráciu viacerých druhov chránených živočíchov (vydra, bobor...) tak, aby umožňovali ich prechod po väčšinu roka. l) Pod mostný ob…",
+    "…, keďže jej súčasťou nie sú také mostné objekty, pri ktorých by bolo potrebné zabezpečovať migráciu živočíchov prostredníctvom obojbrežných lavíc. V prípade nového mosta cez rieku Hornád (zmena č. 1) ide o veľkú mostnú estakádu, pod ktorou bude zachovaná prirodzená priechodnosť územia pre živočíchy v roz…",
+    "…činnosti sa dotýkajú týchto území najmä v súvislosti s úpravami železničnej trate a súvisiacich objektov v lokalitách VN Ružín a železničná zastávka (ďalej len „ZAST“) Kluknava. Ide o úseky, v ktorých je železničná infraštruktúra už v súčasnosti situovaná v dotknutých chránených územiach alebo v ich bezpros…"
    ]
   }
  ]
