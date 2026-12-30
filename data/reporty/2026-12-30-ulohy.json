@@ -1,0 +1,26 @@
+[
+ {
+  "who": "Obec Sačurov (Peter Barát, starosta)",
+  "task": "Zavolať starostovi, zistiť zdroj 50 000 € na modernizáciu detského ihriska, rozsah a termín obstarania a ponúknuť návrh zostavy.",
+  "deal": "PO-Z-147: OZ 15. 12. 2026, bod 11 – schválených 50 000 € na nové prvky ihriska, dodávateľ zatiaľ nie je (zápisnica OZ).",
+  "typ": "Zavolať",
+  "term": "2027-01-04",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Nacina Ves (obecný úrad, +421 56 649 82 24)",
+  "task": "Zavolať na úrad, zistiť rozsah revitalizácie parku a termín obstarania a transparentne ponúknuť oddychové prvky a mobiliár.",
+  "deal": "KE-Z-194: dotácia MF SR 70 000 € na park s oddychovými prvkami, zmluva 16. 12. 2026 (zmluva 57/2026 na webe obce).",
+  "typ": "Zavolať",
+  "term": "2027-01-04",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Hraň (obecný úrad, +421 56 679 00 63)",
+  "task": "Overiť na úrade, na čo je regionálny príspevok MIRRI 45 000 € a či súvisí s multifunkčným ihriskom.",
+  "deal": "KE-Z-119: zmluva o regionálnom príspevku 2731/2026 na 45 000 € zverejnená 28. 12. 2026, predmet neoverený.",
+  "typ": "Zavolať",
+  "term": "2026-12-30",
+  "druh": "preverit"
+ }
+]
