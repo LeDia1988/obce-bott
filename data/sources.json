@@ -878,7 +878,7 @@
  },
  "519367": {
   "base": "https://www.obeckomarov.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.obeckomarov.sk/?page=projekty",
    "https://www.obeckomarov.sk/?page=aktualita&id=66",
@@ -1683,7 +1683,7 @@
  },
  "519855": {
   "base": "https://www.obecsasova.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.obecsasova.sk/uznesenia.php",
    "https://www.obecsasova.sk/faktury-zoznam.php",
@@ -2682,7 +2682,7 @@
  },
  "520454": {
   "base": "https://www.obeclubisa.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.obeclubisa.sk/"
   ],
@@ -3107,7 +3107,7 @@
  },
  "520748": {
   "base": "https://ruskavolova.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://ruskavolova.sk/"
   ],
@@ -5347,7 +5347,7 @@
  },
  "522104": {
   "base": "https://trsteneprihornade.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/pozvanky-na-zasadnutia-oz/",
@@ -5362,7 +5362,7 @@
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/",
    "https://trsteneprihornade.sk/dokumenty/obecne-zastupitelstvo/navrhy-vzn/",
    "https://trsteneprihornade.sk/mobilny-rozhlas/?message=6b1bb8a388736f41d609472d",
-   "https://trsteneprihornade.sk/mobilny-rozhlas/?message=6b0405c09b1379e1bf20edf4"
+   "https://trsteneprihornade.sk/dokument/rozpoctove-opatrenie-obce-c-4-2026/"
   ],
   "status": "ok"
  },
@@ -5851,7 +5851,7 @@
  },
  "522376": {
   "base": "https://www.budkovce.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.budkovce.sk/s_oz.php",
    "https://www.budkovce.sk/u_r.php",
@@ -8084,13 +8084,13 @@
  },
  "523631": {
   "base": "https://www.liptovskateplicka.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/verejna-vyhlaska-rozhodnutie-o-odsuhlaseni-stavebneho-zameru-rodinny-dom-parc-kn-c-c-133134135136137145-v-ku-l-teplicka-1453.html",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/zverejnenie-zameru-predaja-majetku-z-dovodu-hodneho-osobitneho-zretela-1452.html",
+   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/zapisnica-oz-zo-dna-9122026-1456.html",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznam-o-vyberovom-konani-na-obsadenie-pozicie-clen-moaps-v-obci-liptovska-teplicka-1455.html",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-maria-bernardeta-repkova-1454.html",
-   "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-simona-vdovjakova-1451.html",
    "https://www.liptovskateplicka.sk/obec/projekty-eu-a-ine/virtualna-pozvanka-do-liptovskej-teplicky/",
    "https://www.liptovskateplicka.sk/samosprava/obecne-zastupitelstvo/uznesenia-a-zapisnice/",
    "https://www.liptovskateplicka.sk/obecny-urad-1/zverejnovanie/uradna-tabula/",
@@ -8106,22 +8106,22 @@
  },
  "523658": {
   "base": "https://www.lucivna.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/rozhodnutie-o-stavebnom-zamere-zaustenie-v6731-do-es-poprad-ii-670.html",
-   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/zapisnica-z-referenda-2026-643.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/majetok-obce/",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/prevody-majetku-obce/",
-   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/navrh-zaverecny-ucet-obce-lucivna-za-rok-2025-628.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/rocny-vykaz-o-komunalnom-odpade-z-obce-rok-2025-622.html",
    "https://www.lucivna.sk/zverejnovanie/uradna-tabula/prehlasenie-obce-621.html",
+   "https://www.lucivna.sk/zverejnovanie/uradna-tabula/informacia-o-urovni-vytriedenia-komunalnych-odpadov-na-uzemi-obce-lucivna-rok-2025-620.html",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/casovy-harmonogram-zasadnuti-oz/",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/prehlad-ucasti-poslancov-oz-na-zasadnutiach-oz/",
    "https://www.lucivna.sk/samosprava/uznesenia-obecneho-zastupitelstva/",
    "https://www.lucivna.sk/samosprava/obecne-zastupitelstvo/",
    "https://www.lucivna.sk/obec/organizacie/byvali-urbarialisti-obce-lucivna/pozvanky/",
    "https://www.lucivna.sk/samosprava/rozpocet/",
+   "https://www.lucivna.sk/zverejnovanie/zmluvy-faktury-objednavky/",
    "https://www.lucivna.sk/"
   ],
   "status": "ok"
@@ -8162,12 +8162,13 @@
  },
  "523721": {
   "base": "https://www.mengusovce.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
+   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-michal-koky-4260.html",
    "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-andrea-conkova-4259.html",
    "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-milan-koky-4258.html",
-   "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/oznamenie-o-ulozeni-zasielky-milan-koky-4257.html",
    "https://www.mengusovce.sk/zverejnovanie/uradna-tabula/",
+   "https://www.mengusovce.sk/udalosti-v-obci/aktuality/obecna-kniznica-nieco-pre-studentov-322sk.html",
    "https://www.mengusovce.sk/samosprava/uznesenia-1/",
    "https://www.mengusovce.sk/obecny-urad/projekty-obce/zmluvy-o-poskytnuti-nfp-triedeny-zber-komunalnych-odpadov-v-obci-mengusovce/",
    "https://www.mengusovce.sk/zverejnovanie/zmluvy-faktury-objednavky/",
@@ -8177,14 +8178,13 @@
    "https://www.mengusovce.sk/samosprava/dokumenty/",
    "https://www.mengusovce.sk/samosprava/vseobecne-dokumenty/",
    "https://www.mengusovce.sk/zverejnovanie/verejne-obstaravanie/profil-verejneho-obstaravatela/",
-   "https://www.mengusovce.sk/volby-referendum/volby-do-organov-samospravy-obci-24102026/",
    "https://www.mengusovce.sk/"
   ],
   "status": "ok"
  },
  "523739": {
   "base": "https://www.mlynceky.com/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.mlynceky.com/"
   ],
@@ -8415,7 +8415,7 @@
  },
  "523879": {
   "base": "https://www.spisskystiavnik.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/pozvanka-na-zasadnutie-oz-27690.html",
    "https://www.spisskystiavnik.sk/zverejnovanie/uradna-tabula-2/programovy-rozpocet-obce-spissky-stiavnik-na-roky-2027-2029-navrh-27687.html",
@@ -8430,7 +8430,7 @@
    "https://www.spisskystiavnik.sk/obec/projekty/",
    "https://www.spisskystiavnik.sk/samosprava/zapisnice-zo-zasadnuti-komisii/",
    "https://www.spisskystiavnik.sk/samosprava/dokumenty-obce/",
-   "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/zberny-dvor-bude-23-12-2026-zatvoreny-409sk.html",
+   "https://www.spisskystiavnik.sk/zivot-v-obci/aktuality/zberny-dvor-bude-30-12-2026-zatvoreny-411sk.html",
    "https://www.spisskystiavnik.sk/"
   ],
   "status": "ok"
@@ -10036,7 +10036,7 @@
  },
  "524808": {
   "base": "http://www.lucina.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "http://www.lucina.sk/?page_id=134",
    "http://www.lucina.sk/?page_id=265",
@@ -13883,7 +13883,7 @@
  },
  "527211": {
   "base": "https://cernina.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://cernina.sk/"
   ],
@@ -16716,14 +16716,14 @@
  },
  "528901": {
   "base": "https://www.niznyhrabovec.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
+   "https://www.niznyhrabovec.sk/zverejnovanie/uradna-tabula-1/pozvanka-na-zhromazdenie-vlastnikov-polovnych-pozemkov-v-polovnom-reviri-riedky-vrch-formou-vyhlasky-12899.html",
    "https://www.niznyhrabovec.sk/zverejnovanie/uradna-tabula-1/",
    "https://www.niznyhrabovec.sk/zverejnovanie/uradna-tabula-1/verejna-vyhlaska-rozhodnutie-o-vyhlaseni-karanteny-z-dovodu-vyskytu-krasona-jasenoveho-12933.html",
-   "https://www.niznyhrabovec.sk/obecny-urad/uznesenia-a-zapisnice/zapisnica-zo-zasadnutia-oz-zo-dna-03122026-12934.html",
+   "https://www.niznyhrabovec.sk/zverejnovanie/uradna-tabula-1/vyhlasenie-mimoriadnej-situacie-na-uzemi-okresu-vranov-nad-toplou-12928.html",
    "https://www.niznyhrabovec.sk/obecny-urad/uznesenia-a-zapisnice/",
    "https://www.niznyhrabovec.sk/obec-2/aktuality/pozvanka-na-vianocne-vystupenie-fss-potoki-768sk.html",
-   "https://www.niznyhrabovec.sk/obecny-urad/uznesenia-a-zapisnice/uznesenia-zo-dna-03122026-12930.html",
    "https://www.niznyhrabovec.sk/obecny-urad/obecne-zastupitelstvo/",
    "https://www.niznyhrabovec.sk/zverejnovanie/zmluvy-faktury-objednavky/",
    "https://www.niznyhrabovec.sk/zverejnovanie/archiv-zmluv-faktur-objednavok/zmluvy/",
@@ -16738,7 +16738,7 @@
  },
  "528919": {
   "base": "https://www.niznyhrusov.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/pozvanka-na-28zasadnutie-oz-534.html",
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/uznesenia-z-21-zasadnutia-oz-498.html",
@@ -16746,7 +16746,6 @@
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/cerpanie-rozpoctu-obce-k-31122025-521.html",
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/schvaleny-rozpocet-obce-na-rok-2026-510.html",
    "https://www.niznyhrusov.sk/zverejnovanie/uradna-tabula/",
-   "https://www.niznyhrusov.sk/aktualne/aktuality/pozvanka-na-zasadnutie-oz-3248sk.html",
    "https://www.niznyhrusov.sk/zverejnovanie/rozpocet/navrhy-zmien-rozpoctu-obce/",
    "https://www.niznyhrusov.sk/aktualne/aktuality/vianocny-koncert-muziky-milana-rendosa-3338sk.html",
    "https://www.niznyhrusov.sk/zverejnovanie/zmluvy-faktury-objednavky-od-nov-2019/",
@@ -16754,6 +16753,7 @@
    "https://www.niznyhrusov.sk/zverejnovanie/faktury-zmluvy-objednavky-archiv-do-okt2019/zmluvy/zmluvy-2019/",
    "https://www.niznyhrusov.sk/zverejnovanie/faktury-zmluvy-objednavky-archiv-do-okt2019/faktury/faktury-2019/",
    "https://www.niznyhrusov.sk/zverejnovanie/faktury-zmluvy-objednavky-archiv-do-okt2019/objednavky/objednavky-2019/",
+   "https://www.niznyhrusov.sk/zverejnovanie/rozpocet/",
    "https://www.niznyhrusov.sk/"
   ],
   "status": "ok"
@@ -16917,13 +16917,12 @@
  },
  "529001": {
   "base": "https://www.posa.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.posa.sk/zverejnovanie/uradna-tabula/pozvanky-na-ocz/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/uznesenia/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/zapisnice/",
    "https://www.posa.sk/zverejnovanie/uradna-tabula/",
-   "https://www.posa.sk/zverejnovanie/uradna-tabula/verejna-vyhlaska-rozhodnutie-o-vyhlaseni-karanteny-z-dovodu-vyskytu-krasona-jasenoveho-198.html",
    "https://www.posa.sk/samosprava/projekty/",
    "https://www.posa.sk/zverejnovanie/hospodarenie/rozpocet/",
    "https://www.posa.sk/zverejnovanie/zmluvy-faktury-objednavky/",
@@ -16933,6 +16932,7 @@
    "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/nase-plany/plan-cinnosti-clenov-crt-na-mesiac/",
    "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/nase-plany/vyhodnotenie-cinnosti-clenov-crt-za-mesiac/",
    "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-i/rozvojovy-tim-v-akcii/",
+   "https://www.posa.sk/organizacie/narodny-projekt-rozvojove-timy-ii/",
    "https://www.posa.sk/"
   ],
   "status": "ok"
@@ -18305,7 +18305,7 @@
  },
  "543594": {
   "base": "https://www.spisskevlachy.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://www.spisskevlachy.sk/"
   ],
@@ -19584,7 +19584,7 @@
  },
  "559636": {
   "base": "https://obecsopkovce.sk/",
-  "discovered": "2026-12-23",
+  "discovered": "2026-12-30",
   "pages": [
    "https://obecsopkovce.sk/"
   ],

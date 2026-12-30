@@ -1,6 +1,31 @@
 {
- "datum": "2026-12-29",
+ "datum": "2026-12-30",
  "nalezy": [
+  {
+   "firmy": [],
+   "kod": "526541",
+   "kraj": "Košický kraj",
+   "obec": "Helcmanovce",
+   "okres": "Gelnica",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Park / oddych"
+   ],
+   "title": "Stiahnuť súbor VZN Obce Helcmanovce č. 01 -2026 o miestnych daniach a a miestnom poplatku za KO a DSO Veľkosť a typ súboru 336 KB / PDF",
+   "typ": [
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…tavebné odpady v znení neskorších predpisov u k l a d á s účinnosťou od 1.1.2027: a) daň z nehnuteľností, b) daň za psa, c) daň za užívanie verejného priestranstva, d) daň za ubytovanie, e) poplatok za komunálne odpady a drobné stavebné odpady (ďalej už len poplatok). 2) Toto všeobecne záväzné nariadenie (ďalej iba VZN) u…",
+    "…. 2) Ak daňovník podľa ods. 1 je držiteľom alebo vlastníkom viacerých psov od dane je oslobodený iba jeden pes. TRETIA ČASŤ DAŇ ZA UŽÍVANIE VEREJNÉHO PRIESTRANSTVA Čl. 11 Predmet dane 1) Predmetom dane za užívanie verejného priestranstva je osobitné užívanie verejného priestranstva. 2) Verejným priestranstvom na účely toh…"
+   ],
+   "url": "https://helcmanovce.sk/wp-content/uploads/dokumenty/vzn/vzn-obce-helcmanovce-c.-01-2026-o-miestnych-daniach-a-a-miestnom-poplatku-za-ko-a-dso-21ducr.pdf",
+   "zdroj": "https://helcmanovce.sk/dokumenty/obecne-zastupitelstvo/vzn/"
+  },
   {
    "firmy": [],
    "kod": "523348",
@@ -12,10 +37,42 @@
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Park / oddych",
+    "Oplotenie",
     "Dotácia / výzva"
    ],
-   "title": "Stiahnuť súbor VZN – poskyt. dotácií, r.2027 Veľkosť a typ súboru 298 KB / PDF",
+   "title": "Stiahnuť súbor U Z N E S E N I A z XXIII. zasadnutia OZ 08. októbra 2026.docx Veľkosť a typ súboru 370 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Verejné obstarávanie",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…o vo výške 269,73 €. c) zdôvodnenie osobitného zreteľa: predmetný pozemok dlhodobo obhospodaruje a udržiava kupujúci - žiadateľ. Pozemok je oplotený. Je preto potrebné tento pozemok majetkovoprávne vysporiadať. 4.​ poveruje Obecný úrad Závadka, aby zverejnil zámer na úradnej tabuli a webovej stránke. Zámer …",
+    "…alizácie projektu „Modernizácia miestnej cesty od súp. č. 86-44 v obci Závadka “ realizovaného v rámci výzvy „Gelnica_Výzva na predkladanie žiadostí o poskytnutie regionálneho príspevku “, ktorého ciele sú v súlade platným programom rozvoja obce; - zabezpečenie realizácie projektu v súlade s podmienkami poskytnutia pomoc…",
+    "…rnizácia miestnej cesty od súp. č. 86-44 v obci Závadka “ realizovaného v rámci výzvy „Gelnica_Výzva na predkladanie žiadostí o poskytnutie regionálneho príspevku “, ktorého ciele sú v súlade platným programom rozvoja obce; - zabezpečenie realizácie projektu v súlade s podmienkami poskytnutia pomoci; - zabezpečenie finan…"
+   ],
+   "url": "https://zavadkanaspisi.sk/wp-content/uploads/dokumenty/uznesenia-oz/u-z-n-e-s-e-n-i-a-z-xxiii.-zasadnutia-oz-08.-oktobra-2026.docx-203bpq.pdf",
+   "zdroj": "https://zavadkanaspisi.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "523348",
+   "kraj": "Košický kraj",
+   "obec": "Závadka",
+   "okres": "Gelnica",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    46118.12,
+    5000.0
+   ],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Stiahnuť súbor U Z N E S E N I A z XXI. zasadnutia OZ 15. júna 2026.docx Veľkosť a typ súboru 478 KB / PDF",
    "typ": [
     "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
@@ -23,13 +80,37 @@
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…becne prospešných alebo verejnoprospešných účelov, na podporu podnikania a zamestnanosti, najmä v oblastiach: a) telesnej kultúry, športu a voľnočasových aktivít detí, mládeže a dospelých, b) kultúry, záujmovej umeleckej činnosti a ochrany kultúrnych pamiatok, c) výchovy, vzdelávania a práce s mládežou, d) sociá…",
-    "…nosti: [doplniť]  Oblasť podpory podľa § 2 ods. 2 VZN (zakrúžkujte alebo označte krížikom jednu hlavnú oblasť): o Telesná kultúra, šport a voľnočasové aktivity detí, mládeže a dospelých o Kultúra, záujmová umelecká činnosť a ochrana kultúrnych pamiatok o Výchova, vzdelávanie a práca s mládežou o Sociálna pomo…",
-    "…zpočtu obce Závadka (ďalej len „obec“) právnickým osobám a fyzickým osobám – podnikateľom. 2. Dotáciou sa na účely tohto nariadenia rozumie nenávratný finančný príspevok poskytnutý z rozpočtu obce na vopred určený účel. 3. Na poskytnutie dotácie nie je právny nárok. Poskytnutím dotácie sa nesmie zvýšiť celkový dlh obce. §2 Oprá…",
-    "…o projektu alebo činnosti z vlastných alebo iných zdrojov najmenej vo výške 10 % z celkových oprávnených nákladov. §4 Podávanie žiadostí 1. Žiadosť o poskytnutie dotácie na nasledujúci kalendárny rok sa predkladá písomne na predpísanom tlačive (Príloha č. 1 tohto nariadenia) do podateľne obecného úradu alebo elektronick…"
+    "…ovom sídle obce a na úradnej tabuli obce. Návrh starostu obce Závadka doplniť do programu rokovania OZ body doplnenia uznesenia: bod 5.1. - Detské ihrisko bod 5.2. - Oprava čerpadla na distribúciu pitnej vody bod 5.3. - Gaz Gazele - prebytočný majetok obce Hlasovanie Počet Mená poslancov Za: 4 Pavol Kišák, Zuzana…",
+    "…eprítomní: 1 Michal Vansáč V Závadke, 15.06.2026 ​ ​ ​ ​ ​ ​ Ing. arch. Matej Drab starosta obce Uznesenie č. 182 - 06/15 - 2026 K bodu 5.1 Detské ihrisko Obecné zastupiteľstvo Obce Závadka schvaľuje nákup komponentov a zariadení detského ihriska v hodnote 5000 €. Hlasovanie Počet Mená poslancov Za: 4 Pavol Kišák…"
    ],
-   "url": "https://zavadkanaspisi.sk/wp-content/uploads/dokumenty/vzn/vzn-poskyt.-dotacii-r.2027-8aqj8g.pdf",
-   "zdroj": "https://zavadkanaspisi.sk/dokumenty/obecne-zastupitelstvo/vzn/"
+   "url": "https://zavadkanaspisi.sk/wp-content/uploads/dokumenty/uznesenia-oz/u-z-n-e-s-e-n-i-a-z-xxi.-zasadnutia-oz-15.-juna-2026.docx-fo8fni.pdf",
+   "zdroj": "https://zavadkanaspisi.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "521477",
+   "kraj": "Košický kraj",
+   "obec": "Chrastné",
+   "okres": "Košice",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Uznesenie - mimoriadne zasadnutie OZ - 15.12.2026 | 0.02 Mb",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "… poplatku za rozvoj na rok 2027 úpravu rozpočtu obce na rok 202 6 zásady odmeňovania poslancov OZ Chrastné na roky 2026 – 2030 Neschvaľuje: žiadosti o poskytnutie finančných prostriedkov na rok 2027 na záujmové vzdelávanie detí pre Spojen ú školu sv. Košických mučeníkov, Mesto Košice a ZŠ s MŠ Rozhanovce V Chrastnom, 15 …"
+   ],
+   "url": "https://www.chrastne.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/2026-12-29-134841-Uznesenie_OZ_d__a_15.12.2026.docx",
+   "zdroj": "https://www.chrastne.sk/uznesenia-oz"
   },
   {
    "firmy": [],
@@ -64,72 +145,87 @@
   },
   {
    "firmy": [],
-   "kod": "521591",
+   "kod": "582514",
    "kraj": "Košický kraj",
-   "obec": "Košické Oľšany",
+   "obec": "Kostoľany Nad Hornádom",
    "okres": "Košice",
-   "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Detské ihrisko",
-    "Športovisko"
+    "Zastávka"
    ],
-   "title": "28.12.2026 Nákup traktora a príslušenstva k traktoru",
+   "title": "Nový text na stránke",
    "typ": [],
    "ukazky": [
-    "…eventívna služba v obci Košické Oľšany 09.09.2026 Národný projekt Finančné stimuly pre zamestnanosť 07.09.2026 Rekonštrukcia multifunkčného ihriska v obci Košické Oľšany 26.03.2026 Výstavba chodníka…",
-    "… občianska a preventívna služba v obci Košické Oľšany 09.09.2026 Národný projekt Finančné stimuly pre zamestnanosť 07.09.2026 Rekonštrukcia multifunkčného ihriska v obci Košické Oľšany 26.03.2026 Výstavba chodníka…"
+    "…Zajtra má meniny Silvester , Horst Zvozový kalendár 2027.pdf Výmena autobusových prístreškov, 2018…"
    ],
-   "url": "https://www.kosickeolsany.sk/samosprava/projekty/samosprava/projekty/nakup-traktora-a-prislusenstva-k-traktoru--a398-977",
-   "zdroj": "https://www.kosickeolsany.sk/samosprava/projekty/vystavba-chodnika-a398-888"
+   "url": "https://www.kostolany.sk/zverejnovanie/uradna-tabula/vzn-c-2-2026-o-miestnom-poplatku-za-rozvoj-na-uzemi-obce-kostolany-nad-hornadom-604.html",
+   "zdroj": "https://www.kostolany.sk/zverejnovanie/uradna-tabula/vzn-c-2-2026-o-miestnom-poplatku-za-rozvoj-na-uzemi-obce-kostolany-nad-hornadom-604.html",
+   "zmena_stranky": true
   },
   {
    "firmy": [],
-   "kod": "521591",
+   "kod": "582514",
    "kraj": "Košický kraj",
-   "obec": "Košické Oľšany",
+   "obec": "Kostoľany Nad Hornádom",
    "okres": "Košice",
-   "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Detské ihrisko",
-    "Športovisko"
+    "Turistická infraštruktúra"
    ],
-   "title": "28.12.2026 Nákup traktora a príslušenstva k traktoru",
-   "typ": [],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
    "ukazky": [
-    "…eventívna služba v obci Košické Oľšany 09.09.2026 Národný projekt Finančné stimuly pre zamestnanosť 07.09.2026 Rekonštrukcia multifunkčného ihriska v obci Košické Oľšany 26.03.2026 Výstavba chodníka…",
-    "… občianska a preventívna služba v obci Košické Oľšany 09.09.2026 Národný projekt Finančné stimuly pre zamestnanosť 07.09.2026 Rekonštrukcia multifunkčného ihriska v obci Košické Oľšany 26.03.2026 Výstavba chodníka…"
+    "…vescence doree phytoplasma Dátum zvesenia 2. 2. 2026 Dátum zvesenia 30. 1. 2026 Verejná vyhláška - rozhodnutie o stavebnom zámere Hornádska cyklotrasa - osvetlenie chodníka Verejná vyhláška - Rozhodnutie o stavebnom zámere Hornádska cyklomagistrála Návrh Rozpočtu obce na rok 2027 (výhľadovo na roky 2028 a 202…"
    ],
-   "url": "https://www.kosickeolsany.sk/samosprava/samosprava/projekty/nakup-traktora-a-prislusenstva-k-traktoru--a398-977",
-   "zdroj": "https://www.kosickeolsany.sk/samosprava/projekty"
+   "url": "https://www.kostolany.sk/zverejnovanie/uradna-tabula/",
+   "zdroj": "https://www.kostolany.sk/zverejnovanie/uradna-tabula/",
+   "zmena_stranky": true
   },
   {
    "firmy": [],
-   "kod": "521591",
+   "kod": "521574",
    "kraj": "Košický kraj",
-   "obec": "Košické Oľšany",
+   "obec": "Košická Belá",
    "okres": "Košice",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
-   "sumy_eur": [],
+   "sumy_eur": [
+    1163269.0,
+    1152482.0,
+    1044351.0,
+    519509.0,
+    496973.0
+   ],
    "temy": [
-    "Detské ihrisko",
-    "Športovisko"
+    "Oplotenie",
+    "Dotácia / výzva"
    ],
-   "title": "28.12.2026 Nákup traktora a príslušenstva k traktoru",
-   "typ": [],
+   "title": "Uznesenia z 1. zasadnutia OZ obce Košická Belá zo dňa 16.12.2026 | 0.38 Mb",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
    "ukazky": [
-    "…eventívna služba v obci Košické Oľšany 09.09.2026 Národný projekt Finančné stimuly pre zamestnanosť 07.09.2026 Rekonštrukcia multifunkčného ihriska v obci Košické Oľšany 26.03.2026 Výstavba chodníka…",
-    "… občianska a preventívna služba v obci Košické Oľšany 09.09.2026 Národný projekt Finančné stimuly pre zamestnanosť 07.09.2026 Rekonštrukcia multifunkčného ihriska v obci Košické Oľšany 26.03.2026 Výstavba chodníka…"
+    "… doplnenie položiek do rozpočtu obce na rok 2027 nasledovne: Príjmové položky: Príjmové finančné operácie: Prostriedky zo ŠR z roku 2026 na oplotenie cintorína – doplnenie 10 000 € Z prenajatých budov, priestorov a objektov – zmena z 1 013 € na 1 600 € Výdavkové položky: Kapitálové výdavky: Oplotenie cintorí…",
+    "…ntorína – doplnenie 10 000 € Z prenajatých budov, priestorov a objektov – zmena z 1 013 € na 1 600 € Výdavkové položky: Kapitálové výdavky: Oplotenie cintorína zo ŠR z roku 2026 10 000 € ( zmena kódu zdroja) Výsledok hlasovania: Meno Mgr. Gabriel Jozef Mgr. Ing. Zdenko Bc. Pavol Bačko Daniel Gregorovič Veron…",
+    "…č. 256“, predloženého v rámci výzvy s kódom PSK-SIEA-007-2024- ITI-EFRR (Program Slovensko 2021 – 2027), v súlade s podmienkami poskytnutia nenávratného finančného príspevku (NFP) 2. zabezpečenie financovania prípadných neoprávnených výdavkov projektu z vlastných zdrojov (z rozpočtu obce Košická Belá); B. poveruje starostku obce Ko…",
+    "…v (z rozpočtu obce Košická Belá); B. poveruje starostku obce Košická Belá Ing. Lenku Diškantovú, uzatvorením (podpisom) Zmluvy o poskytnutí nenávratného finančného príspevku a všetkých súvisiacich dokumentov potrebných na zazmluvnenie a realizáciu projektu. Výsledok hlasovania: Meno Mgr. Gabriel Jozef Mgr. Ing. Zdenko Bc. Pavol Bač…"
    ],
-   "url": "https://www.kosickeolsany.sk/samosprava/projekty/nakup-traktora-a-prislusenstva-k-traktoru--a398-977",
-   "zdroj": "https://www.kosickeolsany.sk/"
+   "url": "https://www.kosickabela.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/2026-12-17-104443-2026-12-17-154429-Uznesenia_z_1._zasadnutia_OZ__16.12.2026_____schv__len__.pdf",
+   "zdroj": "https://www.kosickabela.sk/uznesenia-oz"
   },
   {
    "firmy": [],
@@ -161,174 +257,25 @@
   },
   {
    "firmy": [],
-   "kod": "522023",
+   "kod": "521957",
    "kraj": "Košický kraj",
-   "obec": "Slanské Nové Mesto",
+   "obec": "Ruskov",
    "okres": "Košice",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [
-    14000.0,
-    4487.27,
-    3121.9,
-    3114.0,
-    3003.75
-   ],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Stiahnuť súbor Schválený rozpočet-výdavky Veľkosť a typ súboru 405 KB / PDF",
-   "typ": [
-    "Rozpočet / zmena rozpočtu"
-   ],
-   "ukazky": [
-    "… 100 380,18 € 353,76 € 299,45 € 111 05 380,18 € 353,76 € 299,45 € Realizácia 111 06 200 717001 004 nových stavieb - 50 000,00 € 50 000,00 € ihrisko pod ZŠ 111 06 200 717001 50 000,00 € 50 000,00 € 111 06 200 717 50 000,00 € 50 000,00 € 111 06 200 50 000,00 € 50 000,00 € 111 06 50 000,00 € 50 000,00 € 52 00…"
-   ],
-   "url": "https://slanskenovemesto.sk/wp-content/uploads/dokumenty/rozpocty/schvaleny-rozpocet-vydavky-19d3i0.pdf",
-   "zdroj": "https://slanskenovemesto.sk/dokumenty/financie/rozpocty/"
-  },
-  {
-   "firmy": [],
-   "kod": "522023",
-   "kraj": "Košický kraj",
-   "obec": "Slanské Nové Mesto",
-   "okres": "Košice",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    133007.16,
-    130947.0,
-    114892.0,
-    113199.44,
-    112712.0
-   ],
-   "temy": [
-    "Park / oddych"
-   ],
-   "title": "Stiahnuť súbor Schválený rozpočet-príjmy Veľkosť a typ súboru 112 KB / PDF",
-   "typ": [
-    "Rozpočet / zmena rozpočtu"
-   ],
-   "ukazky": [
-    "…2026 31. 12. 2026 690,00 € 41 133001 689,16 € 651,96 € 660,00 € 660,00 € 660,00 € Za psa 690,00 € 642,00 € 41 133012 3 660,00 € Za užívanie verejného priestranstva 20 960,00 € Za komunálne odpady a drobné stavebné 41 133013 14 098,60 € 19 799,01 € 22 565,00 € 22 565,00 € 22 565,00 € 22 460,00 € 22 058,38 € odpady 21 650,0…"
-   ],
-   "url": "https://slanskenovemesto.sk/wp-content/uploads/dokumenty/rozpocty/schvaleny-rozpocet-prijmy-rrkhdv.pdf",
-   "zdroj": "https://slanskenovemesto.sk/dokumenty/financie/rozpocty/"
-  },
-  {
-   "firmy": [],
-   "kod": "522651",
-   "kraj": "Košický kraj",
-   "obec": "Krásnovce",
-   "okres": "Michalovce",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Športovisko"
-   ],
-   "title": "Stiahnuť súbor VZN_č_2_2027o_dani_z nehnuteľnosti_a_dani_za_psa Veľkosť a typ súboru 381 KB / PDF",
-   "typ": [
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…ods. 1 zákona obec oslobodzuje od dane z pozemkov: a) pozemky, na ktorých sú cintoríny, b) pozemky verejne prístupných parkov, priestorov a športovísk, c) pozemky funkčne spojené so stavbami slúžiacimi verejnej doprave, d) pozemky užívané školami a školskými zariadeniami. (2) Obec oslobodzuje od dane zo stavi…"
-   ],
-   "url": "https://krasnovce.eu/wp-content/uploads/dokumenty/vzn/vzn_c_2_2027o_dani_z-nehnutelnosti_a_dani_za_psa-tpi9m2.pdf",
-   "zdroj": "https://krasnovce.eu/dokumenty/obecne-zastupitelstvo/vzn/"
-  },
-  {
-   "firmy": [],
-   "kod": "522651",
-   "kraj": "Košický kraj",
-   "obec": "Krásnovce",
-   "okres": "Michalovce",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Park / oddych"
-   ],
-   "title": "Stiahnuť súbor VZN_č_1_2027_o_miestnom_poplatku_za_komunálne_odpady_a_drobné_stavebné_odpady Veľkosť a typ súboru 394 KB / PDF",
-   "typ": [
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…ečuje jeho vážený množstvový zber. (2) Držiteľ drobného stavebného odpadu ho do odovzdania zhromažďuje oddelene a bezpečne, prednostne mimo verejného priestranstva, tak, aby nedochádzalo k znečisťovaniu okolia, poškodeniu životného prostredia ani ohrozeniu zdravia. Na verejnom priestranstve ho možno dočasne zhromažďovať l…",
-    "…ostne mimo verejného priestranstva, tak, aby nedochádzalo k znečisťovaniu okolia, poškodeniu životného prostredia ani ohrozeniu zdravia. Na verejnom priestranstve ho možno dočasne zhromažďovať len so súhlasom obce a pri splnení podmienok podľa osobitných predpisov. (3) Drobný stavebný odpad sa odovzdáva na mieste zberu u…"
-   ],
-   "url": "https://krasnovce.eu/wp-content/uploads/dokumenty/vzn/vzn_c_1_2027_o_miestnom_poplatku_za_komunalne_odpady_a_drobne_stavebne_odpady-gprge2.pdf",
-   "zdroj": "https://krasnovce.eu/dokumenty/obecne-zastupitelstvo/vzn/"
-  },
-  {
-   "firmy": [],
-   "kod": "522805",
-   "kraj": "Košický kraj",
-   "obec": "Nacina Ves",
-   "okres": "Michalovce",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Park / oddych"
-   ],
-   "title": "57/2026",
-   "typ": [],
-   "ukazky": [
-    "…57/2026 57/2026 Revitalizácia parku, vodozádržné opatrenia a osadenie oddychových prvkov Odberateľ : Obec Nacina Ves Dodávateľ : Ministerstvo financií Slovenskej republiky 70 000.00 €…"
-   ],
-   "url": "https://www.nacinaves.sk/zmluvy?p=1&count=10&hladanyVyraz=&hladanyZdroj=&typeOfDate=&dateFrom=&dateTo=&sumWithVATF=&sumWithVATT=&typ=&detail=226181",
-   "zdroj": "https://www.nacinaves.sk/zmluvy"
-  },
-  {
-   "firmy": [],
-   "kod": "522805",
-   "kraj": "Košický kraj",
-   "obec": "Nacina Ves",
-   "okres": "Michalovce",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Park / oddych"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 815) Revitalizácia parku, vodozádržné opatrenia a osadenie oddychových prvkov Odberateľ : Obec Nacina Ves Dodávateľ : Ministerstvo financií Slovenskej republiky…"
-   ],
-   "url": "https://www.nacinaves.sk/zmluvy",
-   "zdroj": "https://www.nacinaves.sk/zmluvy",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "560022",
-   "kraj": "Košický kraj",
-   "obec": "Brzotín",
-   "okres": "Rožňava",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    2685608.21,
-    2660783.93,
-    1572416.96,
-    1546034.62,
-    109881.08
+    30000.0,
+    20000.0,
+    7000.0,
+    5000.0,
+    3000.0
    ],
    "temy": [
     "Detské ihrisko",
     "Dotácia / výzva"
    ],
-   "title": "Uznesenia z I. zasadnutia OZ zo dňa 14.12.2026",
+   "title": "Stiahnuť súbor Zápisnica č. 2 – 14.12.2026 Veľkosť a typ súboru 263 KB / PDF",
    "typ": [
     "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
@@ -336,45 +283,19 @@
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…dosti v rámci Dotácie na podporu plnenia funkcií rodiny -Výstavba detského inkluzívneho s bezbariérovým prístupom pre všetky deti a rodiny, Ihriska pre každé dieťa, sprostredkovateľský orgán Ministerstvo práce, sociálnych vecí a rodiny SR, Bratislava 18. Nájomné sociálne byty vo vlastníctve obce Brzotín: a…",
-    "…dosti v rámci Dotácie na podporu plnenia funkcií rodiny -Výstavba detského inkluzívneho s bezbariérovým prístupom pre všetky deti a rodiny, Ihriska pre každé dieťa, sprostredkovateľský orgán Ministerstvo práce, sociálnych vecí a rodiny SR, Bratislava 17. Nájomné sociálne byty vo vlastníctve obce Brzotín: a…",
-    "…6 Obecné zastupiteľstvo Obce Brzotín podľa § 11 ods. 4 zákona č. 369/1990 Zb. o obecnom zriadení v z. n. p. I. s ch v a ľ u j e Predloženie žiadosti o poskytnutie nenávratného finančného príspevku zo štátneho rozpočtu v zmysle dotačného systému Program 1. Obnov si svoj dom na rok 2027, podprogram 1.1 Obnova kultúrnych pa…",
-    "… Obce Brzotín podľa § 11 ods. 4 zákona č. 369/1990 Zb. o obecnom zriadení v z. n. p. I. s ch v a ľ u j e Predloženie žiadosti o poskytnutie nenávratného finančného príspevku zo štátneho rozpočtu v zmysle dotačného systému Program 1. Obnov si svoj dom na rok 2027, podprogram 1.1 Obnova kultúrnych pamiatok „Odstránenie havarijného st…"
+    "…ú žiadosť – časť finančných prostriedkov by chcel použiť na vybudovanie retenčnej nádoby, nakoľko je potrebná na zber vody pre zavlažovanie ihriska. Hlasovanie o poskytnutí dotácie bolo rozdelené na 2 časti – hlasovanie č. 1 o sume 7 000 € a hlasovanie č. 2 o sume 3 000 € (bez nákladov na retenčnú nádobu).…",
+    "…m: 1. Otvorenie. 2. Schválenie programu zasadania, menovanie zapisovateľaa overovateľov zápisnice 3. Kontrola plnenia prijatých uznesení 4. Žiadosti o dotácie (ŽSS Olšava, o.z. Vlakopark Ruskov, TJ Lokomotíva Ruskov, DHZ Ruskov) 5. Žiadosť o finančný príspevok (DHZ, JDS) 6. Návrh rozpočtu obce Ruskov na roky 2027-202…",
+    "…revod pozemkov parc. č. C-KN 953/7 a 953/8 zo Slovenského pozemkového fondu do majetku obce Ruskov ako bodu č. 16 (Kočiš) - presunúť bod 4 (Žiadosti o dotácie) na bod 20 (Homoľa) - presunúť bod 6 (Návrh rozpočtu obce Ruskov na roky 2027-2029) na bod 7 (Homoľa) - presunúť bod 13 (Návrh VZN č. 6/2026 o miestnom poplatk…"
    ],
-   "url": "https://www.obecbrzotin.sk/modules/file_storage/download.php?file=f421a74c%7C651&inline=1",
-   "zdroj": "https://www.obecbrzotin.sk/samosprava/zapisnice-uznesenia-oz/uznesenia-oz/"
+   "url": "https://obecruskov.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-c.-2-14.12.2026-94ahuv.pdf",
+   "zdroj": "https://obecruskov.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/"
   },
   {
    "firmy": [],
-   "kod": "525871",
+   "kod": "521957",
    "kraj": "Košický kraj",
-   "obec": "Krásnohorské Podhradie",
-   "okres": "Rožňava",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Zasadnutie obecného zastupiteľstva",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "… Správa z kontroly poistných zmlúv uzavretých za účelom poistenia hnuteľného a nehnuteľného majetku obce 4. Úprava rozpočtu obce 5. Projekt detské ihrisko 6. Zdravotné stredisko – rekonštrukcia priestorov - informácia 7. Návrh na doplnenie členov komisie školstva s sociálnych vecí 8. Interpelácia poslancov 9. Záv…"
-   ],
-   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2024-11-08-172616-Pozv__nka_OZ_na_14.11.2024.pdf",
-   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/pozvanky-na-zasadnutie-oz"
-  },
-  {
-   "firmy": [],
-   "kod": "525871",
-   "kraj": "Košický kraj",
-   "obec": "Krásnohorské Podhradie",
-   "okres": "Rožňava",
+   "obec": "Ruskov",
+   "okres": "Košice",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
@@ -382,13 +303,270 @@
    "temy": [
     "Dotácia / výzva"
    ],
-   "title": "Zmluva o poskytnutí nenávratného finančného príspevku",
+   "title": "Stiahnuť súbor VZN č. 4-2026 stravné Veľkosť a typ súboru 374 KB / PDF",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…né do starostlivosti rozhodnutím súdu, písomne požiada žiadateľa podľa odseku 4 prostredníctvom zariadenia školského stravovania, aby podal žiadosť o poskytnutie dotácie na podporu výchovy k stravovacím návykom dieťaťa na toto dieťa, b) materskú školu, okrem dieťaťa navštevujúceho posledný ročník materskej školy, a žije…"
+   ],
+   "url": "https://obecruskov.sk/wp-content/uploads/dokumenty/vzn/vzn-c.-4-2026-stravne-60vntt.pdf",
+   "zdroj": "https://obecruskov.sk/dokumenty/obecne-zastupitelstvo/vzn/"
+  },
+  {
+   "firmy": [],
+   "kod": "518115",
+   "kraj": "Košický kraj",
+   "obec": "Slančík",
+   "okres": "Košice",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    3000.0,
+    1950.0
+   ],
+   "temy": [
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "title": "Stiahnuť súbor Uznesenia 18.09.2025 Veľkosť a typ súboru 470 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…mácie o stave podaných žiadostí o dotáciu Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE: Informácie o dotáciách: DPO SR- 3000 eur, KSK- revitalizácia cintorína 1950 eur, Program obnovy dediny- projekt ukončený. ZA 4 Kepšta, Marušák, MUDr. Šipošová, Sokoli PROTI 0 -------- ZDRŽAL SA 0 -------- NEPRÍTOMNÝ 1 Či…",
+    "…5 _____________________________________________________________________________ Uznesenie č. 156/2025 K BODU 6. Informácie o stave podaných žiadostí o dotáciu Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE: Informácie o dotáciách: DPO SR- 3000 eur, KSK- revitalizácia cintorína 1950 eur, Program obnovy dediny- proj…",
+    "…dotáciu Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE: Informácie o dotáciách: DPO SR- 3000 eur, KSK- revitalizácia cintorína 1950 eur, Program obnovy dediny- projekt ukončený. ZA 4 Kepšta, Marušák, MUDr. Šipošová, Sokoli PROTI 0 -------- ZDRŽAL SA 0 -------- NEPRÍTOMNÝ 1 Čisľák Uznesenie bolo prijaté Mgr. Veronika …"
+   ],
+   "url": "https://slancik.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-18.09.2025-7izuj4.pdf",
+   "zdroj": "https://slancik.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "518115",
+   "kraj": "Košický kraj",
+   "obec": "Slančík",
+   "okres": "Košice",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    2000.0,
+    1285.38
+   ],
+   "temy": [
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "title": "Stiahnuť súbor Uznesenia 24.6.2025 Veľkosť a typ súboru 473 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…___________________ Uznesenie č. 151/2025 K bodu 15 Rôzne Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE informácie z podnetov občanov o oddychových zónach v obci a oprave cesty Slančík- Regeta. ZA 3 Kepšta, Marušák, MUDr. Šipošová PROTI 0 -------- ZDRŽAL SA 0 -------- NEPRÍTOMNÝ 2 Sokoli, Čisľák Uznesenie bolo pr…",
+    "…6.2025 _____________________________________________________________________________ Uznesenie č. 146/2025 K bodu 10- Informácie o podaných žiadostiach o dotáciu Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE Informácie o podaných žiadostiach o dotáciu. ZA 3 Kepšta, Marušák, MUDr. Šipošová PROTI 0 -------- ZDRŽAL SA …",
+    "… č. 146/2025 K bodu 10- Informácie o podaných žiadostiach o dotáciu Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE Informácie o podaných žiadostiach o dotáciu. ZA 3 Kepšta, Marušák, MUDr. Šipošová PROTI 0 -------- ZDRŽAL SA 0 -------- NEPRÍTOMNÝ 2 Sokoli, Čisľák Uznesenie bolo prijaté Mgr. Veronika Čisľáková Slančík,…"
+   ],
+   "url": "https://slancik.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-24.6.2025-46cmde.pdf",
+   "zdroj": "https://slancik.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "518115",
+   "kraj": "Košický kraj",
+   "obec": "Slančík",
+   "okres": "Košice",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    8000.0
+   ],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Dotácia / výzva"
+   ],
+   "title": "Stiahnuť súbor Uznesenia 24.3.2025 Veľkosť a typ súboru 505 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "… zastupiteľstvo v Slančíku BERIE NA VEDOMIE - informáciu o zaregistrovaní žiadosti o poskytnutie dotácie na podporu plnenia funkcií rodiny (detské ihrisko) z Ministerstva práce, sociálnych vecí a rodiny SR – čakáme na odpoveď, - informáciu o projekte s názvom Projektový zámer integrovanej územnej investície Kompo…",
+    "… o dotácie - nadácia SPP, nadácia ZSE, Ministerstvo financií- oprava miestnych komunikácií, Živý vidiek MIRRI- rekonštrukcia multifunkčného ihriska - informácie o možnostiach navýšenia úväzku platu starostky - informáciu o montáži úpravne vody a potrebe výmeny čerpadla a príslušenstva v studni Obecného úra…",
+    "…ých žiadostiach o dotácie - nadácia SPP, nadácia ZSE, Ministerstvo financií- oprava miestnych komunikácií, Živý vidiek MIRRI- rekonštrukcia multifunkčného ihriska - informácie o možnostiach navýšenia úväzku platu starostky - informáciu o montáži úpravne vody a potrebe výmeny čerpadla a príslušenstva v studni Obec…",
+    "…á Slančík, 24.03.2025 Uznesenie č. 137/2025 K bodu 16 Rôzne Obecné zastupiteľstvo v Slančíku BERIE NA VEDOMIE - informáciu o zaregistrovaní žiadosti o poskytnutie dotácie na podporu plnenia funkcií rodiny (detské ihrisko) z Ministerstva práce, sociálnych vecí a rodiny SR – čakáme na odpoveď, - informáciu o projekte s náz…",
+    "…vanej realizácii projektu –Sprietočnenie rigolov v obci Slančík od Slovenskej agentúry životného prostredia vo výške 8000,00 Eur a s výškou spolufinancovania obce 1% v mesiaci apríl - informáciu o neschválení dotácie na projekt – Nákup traktora s príslušenstvom z Environmentálneho fondu, žiadosť podáme znova - infor…"
+   ],
+   "url": "https://slancik.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-24.3.2025-h7lc9s.pdf",
+   "zdroj": "https://slancik.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "522198",
+   "kraj": "Košický kraj",
+   "obec": "Vyšná Myšľa",
+   "okres": "Košice",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Pozvánka na zasadnutie OZ 30.12.2026 | 0.12 Mb",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…sadnutia 2. Určenie zapisovateľa zápisnice 3. Schválenie programu zasadnutia 4. Kontrola plnenia uznesení z predchádzajúceho zasadnutia 5. „Detské ihrisko v obci Vyšná Myšľa“ - prerokovanie a schválenie podmienok financovania 6. Dacia Duster - prerokovanie a schválenie zámeru predaja formou obchodnej verejnej súť…"
+   ],
+   "url": "https://www.vysnamysla.sk/files/2026-12-26-133430-pozvanka_30.12.2026.pdf",
+   "zdroj": "https://www.vysnamysla.sk/pozvanky"
+  },
+  {
+   "firmy": [],
+   "kod": "528331",
+   "kraj": "Košický kraj",
+   "obec": "Drahňov",
+   "okres": "Michalovce",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "2130/2026",
    "typ": [],
    "ukazky": [
-    "…Zmluva o poskytnutí nenávratného finančného príspevku Zmluva o poskytnutí nenávratného finančného príspevku…"
+    "…Zmluva o poskytnutí regionálneho príspevku Zmluvu uzavrel (meno, priezvisko, funkcia) Mgr. Michal Ladič, starosta Odberateľ : Obec Drahňov, IČO: 00331503, Adresa: 154, Mesto: Drahňov, PSČ: 076 74 Dodáva…"
    ],
-   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2023-07-13-174110-Zmluva_o_poskytnut___fin_prispevku_01.pdf",
-   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/archiv-zmluv-faktur-a-objednavok"
+   "url": "https://www.drahnov.sk/zmluvy?p=1&count=10&hladanyVyraz=&hladanyZdroj=&typeOfDate=&dateFrom=&dateTo=&sumWithVATF=&sumWithVATT=&typ=&detail=226359",
+   "zdroj": "https://www.drahnov.sk/zmluvy"
+  },
+  {
+   "firmy": [],
+   "kod": "528331",
+   "kraj": "Košický kraj",
+   "obec": "Drahňov",
+   "okres": "Michalovce",
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Objednávka PD / štúdie"
+   ],
+   "ukazky": [
+    "…Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 837) Úprava podmienok poskytnutia a použitia regionálneho príspevku - Vypracovanie projektovej dokumentácie k projektu \"Stavebné úpravy kaštieľa Lónyayovcov a obnova parku so záhradou\" Odberateľ : Obec Drahňov Dodávateľ : Minis…"
+   ],
+   "url": "https://www.drahnov.sk/zmluvy",
+   "zdroj": "https://www.drahnov.sk/zmluvy",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "525871",
+   "kraj": "Košický kraj",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Turistická infraštruktúra"
+   ],
+   "title": "Uznesenia OZ zo dňa 07.10.2024",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "… 4. Kúpa pozemkov do majetku obce 5. Návrh na doplnenie členov redakčnej rady 6. Dotačný program Terra Incognita – žiadosti obce o dotácie (cyklotrasa a kemping) 7. Monografia obce – dojednanie výskumu a objednávka monografie 8. Interpelácia poslancov 9. Záver Hlasovanie: Za: Daniel Freivolt, Ľudovít Gunár, O…",
+    "…rítomní na 0 hlasovaní: Uznesenie č. 50/2024 a) Obecné zastupiteľstvo schvaľuje, aby sa obec uchádzala o finančné prostriedky na realizáciu cyklotrasy spájajúcej Mauzóleum Andrássyovcov s hradom Krásna Hôrka z programu Terra Incognita a schvaľuje podanie žiadosti o nenávratný finančný príspevok v programe „Vý…"
+   ],
+   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2025-02-03-110819-Uznesenia_OZ_zo_d__a_7.10.2024.pdf",
+   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/uznesenia-oz"
+  },
+  {
+   "firmy": [],
+   "kod": "525871",
+   "kraj": "Košický kraj",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Park / oddych",
+    "Dotácia / výzva"
+   ],
+   "title": "Uznesenia OZ zo dňa 28.03.2025",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…na roky 2026 - 2027 a návrh Programového rozpočtu na roky 2026 - 2027. d) schvaľuje v prípade úspešnosti projektu z Rady partnerstva KSK na Revitalizáciu, rekonštrukciu a modernizáciu areálu autokempingu v Krásnohorskom Podhradí spolufinancovanie projektu vo výške 8% formou úveru. Hlasovanie: Za: Daniel Freivolt…",
+    "…ovali: 0 Neprítomní na 0 hlasovaní: Uznesenie č. 23/2025 Obecné zastupiteľstvo obce Krásnohorské Podhradie súhlasí s predložením Žiadosti o nenávratný finančný príspevok („ŽoNFP“) Úradu vlády Slovenskej republiky ako sprostredkovateľskému orgánu pre Program Slovensko 2021 – 2027, kód výzvy: PSK-UV-005- 2024-DV-ESF+ (výzva vyhlá…",
+    "…pade úspešnosti projektu z Rady partnerstva KSK na Revitalizáciu, rekonštrukciu a modernizáciu areálu autokempingu v Krásnohorskom Podhradí spolufinancovanie projektu vo výške 8% formou úveru. Hlasovanie: Za: Daniel Freivolt, Ľudovít Gunár, Ondrej Hatvanský, Bc. Gabriela 7 Jobbáďová, Peter Jurini, Beata Paliderová a…"
+   ],
+   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2025-07-23-160847-Uznesenia_OZ_zo_d__a_28.3.2025.pdf",
+   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/uznesenia-oz"
+  },
+  {
+   "firmy": [],
+   "kod": "525871",
+   "kraj": "Košický kraj",
+   "obec": "Krásnohorské Podhradie",
+   "okres": "Rožňava",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    5000.0
+   ],
+   "temy": [
+    "Turistická infraštruktúra",
+    "Dotácia / výzva"
+   ],
+   "title": "Uznesenia OZ zo dňa 20.08.2025",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…Európskeho dedičstva a hradov / 2.4 Nové zážitky k ubytovacím zariadeniam na projekt „Nový pohľad na Krásnu Hôrku“ ktorý zahŕňa vybudovanie cyklotrasy a výstavbu Moebiusovej špirály b) zabezpečenie realizácie projektu v súlade s podmienkami poskytnutia finančných prostriedkov podľa vyhlásenej výzvy, c) zabezp…",
+    "…pová Nehlasovali: 0 Neprítomní na 0 hlasovaní: Uznesenie č. 55/2025 Obecné zastupiteľstvo v Krásnohorskom Podhradí schvaľuje a) predloženie žiadosti o poskytnutie dotácie a účelových finančných prostriedkov z programu Terra Incognita na podporu cestovného ruchu na rok 2025 pre oblasť podpory: 2. Podpora infraštruktúry s …",
+    "…ácie projektu v súlade s podmienkami poskytnutia finančných prostriedkov podľa vyhlásenej výzvy, c) zabezpečenie finančných prostriedkov na spolufinancovanie realizovaného projektu vo výške minimálne 10 % z celkovej sumy oprávnených výdavkov projektu (celková suma projektu 253.500,-€), zabezpečenie financovania príp…"
+   ],
+   "url": "https://www.obeckrasnohorskepodhradie.sk/files/2025-11-05-162512-Uznesenia_OZ_zo_d__a_20.8.2025.pdf",
+   "zdroj": "https://www.obeckrasnohorskepodhradie.sk/uznesenia-oz"
   },
   {
    "firmy": [],
@@ -413,166 +591,22 @@
   },
   {
    "firmy": [],
-   "kod": "526061",
+   "kod": "526282",
    "kraj": "Košický kraj",
-   "obec": "Pača",
+   "obec": "Slavošovce",
    "okres": "Rožňava",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Zastávka"
+   "sumy_eur": [
+    2822109.0,
+    1951107.0
    ],
-   "title": "28. 12. 2026 Novoročný výstup na Volovec Aktuality V sobotu 2. 1. 2027 sa uskutoční novoročný výstup na Volovec, ktorý pripravuje Turistický oddiel Sokol Pača. Zraz účastníkov je o 7.15 na autobusovej zastávke.",
-   "typ": [],
-   "ukazky": [
-    "…Turistický oddiel Sokol Pača pozýva na novoročný výstup na Volovec. Zraz účastníkov je v sobotu 2. 1. 2027 o 7.15 na autobusovej zastávke, odchod je pravidelným autobusovým spojom o 7.25. Štartovné je riešené tak, že si účastníci hradia prepravu autobusovým spojom. Účastníci sa podujatia zúčastňu…"
-   ],
-   "url": "https://www.paca.sk/zivot-v-obci/aktuality/novorocny-vystup-na-volovec-1105sk.html",
-   "zdroj": "https://www.paca.sk/"
-  },
-  {
-   "firmy": [],
-   "kod": "526061",
-   "kraj": "Košický kraj",
-   "obec": "Pača",
-   "okres": "Rožňava",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Zastávka"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…c V sobotu 2. 1. 2027 sa uskutoční novoročný výstup na Volovec, ktorý pripravuje Turistický oddiel Sokol Pača. Zraz účastníkov je o 7.15 na autobusovej zastávke. dnes, utorok 29. 12. 2026 streda 30. 12. zamračené 2/-2 °C piatok 1. 1. slabý dážď 2/-4 °C Meniny má Milada , Jonatán, Miladín, Nátan, Natanel Posledná aktual…"
-   ],
-   "url": "https://www.paca.sk/zivot-v-obci/aktuality/",
-   "zdroj": "https://www.paca.sk/zivot-v-obci/aktuality/",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "526061",
-   "kraj": "Košický kraj",
-   "obec": "Pača",
-   "okres": "Rožňava",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Zastávka"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…c V sobotu 2. 1. 2027 sa uskutoční novoročný výstup na Volovec, ktorý pripravuje Turistický oddiel Sokol Pača. Zraz účastníkov je o 7.15 na autobusovej zastávke. Meniny má Milada , Jonatán, Miladín, Nátan, Natanel Zajtra má meniny Dávid , Lotar Štátne sviatky a významné dni na zajtrajšok: Deň vyhlásenia Slovenska za sa…"
-   ],
-   "url": "https://www.paca.sk/",
-   "zdroj": "https://www.paca.sk/",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "522317",
-   "kraj": "Košický kraj",
-   "obec": "Beňatina",
-   "okres": "Sobrance",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Turistická infraštruktúra"
-   ],
-   "title": "ZIPLINE BEŇATINA – ROZŠÍRENIE TURISTICKEJ INFRAŠTRUKTÚRY",
-   "typ": [
-    "Rozpočet / zmena rozpočtu"
-   ],
-   "ukazky": [],
-   "url": "https://www.benatina.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226245",
-   "zdroj": "https://www.benatina.sk/zmluvy"
-  },
-  {
-   "firmy": [],
-   "kod": "522317",
-   "kraj": "Košický kraj",
-   "obec": "Beňatina",
-   "okres": "Sobrance",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Turistická infraštruktúra"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…a Dod.: MMPR, s.r.o. Dodatok č.5 k Licenčnej zmluve č. U1542/2013 Odb.: Obec Beňatina Dod.: MADE spol. s r.o. ZIPLINE BEŇATINA – ROZŠÍRENIE TURISTICKEJ INFRAŠTRUKTÚRY Odb.: Obec Beňatina Dod.: css-stav s. r. o. Zipline Beňatina – rekonštrukcia infocentra…"
-   ],
-   "url": "https://www.benatina.sk/zmluvy",
-   "zdroj": "https://www.benatina.sk/zmluvy",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "528366",
-   "kraj": "Košický kraj",
-   "obec": "Hraň",
-   "okres": "Trebišov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "2731/2026",
-   "typ": [],
-   "ukazky": [
-    "…Zmluva o poskytnutí regionálneho príspevku Odberateľ : Obec Hraň, IČO: 00331538, Adresa: SNP 165/39, Mesto: Hraň, PSČ: 07603 Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie SR…"
-   ],
-   "url": "https://www.hran.sk/zmluvy?p=1&count=10&hladanyVyraz=&hladanyZdroj=&typeOfDate=&dateFrom=&dateTo=&sumWithVATF=&sumWithVATT=&typ=&detail=226261",
-   "zdroj": "https://www.hran.sk/zmluvy"
-  },
-  {
-   "firmy": [],
-   "kod": "528366",
-   "kraj": "Košický kraj",
-   "obec": "Hraň",
-   "okres": "Trebišov",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 555) Úprava podmienok poskytnutia a použitia regionálneho príspevku Odberateľ : Obec Hraň Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie SR…"
-   ],
-   "url": "https://www.hran.sk/zmluvy",
-   "zdroj": "https://www.hran.sk/zmluvy",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "528587",
-   "kraj": "Košický kraj",
-   "obec": "Michaľany",
-   "okres": "Trebišov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
    "temy": [
     "Detské ihrisko",
-    "Oplotenie"
+    "Dotácia / výzva"
    ],
-   "title": "Stiahnuť súbor Zapisnica 14.12.2026 Veľkosť a typ súboru 336 KB / PDF",
+   "title": "Zápisnica a uznesenia z II. zasadnutia OZ 16.12.2026",
    "typ": [
     "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
@@ -580,44 +614,316 @@
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…e OLD STARS, nakoľko nie je vidieť za nimi ich činnosť. Poslankyňa Širotníková uviedla, že členovia OLD STARS opravili svojpomocne siete na ihrisku a poslanec Kremenák uviedol, že členovia OLD STARS začali maľovať spodné ihrisko. Poslankyňa Širotníková uviedla, že je potrebné myslieť na členov Roňavy a bol…",
-    "…iedla, že členovia OLD STARS opravili svojpomocne siete na ihrisku a poslanec Kremenák uviedol, že členovia OLD STARS začali maľovať spodné ihrisko. Poslankyňa Širotníková uviedla, že je potrebné myslieť na členov Roňavy a bolo by dobré im dať ušiť nové krojové sukne a blúzky. Starosta upozornil, že aktuál…",
-    "…áliť rozpočtové opatrenie, aby sa vyplatilo odstupné odchádzajúcemu starostovi, a tiež aby sa vyplatila faktúra p. Kaliničovi za realizáciu oplotenia detského ihriska pri GVP. Tiež vysvetlila, že je to potrebné zrealizovať, aby sa vykonal presun medzi položkami, kde nebolo čerpanie a kde sa prečerpali finanč…"
+    "…informácie o : - Schválení projektu MOaPS a podpísaní zmluvy na 18 mesiacov - O zapojení sa do výzvy a podaní žiadosti o NFP na vybudovanie detského ihriska pri KC - O plánovaných kultúrnych akciách na rok 2027 Uznesenie č. 22/12/2026 Obecné zastupiteľstvo Obce Slavošovce v súlade § 11 ods. 4 zákona č. 369/1990 Zb.…",
+    "…obce od posledného OZ. Podala informácie o : - Schválení projektu MOaPS a podpísaní zmluvy na 18 mesiacov - O zapojení sa do výzvy a podaní žiadosti o NFP na vybudovanie detského ihriska pri KC - O plánovaných kultúrnych akciách na rok 2027 Uznesenie č. 22/12/2026 Obecné zastupiteľstvo Obce Slavošovce v súlade § …"
    ],
-   "url": "https://michalany.eu/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-14.12.2026-iv81u0.pdf",
-   "zdroj": "https://michalany.eu/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/"
+   "url": "https://www.slavosovce.sk/modules/file_storage/download.php?file=775d5680%7C857",
+   "zdroj": "https://www.slavosovce.sk/sk/samosprava/zapisnice-a-uznesenia/"
   },
   {
    "firmy": [],
-   "kod": "528625",
+   "kod": "523305",
    "kraj": "Košický kraj",
-   "obec": "Nový Ruskov",
-   "okres": "Trebišov",
+   "obec": "Vyšná Rybnica",
+   "okres": "Sobrance",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
-   "sumy_eur": [
-    543894.0,
-    27086.52,
-    2500.0
-   ],
+   "sumy_eur": [],
    "temy": [
-    "Edukačné tabule",
-    "Dotácia / výzva"
+    "Park / oddych"
    ],
-   "title": "Stiahnuť súbor Zápisnica z 2. zasadnutia Obecného zastupiteľstva zo dňa 22.12.2026 Veľkosť a typ súboru 501 KB / PDF",
+   "title": "P O Z V Á N K A 30.12.2026",
    "typ": [
     "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [],
+   "url": "https://www.vysnarybnica.sk/wp-content/uploads/2026/12/P-O-Z-V-A-N-K-A-30.12.2026-1.pdf",
+   "zdroj": "https://www.vysnarybnica.sk/?page_id=14033"
+  },
+  {
+   "firmy": [],
+   "kod": "526398",
+   "kraj": "Košický kraj",
+   "obec": "Betlanovce",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [
+    "https://www.betlanovce.sk/e_download.php?file=/data/uredni_deska/obsah708_1.pdf&original=Uznesenia%20zo%20zasadnutia%20OZ%2029.12.2026.pdf"
+   ],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Inkluzívne / bezbariérové",
+    "Dotácia / výzva"
+   ],
+   "title": "Uznesenia zo zasadnutia OZ 29.12.2026",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
     "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…iehlbinu), kamenný vsakovaní žľab, výsadbu hydrofilných a suchomilných trvaliek, Osadenie edukačnej lávky, hmyzieho hotela, vtáčích búdok a informačných tabúľ. Priestor poslúži ako exteriérová prírodná učebňa pre deti z MŠ, rodičov a verejnosť, čím podporí environmentálnu výchovu a zadržiavanie vody v krajine. 2. Koš…",
-    "…o zastupiteľstva v Novom Ruskove dňa 22.12.2026 1. Otvorenie 2. Určenie overovateľov zápisnice 3. Schválenie programu schôdze 4. Schválenie spolufinancovania 5% na projekt Malý Ruskov - kanalizácia 5. Vojenské lesy a majetky SR: Majetkoprávne usporiadanie – prehodnotenie a schválenie uznesenia odkúpenia nehnuteľnost…",
-    "… x - x x Termín. proti Podpis Zdržal sa starostu Obecné zastupiteľstvo v Novom Ruskove schvaľuje predložený program schôdze. 4 . Schválenie spolufinancovania 5% na projekt Malý Ruskov - kanalizácia – starosta obce Rastislav Ferkanin informoval poslancov obecného zastupiteľstva o potrebe schválenia uznesenia o zabezp…"
+    "…26 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.2024 10. Správa č. 07/2026 o výsledku kontroly vybraných výdavkov realizovaných v roku 20…",
+    "…áciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) zákona č. 544/2010 Z. z. v znení neskorších predpisov – detské inkluzívne ihriská pre rok 2027 (výzva „Ihrisko pre každé dieťa“), b) zabezpečenie povinného spolufinancovania projektu najmenej 10 % z celkových predpokladaných výdavkov. Názov …",
+    "…ie č. 21/2026 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.2024 10. Správa č. 07/2026 o výsledku kontroly vybraných výdavkov realizovaných v roku 20…",
+    "…dosti o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) zákona č. 544/2010 Z. z. v znení neskorších predpisov – detské inkluzívne ihriská pre rok 2027 (výzva „Ihrisko pre každé dieťa“), b) zabezpečenie povinného spolufinancovania projektu najmenej 10 % z celkových predpokladaných výdavkov. Názov …",
+    "…ce 4. Kontrola plnenia uznesení 5. Rozpočtové opatrenie č. 20/2026 6. Rozpočtové opatrenie č. 21/2026 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.…"
    ],
-   "url": "https://novyruskov.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-z-2.-zasadnutia-obecneho-zastupitelstva-zo-dna-22.12.2026-8x1x5l.pdf",
-   "zdroj": "https://novyruskov.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/"
+   "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/uznesenia-zo-zasadnutia-oz-29122026-11977.html?kshow=8",
+   "zdroj": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/"
+  },
+  {
+   "firmy": [],
+   "kod": "526398",
+   "kraj": "Košický kraj",
+   "obec": "Betlanovce",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Inkluzívne / bezbariérové",
+    "Dotácia / výzva"
+   ],
+   "title": "Uznesenia zo zasadnutia OZ 29.12.2026",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…26 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.2024 10. Správa č. 07/2026 o výsledku kontroly vybraných výdavkov realizovaných v roku 20…",
+    "…áciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) zákona č. 544/2010 Z. z. v znení neskorších predpisov – detské inkluzívne ihriská pre rok 2027 (výzva „Ihrisko pre každé dieťa“), b) zabezpečenie povinného spolufinancovania projektu najmenej 10 % z celkových predpokladaných výdavkov. Názov …",
+    "…ie č. 21/2026 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.2024 10. Správa č. 07/2026 o výsledku kontroly vybraných výdavkov realizovaných v roku 20…",
+    "…dosti o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) zákona č. 544/2010 Z. z. v znení neskorších predpisov – detské inkluzívne ihriská pre rok 2027 (výzva „Ihrisko pre každé dieťa“), b) zabezpečenie povinného spolufinancovania projektu najmenej 10 % z celkových predpokladaných výdavkov. Názov …",
+    "…ce 4. Kontrola plnenia uznesení 5. Rozpočtové opatrenie č. 20/2026 6. Rozpočtové opatrenie č. 21/2026 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.…"
+   ],
+   "url": "https://www.betlanovce.sk/modules/file_storage/download.php?file=988ea439%7C601&inline=1",
+   "zdroj": "https://www.betlanovce.sk/samosprava/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "526398",
+   "kraj": "Košický kraj",
+   "obec": "Betlanovce",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [
+    "https://www.betlanovce.sk/e_download.php?file=/data/uredni_deska/obsah708_1.pdf&original=Uznesenia%20zo%20zasadnutia%20OZ%2029.12.2026.pdf"
+   ],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Inkluzívne / bezbariérové",
+    "Dotácia / výzva"
+   ],
+   "title": "30. 12. 2026 Uznesenia zo zasadnutia OZ 29.12.2026 Úradná tabuľa",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…26 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.2024 10. Správa č. 07/2026 o výsledku kontroly vybraných výdavkov realizovaných v roku 20…",
+    "…áciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) zákona č. 544/2010 Z. z. v znení neskorších predpisov – detské inkluzívne ihriská pre rok 2027 (výzva „Ihrisko pre každé dieťa“), b) zabezpečenie povinného spolufinancovania projektu najmenej 10 % z celkových predpokladaných výdavkov. Názov …",
+    "…ie č. 21/2026 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.2024 10. Správa č. 07/2026 o výsledku kontroly vybraných výdavkov realizovaných v roku 20…",
+    "…dosti o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) zákona č. 544/2010 Z. z. v znení neskorších predpisov – detské inkluzívne ihriská pre rok 2027 (výzva „Ihrisko pre každé dieťa“), b) zabezpečenie povinného spolufinancovania projektu najmenej 10 % z celkových predpokladaných výdavkov. Názov …",
+    "…ce 4. Kontrola plnenia uznesení 5. Rozpočtové opatrenie č. 20/2026 6. Rozpočtové opatrenie č. 21/2026 7. Rozpočtové opatrenie č. 22/2026 8. Žiadosť o dotáciu na podporu plnenia funkcií rodiny podľa § 9b ods. 1 písm. e) – detské inkluzívne ihriská pre rok 2027 9. Návrh na zrušenie Uznesenia č. 206/9/2024 zo dňa 23.9.…"
+   ],
+   "url": "https://www.betlanovce.sk/zverejnovanie/uradna-tabula-1/uznesenia-zo-zasadnutia-oz-29122026-11977.html",
+   "zdroj": "https://www.betlanovce.sk/"
+  },
+  {
+   "firmy": [],
+   "kod": "543195",
+   "kraj": "Košický kraj",
+   "obec": "Jamník",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [
+    295950.0,
+    100000.0,
+    28127.53,
+    27000.0,
+    15000.0
+   ],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Stiahnuť súbor Zápisnica z 1. zasadnutia OZ Veľkosť a typ súboru 6 MB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Verejné obstarávanie",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…te. Ako jednu z možností spomenul využitie Nordic Tipi stanov v areáli školského dvora. Starosta obce ďalej informoval poslancov o podaných žiadostiach o poskytnutie finančných prostriedkov z Fondu na podporu umenia, ktoré sa týkajú organizácie kultúrneho podujatia Jamnícke leta 2027, realizácie projektu Výstavba pódia, mod…",
+    "…ícke leta 2027, realizácie projektu Výstavba pódia, modernizácia sály a schodiska a ozvučenie sály v budove OT]. Ďalej informoval o podanej žiadosti o poskytnutie dotácie z Úradu vlády Slovenskej republiky vo výške 100 000 eur na projekt Výstavba pódia v areáli OT]. 13 by Anonymizer.sk Starosta obce informoval poslancov …"
+   ],
+   "url": "https://obecjamnik.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-z-1.-zasadnutia-oz-oea562.pdf",
+   "zdroj": "https://obecjamnik.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/"
+  },
+  {
+   "firmy": [
+    "Buglo"
+   ],
+   "kod": "543195",
+   "kraj": "Košický kraj",
+   "obec": "Jamník",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [],
+   "title": "Stiahnuť súbor Verejná vyhláška – vyhlásenie karantény Krasoň jaseňový Veľkosť a typ súboru 4 MB / PDF",
+   "typ": [
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [],
+   "url": "https://obecjamnik.sk/wp-content/uploads/dokumenty/verejne-vyhlasky-a-oznamy/verejna-vyhlaska-vyhlasenie-karanteny-krason-jasenovy-j72wf9.pdf",
+   "zdroj": "https://obecjamnik.sk/dokumenty/obecne-zastupitelstvo/verejne-vyhlasky-a-oznamy/"
+  },
+  {
+   "firmy": [],
+   "kod": "543209",
+   "kraj": "Košický kraj",
+   "obec": "Kaľava",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    278167.0,
+    264167.0,
+    14000.0,
+    9000.0,
+    5000.0
+   ],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Stiahnuť súbor 3 zápisnica 16.12.2026 Veľkosť a typ súboru 271 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "… Smernica o Poplatkoch za služby poskytované obcou. 10. Ročná zmluva Ekover na r. 2027. 11. Ekover – Dodatok č.9 k zmluve 2/2014 - ZSS. 12. Žiadosť o dotáciu z rozpočtu obce pre Slovenský zväz telesne postihnutých Kaľava. 13. Žiadosť o preplatenie nevyčerpanej dovolenky za r.2026. 14. Zriadenie komisii podľa § 18 čl…"
+   ],
+   "url": "https://kalava.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/3-zapisnica-16.12.2026-9ub85f.pdf",
+   "zdroj": "https://kalava.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "543209",
+   "kraj": "Košický kraj",
+   "obec": "Kaľava",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    278167.0,
+    264167.0,
+    14000.0,
+    9000.0,
+    5000.0
+   ],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Stiahnuť súbor 4 uznesenia 16.12.2026 Veľkosť a typ súboru 286 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "… Smernica o Poplatkoch za služby poskytované obcou. 10. Ročná zmluva Ekover na r. 2027. 11. Ekover – Dodatok č.9 k zmluve 2/2014 - ZSS. 12. Žiadosť o dotáciu z rozpočtu obce pre Slovenský zväz telesne postihnutých Kaľava. 13. Žiadosť o preplatenie nevyčerpanej dovolenky za r.2026. 14. Zriadenie komisii podľa § 18 čl…"
+   ],
+   "url": "https://kalava.sk/wp-content/uploads/dokumenty/uznesenia-oz/4-uznesenia-16.12.2026-9vehl1.pdf",
+   "zdroj": "https://kalava.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
+  },
+  {
+   "firmy": [],
+   "kod": "543519",
+   "kraj": "Košický kraj",
+   "obec": "Rudňany",
+   "okres": "Spišská Nová Ves",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [
+    3396319.0,
+    152671.0,
+    42500.0,
+    35000.0,
+    7500.0
+   ],
+   "temy": [
+    "Zastávka",
+    "Dotácia / výzva"
+   ],
+   "title": "Zápisnica a uznesenia z 02.OcZ dňa 14.12.2026",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…é kroky k zamedzeniu vysokej zveri pomedzi bytové domy, nakoľko ich niekto kŕmi v blízkosti obývaných častí. p. Dunka požiadal o doriešenie autobusovej zastávky v časti obce Zabijanec. p. starosta odpovedal, že zastávka bude obnovená až keď sa začne realizovať výstavba sídliska IBV – PIARG. 12 Bod programu: 18. Záver P…",
+    "…kto kŕmi v blízkosti obývaných častí. p. Dunka požiadal o doriešenie autobusovej zastávky v časti obce Zabijanec. p. starosta odpovedal, že zastávka bude obnovená až keď sa začne realizovať výstavba sídliska IBV – PIARG. 12 Bod programu: 18. Záver Pán starosta všetkým prítomným poďakoval za účasť a 02. zasa…",
+    "…toré bude slúžiť na rozvoz obedov v obci. Ing. Gazdurová prečítala návrh uznesenia: Uznesenie OcZ č. 56/2/2026 OcZ A. schvaľuje predloženie žiadosti o poskytnutie dotácie z rozpočtovej kapitoly Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky na podporu rozvoja sociálnych služieb podľa § 3 zákona č. 544/…",
+    "…27 na účel: „Obstaranie účelového vozidla na prepravu stravy pre prijímateľov sociálnych služieb v obci Rudňany“; B. schvaľuje zabezpečenie spolufinancovania projektu z vlastných zdrojov rozpočtu obce Rudňany vo výške minimálne 10 % z celkových oprávnených výdavkov projektu, t. j. v predpokladanej sume 4 000 EUR, ak…"
+   ],
+   "url": "https://www.rudnany.sk/modules/file_storage/download.php?file=e5b3ef35%7C3625&inline=1",
+   "zdroj": "https://www.rudnany.sk/samosprava/zapisnice-a-uznesenia-2/"
+  },
+  {
+   "firmy": [],
+   "kod": "528234",
+   "kraj": "Košický kraj",
+   "obec": "Cejkov",
+   "okres": "Trebišov",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Stiahnuť súbor Zápisnica 6. riadne zastupiteľstvo Veľkosť a typ súboru 160 KB / PDF",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…navrhnutý deň štvrtok. Poslanci OZ návrh jednohlasne schválili. V tomto bode pán starosta vyzval na schválenie použitia rezervného fondu na detské ihrisko. Poslanci návrh jednohlasne schválili. Ďalej pán starosta vyzval pani ekonómku o vysvetlení rozpočtového opatrenia č. 2 – úprava rozpočtu na rok 2026. Poslanci…"
+   ],
+   "url": "https://cejkov.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-6.-riadne-zastupitelstvo-mzc1t2.pdf",
+   "zdroj": "https://cejkov.sk/dokumenty/obecne-zastupitelstvo/zapisnice-zasadnuti-oz/"
   },
   {
    "firmy": [],
@@ -656,100 +962,10 @@
   },
   {
    "firmy": [],
-   "kod": "519421",
-   "kraj": "Prešovský kraj",
-   "obec": "Kružlov",
-   "okres": "Bardejov",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…e po svojich psíkoch! Mať psíka je radosť, ale aj zodpovednosť. Nikto z nás nechce nachádzať psie exkrementy na chodníkoch, trávnikoch či detských ihriskách. Zobrať vrecko a upratať po svojom… Oznam z 17. novembra 2026 Oznam z 16. novembra 2026 Zber: komunálny plasty a kovy sklo papier oleje nebezpečný Plasty, kovy a…"
-   ],
-   "url": "https://www.kruzlov.sk/",
-   "zdroj": "https://www.kruzlov.sk/",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [],
-   "kod": "519464",
-   "kraj": "Prešovský kraj",
-   "obec": "Kurov",
-   "okres": "Bardejov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    223270.0,
-    20000.0,
-    16167.61,
-    6720.0,
-    3520.0
-   ],
-   "temy": [
-    "Oplotenie"
-   ],
-   "title": "Stiahnuť súbor Uznesenie 10 2026 Veľkosť a typ súboru 932 KB / PDF",
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…o obecnom zriadení v z. n. p., s c h v á l i l o Uznesenie č. 61/2026 V ktorom: poveruje starostu obce vykonať prieskum trhu na realizátora oplotenia základnej školy a materskej školy a zabezpečiť proces verejného obstarávania na rekonštrukciu existujúcich miestnych ciest v súlade s platnými právnymi predpis…"
-   ],
-   "url": "https://kurov.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenie-10-2026-r08j2r.pdf",
-   "zdroj": "https://kurov.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
-  },
-  {
-   "firmy": [],
-   "kod": "519481",
-   "kraj": "Prešovský kraj",
-   "obec": "Lenartov",
-   "okres": "Bardejov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    2201331.0,
-    1949346.0,
-    901500.0,
-    900000.0,
-    590000.0
-   ],
-   "temy": [
-    "Zastávka"
-   ],
-   "title": "Stiahnuť súbor Uznesenia – 2 (14.12.2026) 9-21 Veľkosť a typ súboru 234 KB / PDF",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "… o obecnom zriadení v z. n. p. berie na vedomie - sťažnosť občanov na skládku dreva p. Ladislava Bilého, Lenartov 103; - vybudovať ohrady s prístreškom na smetné koše na rómskej osady, aby tam rómovia triedili odpad; - kontaktovať LESY SR ohľadom náletových drevín – vyčistiť dreviny okolo ciest; - zvýšiť osvet…",
-    "…ny okolo ciest; - zvýšiť osvetovú činnosť o separácií odpadu v spolupráci s komunitným centrom; - získanie informácií od SAD Prešov ohľadom zastávky pri rómskej osade smer BJ-SL; - informácie ohľadom pozemkov na rómskej osade; - informácie ohľadom projektu DOM.ov – 15.12. je porada a podajú nám nové informá…"
-   ],
-   "url": "https://lenartov.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-2-14.12.2026-9-21-rnvah7.pdf",
-   "zdroj": "https://lenartov.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
-  },
-  {
-   "firmy": [],
-   "kod": "519553",
-   "kraj": "Prešovský kraj",
-   "obec": "Lukov",
-   "okres": "Bardejov",
-   "prilohy": [],
+   "kod": "543861",
+   "kraj": "Košický kraj",
+   "obec": "Veľké Ozorovce",
+   "okres": "Trebišov",
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
@@ -757,38 +973,406 @@
     "Park / oddych",
     "Dotácia / výzva"
    ],
-   "title": "Stiahnuť súbor Lukov plagát Veľkosť a typ súboru 251 KB / PDF",
-   "typ": [],
-   "ukazky": [
-    "…. 01/OUBJ/2025 Obec Lukov Projekt: Úprava vonkajšieho priestranstva pri OcÚ LUKOV Výška RP: 15 000,- EUR Účel poskytnutia RP: Rekonštrukcia verejného priestranstva pri OcÚ. Vytvorenie spevnenej (vodopriepustnej) plochy pre parkovanie a priestranstva pre kultúrne a spoločenské akcie. „Realizované s finančnou podporou Minis…",
-    "…Plán rozvoja najmenej rozvinutého okresu Bardejov - Výzva na predkladanie žiadosti o poskytnutie regionálneho príspevku č. 01/OUBJ/2025 Obec Lukov Projekt: Úprava vonkajšieho priestranstva pri OcÚ LUKOV Výška RP: 15 000,- EUR Účel poskytnutia RP: Rekonštru…",
-    "…Plán rozvoja najmenej rozvinutého okresu Bardejov - Výzva na predkladanie žiadosti o poskytnutie regionálneho príspevku č. 01/OUBJ/2025 Obec Lukov Projekt: Úprava vonkajšieho priestranstva pri OcÚ LUKOV Výška RP: 15 000,- EUR Účel poskytnutia RP: Rekonštrukcia verejného priestra…"
+   "title": "Nový text na stránke",
+   "typ": [
+    "Verejné obstarávanie"
    ],
-   "url": "https://obeclukov.sk/wp-content/uploads/dokumenty/projekty/lukov-plagat-5gzegl.pdf",
-   "zdroj": "https://obeclukov.sk/dokumenty/rozne/projekty/"
+   "ukazky": [
+    "…innosťou od 01.05. 2012 , odberné miesto 4100057468, Dodatok č. 1 Dodatok č.1/2012 k Zmluve č. 1956/2011 \"Druhý realizačný projekt Programu revitalizácie krajiny a integrovaného manažmentu npovodí SR pre rok 2011\", Dodatok č. 1 /2012 Vyvesené: 13. 4. 2012 Dátum zvesenia: 31. 12. 2012 Dodatok č. 1/DZ2214012057501…",
+    "…h prvkov , opatrení a systémov v krajine pre zabezpečenie zníženia rizík povodní v k.ú. obce Veľké Ozorovce .2. realizačný projekt Programu revitalizácie krajiny a integrovaného manažmentu povodí SR pre rok 2011 . Vyvesené: 17. 2. 2012 Dátum zvesenia: 31. 12. 2012 Realizácia stavebných prác na predmete zákazky \"…",
+    "…94 m2 vo vlastníctve obce ., 02/2013 Vyvesené: 8. 4. 2013 Dátum zvesenia: 31. 12. 2013 Dodatok č. 2/DZ221401205750102 k zmluve o poskytnutí nenávratného finančného príspevku číslo Z2214012057501, 2/DZ221401205750102 Skupinové úrazové poistenie - pracovníkov na obecných službách od01.04. 2013 do 30.06.2013 ., 24003155909 Vyvesené: 2…",
+    "…R pre rok 2011\", Dodatok č. 1 /2012 Vyvesené: 13. 4. 2012 Dátum zvesenia: 31. 12. 2012 Dodatok č. 1/DZ221401205750101 k zmluve o poskytnutí nenávratného finančného príspevku č. Z2214012057501, 1/DZ221401205750101 Vyvesené: 11. 4. 2012 Dátum zvesenia: 31. 12. 2012 Vybudovanie vodozádržných prvkov , opatrení a systémov v krajine pre …"
+   ],
+   "url": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/",
+   "zdroj": "https://www.velkeozorovce.sk/zverejnovanie/faktury-zmluvy-objednavky/zmluvy-faktury-objednavky-do-4-2022/zmluvy/",
+   "zmena_stranky": true
   },
   {
    "firmy": [],
-   "kod": "519553",
+   "kod": "519936",
    "kraj": "Prešovský kraj",
-   "obec": "Lukov",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "prilohy": [
+    "https://www.raslavice.sk/data/news_files/raslavice/147146/raslavice-zastavky_oznamenie-2026-017381.pdf"
+   ],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Úradná tabuľa 28.12.2026 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á š k a",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 28.12.2026 • Autor: Eva Markušová • Počet videní: 27 Súbor: Raslavice zastavky_oznamenie-2026-017381 Raslavice zastavky_oznamenie-2026-017381 [príloha] ODBOR CESTNEJ DOPRAVY A POZEMNÝCH KOMUNIKÁCIÍ Dlhý rad 16, 085 01 Bardejov _____________________…",
+    "…Dátum: 28.12.2026 • Autor: Eva Markušová • Počet videní: 27 Súbor: Raslavice zastavky_oznamenie-2026-017381 Raslavice zastavky_oznamenie-2026-017381 [príloha] ODBOR CESTNEJ DOPRAVY A POZEMNÝCH KOMUNIKÁCIÍ Dlhý rad 16, 085 01 Bardejov ______________________________________________________________…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/147146/modernizacia-autobusovych-zastavok-v-obci-raslavice-oznamenie-o-zacati-konania-o-stavebnom-zamere-a-o-upusteni-od-ustneho-pojednavania-spojeneho-s-miestnou-obhliadkou-v-e-r-e-j-n-a-v-y-h-l-a-s-k-a",
+   "zdroj": "https://www.raslavice.sk/"
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
    "okres": "Bardejov",
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Mobiliár"
+    "Zastávka"
    ],
    "title": "Nový text na stránke",
    "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Návrh VZN / zámer"
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
    ],
    "ukazky": [
-    "…y. Vážený občan, dnes 8. 12. sa zváža plasty a kovy. Plavecký výcvik 23.11 - 27.11.2026 Žiaci 1. až 4. ročníka vymenili školské lavice za bazén, kde pod vedením skúsených trénerovrobili svoje prvé plavecké pokroky, alebo si zdokonaľovali už nadobudnuté zručnosti. Hrav… Pozdrav patrí k základným prejavom s…"
+    "…Dátum: 22.12.2026 • Autor: Mgr. Slavomír Mlynár • Počet videní: 288 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
    ],
-   "url": "https://obeclukov.sk/dokumenty/rozne/zamery-predaja-majetku/",
-   "zdroj": "https://obeclukov.sk/dokumenty/rozne/zamery-predaja-majetku/",
+   "url": "https://www.raslavice.sk/novinka/146950/uznesenia-z-2-zasadnutia-obecneho-zastupitelstva-v-raslaviciach-konaneho-15122026",
+   "zdroj": "https://www.raslavice.sk/novinka/146950/uznesenia-z-2-zasadnutia-obecneho-zastupitelstva-v-raslaviciach-konaneho-15122026",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 30.11.2026 • Autor: starosta obce • Počet videní: 464 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/145332/navrh-rozpoctu-obce-raslavice-na-rok-2027-2028-2029",
+   "zdroj": "https://www.raslavice.sk/novinka/145332/navrh-rozpoctu-obce-raslavice-na-rok-2027-2028-2029",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…",
+    "…onania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á š k a MODERNIZÁCIA AUTOBUSOVÝCH ZASTÁVOK V OBCI RASLAVICE- Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnouobhliadkou - v e r e j n á v y h l á š…"
+   ],
+   "url": "https://www.raslavice.sk/novinky/25306/uradna-tabula",
+   "zdroj": "https://www.raslavice.sk/novinky/25306/uradna-tabula",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 17.11.2026 • Autor: Jakub Tkáč • Počet videní: 595 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/144376/pozvanka-na-ustanovujuce-zasadnutie-obecneho-zastupitelstva",
+   "zdroj": "https://www.raslavice.sk/novinka/144376/pozvanka-na-ustanovujuce-zasadnutie-obecneho-zastupitelstva",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 18.12.2026 • Autor: Eva Markušová • Počet videní: 202 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/146695/verejna-vyhlaska-podklad-pre-vydanie-rozhodnutia-doplneny-po-ustnom-pojednavani-oboznamenie",
+   "zdroj": "https://www.raslavice.sk/novinka/146695/verejna-vyhlaska-podklad-pre-vydanie-rozhodnutia-doplneny-po-ustnom-pojednavani-oboznamenie",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinky/15732/uznesenia-a-zapisnice-oz",
+   "zdroj": "https://www.raslavice.sk/novinky/15732/uznesenia-a-zapisnice-oz",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 11.12.2026 • Autor: Mgr. Slavomír Mlynár • Počet videní: 394 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/146172/pozvanka-a-program-obecneho-zastupitelstva-15122026",
+   "zdroj": "https://www.raslavice.sk/novinka/146172/pozvanka-a-program-obecneho-zastupitelstva-15122026",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 18.12.2026 • Autor: Eva Markušová • Počet videní: 212 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/146692/verejna-vyhlaska-rozhodnutie-o-vyhlaseni-karanteny-z-dovodu-vyskytu-krasona-jasenoveho-agrilus-planipennis",
+   "zdroj": "https://www.raslavice.sk/novinka/146692/verejna-vyhlaska-rozhodnutie-o-vyhlaseni-karanteny-z-dovodu-vyskytu-krasona-jasenoveho-agrilus-planipennis",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 16.12.2026 • Autor: Mgr. Slavomír Mlynár • Počet videní: 253 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/146486/vzn-c-042026-o-poskytovani-zabezpecovani-a-uhradach-za-socialne-sluzby-domacu-opatrovatelsku-sluzbu-a-denny-stacionar-v-posobnosti-obce-raslavice-konanie-a-rozhodovanie-vo-veci-poskytovania-so",
+   "zdroj": "https://www.raslavice.sk/novinka/146486/vzn-c-042026-o-poskytovani-zabezpecovani-a-uhradach-za-socialne-sluzby-domacu-opatrovatelsku-sluzbu-a-denny-stacionar-v-posobnosti-obce-raslavice-konanie-a-rozhodovanie-vo-veci-poskytovania-so",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 16.12.2026 • Autor: Mgr. Slavomír Mlynár • Počet videní: 288 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/146415/vzn-c-052026-ktorym-sa-meni-a-doplna-vzn-c-042025-o-poskytovani-mimoriadnej-davky-na-pomoc-obcanovi-a-prispevku-pri-narodeni-dietata",
+   "zdroj": "https://www.raslavice.sk/novinka/146415/vzn-c-052026-ktorym-sa-meni-a-doplna-vzn-c-042025-o-poskytovani-mimoriadnej-davky-na-pomoc-obcanovi-a-prispevku-pri-narodeni-dietata",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 16.12.2026 • Autor: Mgr. Slavomír Mlynár • Počet videní: 255 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/146405/vzn-c-32026-ktorym-sa-meni-a-doplna-vseobecne-zavazne-nariadenie-obce-raslavice-c-082025-o-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady",
+   "zdroj": "https://www.raslavice.sk/novinka/146405/vzn-c-32026-ktorym-sa-meni-a-doplna-vseobecne-zavazne-nariadenie-obce-raslavice-c-082025-o-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 30.11.2026 • Autor: Eva Markušová • Počet videní: 343 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/145527/navrh-planu-kontrolnej-cinnosti-hlavnej-kontrolorky-obce-raslavice-na-1-polrok-2027",
+   "zdroj": "https://www.raslavice.sk/novinka/145527/navrh-planu-kontrolnej-cinnosti-hlavnej-kontrolorky-obce-raslavice-na-1-polrok-2027",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 30.11.2026 • Autor: starosta obce • Počet videní: 660 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/145312/navrhy-vzn-c-032026-042026-052026",
+   "zdroj": "https://www.raslavice.sk/novinka/145312/navrhy-vzn-c-032026-042026-052026",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Dátum: 30.11.2026 • Autor: Jakub Tkáč • Počet videní: 357 Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/novinka/145309/drazobna-vyhlaska-zn-121ex-84621",
+   "zdroj": "https://www.raslavice.sk/novinka/145309/drazobna-vyhlaska-zn-121ex-84621",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "519936",
+   "kraj": "Prešovský kraj",
+   "obec": "Raslavice",
+   "okres": "Bardejov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Zastávka"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…Modernizácia autobusových zastávok v obci Raslavice - Oznámenie o začatí konania o stavebnom zámere a o upustení od ústneho pojednávania spojeného s miestnou obhliadkou - v e r e j n á v y h l á…"
+   ],
+   "url": "https://www.raslavice.sk/",
+   "zdroj": "https://www.raslavice.sk/",
    "zmena_stranky": true
   },
   {
@@ -851,29 +1435,42 @@
   },
   {
    "firmy": [],
-   "kod": "528897",
+   "kod": "520624",
    "kraj": "Prešovský kraj",
-   "obec": "Nižná Sitnica",
+   "obec": "Papín",
+   "okres": "Humenné",
+   "prilohy": [],
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko"
+   ],
+   "title": "Vybudovanie detského ihriska",
+   "typ": [],
+   "ukazky": [],
+   "url": "https://www.obecpapin.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226356",
+   "zdroj": "https://www.obecpapin.sk/zmluvy"
+  },
+  {
+   "firmy": [],
+   "kod": "520624",
+   "kraj": "Prešovský kraj",
+   "obec": "Papín",
    "okres": "Humenné",
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Detské ihrisko",
-    "Oplotenie",
-    "Park / oddych",
-    "Dotácia / výzva"
+    "Detské ihrisko"
    ],
    "title": "Nový text na stránke",
    "typ": [],
    "ukazky": [
-    "…: Obec Nižná Sitnica Dodávateľ : KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group Poskytnutie dotácie - Revitalizácia plochy pri futbalovom ihrisku Odberateľ : Obec Nižná Sitnica Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky Rozpis služieb a jednotkových ci…",
-    "…, a.s. Údržba verejných priestranstiev a budov obce Odberateľ : Obec Nižná Sitnica Dodávateľ : Vladimír Magej Realizácia stavebných práce \" Oplotenie pozemku, dodávka a montáž plechového skladu v obci Nižná Sitnica Odberateľ : Obec Nižná Sitnica Dodávateľ : MOPOSTAV, s.r.o. Zabezpečenie praktického vyučovani…",
-    "…ná Sitnica- stavebná časť Odberateľ : Obec Nižná Sitnica Dodávateľ : KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group Poskytnutie dotácie - Revitalizácia plochy pri futbalovom ihrisku Odberateľ : Obec Nižná Sitnica Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky Ro…",
-    "… služieb a jednotkových cien- príloha č.1 Odberateľ : Obec Nižná Sitnica Dodávateľ : KOSIT EAST s.r.o. Poskytnutie úveru-predfinancovanie a spolufinancovanie projektu s názvom: \"Na bicykli alebo na koni po poľsko-slovenskom pohraničí\" Odberateľ : Obec Nižná Sitnica Dodávateľ : Prima banka Slovensko, a.s. Údržba vere…"
+    "…Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 84) Vybudovanie detského ihriska Odb.: Obec Papín Dod.: Ministerstvo financií SR…"
    ],
-   "url": "https://www.niznasitnica.sk/zverejnovanie/zmluvy",
-   "zdroj": "https://www.niznasitnica.sk/zverejnovanie/zmluvy",
+   "url": "https://www.obecpapin.sk/zmluvy",
+   "zdroj": "https://www.obecpapin.sk/zmluvy",
    "zmena_stranky": true
   },
   {
@@ -913,115 +1510,50 @@
   },
   {
    "firmy": [],
-   "kod": "543675",
+   "kod": "523810",
    "kraj": "Prešovský kraj",
-   "obec": "Torysky",
-   "okres": "Levoča",
-   "prilohy": [],
+   "obec": "Slovenská Ves",
+   "okres": "Kežmarok",
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [
-    28089.71,
-    2192.0,
-    1500.0,
-    1233.0
+    840146.57
    ],
    "temy": [
     "Turistická infraštruktúra"
    ],
-   "title": "Zápisnica a uznesenia z 2. zasadnutia OZ v Toryskách | 0.28 Mb",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…vrh VZN č. 3/2026 o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady; 6. Návrh rozpočtu obce na rok 2027, vyhliadkovo na roky 2028, 2029; 7. Plán kontrolnej činnosti hlavného kontrolóra obce na obdobie I. polrok 2027; 8. Rôzne; 9. Záver. 1. Otvorenie Starostka obce Mária Kacej…"
-   ],
-   "url": "https://www.torysky.sk/files/2026-12-28-121829-Z__pisnica___._2__2026_z_11.12.2026.pdf",
-   "zdroj": "https://www.torysky.sk/zapisnice-a-uznesenia-oz"
-  },
-  {
-   "firmy": [],
-   "kod": "543691",
-   "kraj": "Prešovský kraj",
-   "obec": "Uloža",
-   "okres": "Levoča",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "Zmluva o poskytnutí regionálneho príspevku",
-   "typ": [],
-   "ukazky": [],
-   "url": "https://www.obeculoza.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226351",
-   "zdroj": "https://www.obeculoza.sk/zmluvy"
-  },
-  {
-   "firmy": [],
-   "kod": "543691",
-   "kraj": "Prešovský kraj",
-   "obec": "Uloža",
-   "okres": "Levoča",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
-   ],
    "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…Výsledky vyhľadávania (počet dokumentov vyhovujúcich zadaným kritériám: 120) Zmluva o poskytnutí regionálneho príspevku…"
+   "typ": [
+    "Rozpočet / zmena rozpočtu"
    ],
-   "url": "https://www.obeculoza.sk/zmluvy",
-   "zdroj": "https://www.obeculoza.sk/zmluvy",
+   "ukazky": [
+    "…Cyklochodník Spišská Belá - Podolínec - V. Ružbachy Trvanie projektu 9/2026 - 12/2027 Celkový rozpočet 840 146,57 Eur. Financovanie zo strany EÚ 840 146,57 Eur. Hlavným cie…",
+    "…t 840 146,57 Eur. Financovanie zo strany EÚ 840 146,57 Eur. Hlavným cieľom projektu je funkčne doplniť a prepojiť existujúce a pripravované cyklotrasy v regióne severeného Spiša. Dnes je streda , 30.12.2026 , 8:17:25 Posledná aktualizácia: 29. 12. 2026…"
+   ],
+   "url": "https://www.slovenskaves.info/obec-2/projekty-v-obci-1/",
+   "zdroj": "https://www.slovenskaves.info/obec-2/projekty-v-obci-1/",
    "zmena_stranky": true
   },
   {
    "firmy": [],
-   "kod": "520187",
+   "kod": "524930",
    "kraj": "Prešovský kraj",
-   "obec": "Habura",
-   "okres": "Medzilaborce",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Mobiliár"
-   ],
-   "title": "28.12.2026 Silvester v Habure 2026",
-   "typ": [
-    "Pozvánka na zastupiteľstvo"
-   ],
-   "ukazky": [
-    "…dy v obci 01.12.2026 MIKULÁŠ PRICHÁDZA DO HABURY! 16.11.2026 Ustanovujúce zasadnutie obecného zastupiteľstva 29.09.2026 Odhalenie VASIĽOVEJ LAVIČKY 28.09.2026 Divadelná Habura 04.09.2026 Zber elektrodpadu 06.08.2026 Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru…"
-   ],
-   "url": "https://www.habura.sk/zivot-v-obci/aktuality/zivot-v-obci/aktuality/silvester-v-habure-2026-a22-870",
-   "zdroj": "https://www.habura.sk/zivot-v-obci/aktuality/ustanovujuce-zasadnutie-obecneho-zastupitelstva-a22-866"
-  },
-  {
-   "firmy": [],
-   "kod": "520691",
-   "kraj": "Prešovský kraj",
-   "obec": "Radvaň Nad Laborcom",
-   "okres": "Medzilaborce",
+   "obec": "Okružná",
+   "okres": "Prešov",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [
-    21824.13,
-    12796.81
+    77000.0,
+    51000.0,
+    35000.0,
+    16000.0
    ],
    "temy": [
-    "Detské ihrisko"
+    "Detské ihrisko",
+    "Športovisko"
    ],
-   "title": "zápisnica december 2026 | 0.33 Mb",
+   "title": "Zápisnica OZ 6/2026 zo dňa 17.12.2026",
    "typ": [
     "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
@@ -1029,265 +1561,134 @@
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…abezpečiť, aby to bolo vykryté sponzorsky. Cestovné, poplatky rozhodcom, výstroj, štartovné a občerstvenie sa zvýšilo. Požaduje, aby údržba ihriska bola v réžií obce ako doteraz. (čiarovanie, pranie dresov, kosenie). Hlavný kontrolór odporúčal, aby sa schválil rozpočet tak ako bol zverejnený a predstavený …"
+    "…riešenia. 16. Diskusia V diskusii vystúpila obyvateľka obce, pani Katarína Engeľ, ktorá predniesla nasledovné podnety a pripomienky: • Stav detského ihriska nad multifunkčným ihriskom: Upozornila na absenciu dopadových plôch pod hernými prvkami, čo predstavuje bezpečnostné riziko a počas daždivého počasia spôsobuje…",
+    "…ystúpila obyvateľka obce, pani Katarína Engeľ, ktorá predniesla nasledovné podnety a pripomienky: • Stav detského ihriska nad multifunkčným ihriskom: Upozornila na absenciu dopadových plôch pod hernými prvkami, čo predstavuje bezpečnostné riziko a počas daždivého počasia spôsobuje tvorbu mlák a blata. Posla…",
+    "…a V diskusii vystúpila obyvateľka obce, pani Katarína Engeľ, ktorá predniesla nasledovné podnety a pripomienky: • Stav detského ihriska nad multifunkčným ihriskom: Upozornila na absenciu dopadových plôch pod hernými prvkami, čo predstavuje bezpečnostné riziko a počas daždivého počasia spôsobuje tvorbu mlák a bla…"
    ],
-   "url": "https://www.obecradvan.sk/files/dokumenty/presun-docs/zasadnutia-oz/2026-12-28-112550-zapisnicaOZdecember_2026.pdf",
-   "zdroj": "https://www.obecradvan.sk/zasadnutia-oz"
+   "url": "https://www.obecokruzna.sk/modules/file_storage/download.php?file=41de2dc9%7C1034&inline=1",
+   "zdroj": "https://www.obecokruzna.sk/zverejnovanie/uznesenia-oz/"
   },
   {
    "firmy": [],
-   "kod": "523496",
+   "kod": "524344",
    "kraj": "Prešovský kraj",
-   "obec": "Hozelec",
-   "okres": "Poprad",
+   "obec": "Drienica",
+   "okres": "Sabinov",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Dotácia / výzva"
+   ],
+   "title": "Oznámenie o vypracovaní strategického dokumentu",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…ni z Úradu podpredsedu vlády SR pre investície a informatizáciu na Ministerstvo investícií, regionálneho rozvoja a informatizácie SR (ďalej MIRRI SR) 1.7.2020 a je v súlade so zákonom NR SR č. 309/2014, ktorým sa mení a dopĺňa zákon č. 539/2008 o podpore regionálneho rozvoja. Strednodobý strategický doku…"
+   ],
+   "url": "http://www.drienica.sk/zz_obsluha_pdf/2024_2030 SEA oznamenie Drienica.pdf",
+   "zdroj": "https://www.drienica.sk/"
+  },
+  {
+   "firmy": [],
+   "kod": "524344",
+   "kraj": "Prešovský kraj",
+   "obec": "Drienica",
+   "okres": "Sabinov",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Športovisko",
+    "Turistická infraštruktúra",
+    "Dotácia / výzva"
+   ],
+   "title": "Program rozvoja obce Drienica na obdobie 2024–2030",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…. 39 3.1.4.1.1 Vzdelávanie ............................................................................................ 39 3.1.4.1.2 Šport, športové zariadenia a cestovný ruch ............................................ 39 3.1.4.1.3 Zdravotníctvo........................................................................…",
+    "…pre rozvoj vidieka ES Európske spoločenstvá EŠIF Európske štrukturálne a investičné fondy EÚ Európska únia EV EuroVelo, sieť medzinárodných cyklotrás EZ environmentálna záťaž FO fyzická osoba GNÚSES Generel nadregionálneho územného systému ekologickej stability gr.k. gréckokatolícky ha hektár HDP hrubý domác…",
+    "…2020 IT informačné technológie IÚS Integrovaná územná stratégia JRD jednotné roľnícke družstvo KR Kooperačná rada MAS Miestna akčná skupina MIRRI SR Ministerstvo investícií, regionálneho rozvoja a informatizácie SR MPRV SR Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky MSP malé a st…",
+    "…inisterstvo životného prostredia Slovenskej republiky MWt megawatt NATURA 2000 sústava chránených území členských krajín Európskej únie NFP nenávratný finančný príspevok NN nízke napätie n.o. nezisková organizácia NKP národná kultúrna pamiatka NPR národná prírodná rezervácia NSRV Národná sieť rozvoja vidieka o.z. občianske zdru…"
+   ],
+   "url": "http://www.drienica.sk/zz_obsluha_pdf/2024_2030 PRO Drienica.pdf",
+   "zdroj": "https://www.drienica.sk/"
+  },
+  {
+   "firmy": [],
+   "kod": "524603",
+   "kraj": "Prešovský kraj",
+   "obec": "Jarovnice",
+   "okres": "Sabinov",
+   "prilohy": [],
+   "projekcia": true,
+   "statut": "OBEC",
+   "sumy_eur": [
+    1766942.49,
+    372632.76,
+    135000.0,
+    127000.0,
+    58640.24
+   ],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko",
+    "Oplotenie"
+   ],
+   "title": "Zápisnica z 2. riadneho zasadnutia OZ v Jarovniciach zo dňa 09.12.02026",
+   "typ": [
+    "Pozvánka na zastupiteľstvo",
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer"
+   ],
+   "ukazky": [
+    "…ajov, navýšenie výdavkov na sociálnu výpomoc, navýšenie položky rutinná údržba. Kapitálové výdavky: oplotenie školského dvora, multifunkčné ihrisko, projektová dokumentácia na rozšírenie vodárne, zníženie položky zvodidlá a prívesný vozík. RO č. 11/2026: povolené navýšenie a viazanie príjmov v celkovej sum…",
+    "…. Medzi najvýznamnejšie investičné akcie v roku 2025 patrila novostavba základnej školy, realizácia vodozádržných opatrení a multifunkčného ihriska. Z plánovaných investícií na ďalšie roky správa uvádza výstavbu domu smútku v Močidľanoch. Poslanci boli informovaní, že konsolidovaná výročná správa je verejn…",
+    "…ávy obcí a krajov, navýšenie výdavkov na sociálnu výpomoc, navýšenie položky rutinná údržba. Kapitálové výdavky: oplotenie školského dvora, multifunkčné ihrisko, projektová dokumentácia na rozšírenie vodárne, zníženie položky zvodidlá a prívesný vozík. RO č. 11/2026: povolené navýšenie a viazanie príjmov v celk…",
+    "…atým transferom. Medzi najvýznamnejšie investičné akcie v roku 2025 patrila novostavba základnej školy, realizácia vodozádržných opatrení a multifunkčného ihriska. Z plánovaných investícií na ďalšie roky správa uvádza výstavbu domu smútku v Močidľanoch. Poslanci boli informovaní, že konsolidovaná výročná správa j…",
+    "…ýdavkov na voľby do samosprávy obcí a krajov, navýšenie výdavkov na sociálnu výpomoc, navýšenie položky rutinná údržba. Kapitálové výdavky: oplotenie školského dvora, multifunkčné ihrisko, projektová dokumentácia na rozšírenie vodárne, zníženie položky zvodidlá a prívesný vozík. RO č. 11/2026: povolené navýš…"
+   ],
+   "url": "https://www.jarovnice.sk/modules/file_storage/download.php?file=2fc3c83d%7C2731&inline=1",
+   "zdroj": "https://www.jarovnice.sk/samosprava/obecne-zastupitelstvo/zapisnice-oz-1/"
+  },
+  {
+   "firmy": [],
+   "kod": "524921",
+   "kraj": "Prešovský kraj",
+   "obec": "Nižný Slavkov",
+   "okres": "Sabinov",
    "prilohy": [
-    "https://www.obechozelec.sk/e_download.php?file=/data/uredni_deska/obsah618_1.pdf&original=Z%C3%A1pisnica%20zo%20zasadnutia%20OZ%20zo%20d%C5%88a%2014.12.2026.pdf"
+    "https://www.niznyslavkov.sk/data/fso/soubory/pz-5509005558.pdf"
    ],
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [
+    2000.0,
     1000.0
    ],
    "temy": [
-    "Detské ihrisko",
-    "Dotácia / výzva"
+    "Park / oddych"
    ],
-   "title": "Zápisnica zo zasadnutia OZ zo dňa 14.12.2026",
+   "title": "Návrh poistnej zmluvy č. 5509005558",
    "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
     "Návrh VZN / zámer"
    ],
    "ukazky": [
-    "…Rôzne. P. František Jochman st. sa opýtal či máme schválené poplatky za prenajatie priestorov v sále kultúrneho domu a domčeka na športovom ihrisku. Odpovedané mu bol, že máme rozdelené poplatky na vykurovacie a nevykurovacie obdobie. V čase vykurovania je prenájom sály poplatok vo výške 200,00 € a prístav…",
-    "…atok vo výške 200,00 € a prístavby 90,00 €, v čase nevykurovania prenájom sály 150,00 € a prenájom prístavby 70, 00 €. Domček na futbalovom ihrisku je jednotný poplatok a to 70, 00 €. Na OZ poslanci prijali VZN o miestnom poplatku za KO a DSO, kde opätovne sme pristúpili k zvyšovanie poplatku za komunálny …",
-    "…KO a DSO na území obce Hozelec – návrh. 5. VZN Obce Hozelec o ustanovení podmienok poskytovania dotácií z rozpočtu Obce Hozelec – návrh. 6. Žiadosti o poskytnutí dotácie z rozpočtu obce. 7. Stanovisko hlavného kontrolóra k návrhu viacročného rozpočtu Obce Hozelec na roky 2027 – 2029. 8. Rozpočet Obce Hozelec na rok 2027…",
-    "… sa uzniesli na VZN Obce Hozelec o ustanovení podmienok poskytovania dotácií z rozpočtu Obce Hozelec. V tomto VZN sa zmenil dátum doručenia žiadosti o poskytnutie dotácie z rozpočtu obce a to do 31. októbra bežného roka pre dotáciu na nasledujúci kalendárny rok. K bodu 6. Žiadosti o poskytnutie dotácie z rozpočtu obce. P…"
+    "…o Dotazník Príloha č. riziková skupina: UNP KATALÓG Kategória 5. STAVEBNÍCTVO, POĽNOHOSPODÁRSTVO, VODA A ENERGIE ČINNOSTÍ Subkategória 5600 Revitalizácia obecného a mestského majetku z eurofondov 5601 Revitalizácia CECRI objektov (cesty, spevnené plochy, mosty, potoky, Činnosť kanalizácia, iné infraštruktúry) OT…",
+    "… 5. STAVEBNÍCTVO, POĽNOHOSPODÁRSTVO, VODA A ENERGIE ČINNOSTÍ Subkategória 5600 Revitalizácia obecného a mestského majetku z eurofondov 5601 Revitalizácia CECRI objektov (cesty, spevnené plochy, mosty, potoky, Činnosť kanalizácia, iné infraštruktúry) OTÁZKY Je vyhotovenie objektu horľavého charakteru? (nosné konš…"
    ],
-   "url": "https://www.obechozelec.sk/samosprava/uznesenia-a-zapisnice/zapisnica-zo-zasadnutia-oz-zo-dna-14122026-704.html?kshow=3",
-   "zdroj": "https://www.obechozelec.sk/samosprava/uznesenia-a-zapisnice/"
-  },
-  {
-   "firmy": [],
-   "kod": "523950",
-   "kraj": "Prešovský kraj",
-   "obec": "Švábovce",
-   "okres": "Poprad",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    1519.08
-   ],
-   "temy": [
-    "Mobiliár"
-   ],
-   "title": "Stiahnuť súbor KZ_10_2026_Mlynár Veľkosť a typ súboru 149 KB / PDF",
-   "typ": [],
-   "ukazky": [
-    "…šiak - množstvo 1 - kúpna cena 10,50 eur Hodiny - množstvo 1 - kúpna cena 10,50 eur Stôl terasový drevený - množstvo 4 - kúpna cena 200 eur Lavice terasové drevené - množstvo 10 - kúpna cena 300 eur Premietacie plátno - množstvo 1 - kúpna cena 19,08 eur Stropné svietidlá - množstvo 2 - kúpna cena 60,70 eu…"
-   ],
-   "url": "https://obecsvabovce.sk/wp-content/uploads/dokumenty/zmluvy/kz_10_2026_mlynar-i0vz7n.pdf",
-   "zdroj": "https://obecsvabovce.sk/dokumenty/povinne-zverejnovanie/zmluvy/"
-  },
-  {
-   "firmy": [],
-   "kod": "524221",
-   "kraj": "Prešovský kraj",
-   "obec": "Bretejovce",
-   "okres": "Prešov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    60722.78,
-    28988.86,
-    7966.67,
-    7009.54,
-    5431.65
-   ],
-   "temy": [
-    "Detské ihrisko",
-    "Mobiliár",
-    "Dotácia / výzva"
-   ],
-   "title": "Výročná správa za rok 2025 | 0.58 Mb",
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…443 464,20 287 260,05 Analýza významných položiek z účtovnej závierky: a// Prírastok dlhodobého majetku: zaradenie do majetku : Vybudovanie detského ihriska MŠ 60 722,78 € Vybudovanie kanalizačnej šachty 3 849,30 € Rekonštrukcia podlahy javiska, kazetový strop, klíma 7 009,54 € Elektroinštalácia KD 28 988,86 ,- € P…",
-    "…avebné p. 772 Min.fin. SR Rekonštrukcia Klubu 15 000 PPA Prídavné zariadenia za traktor 19 145 PPA Elektroinštalácia KD 28 988,86 Min.práce Ihrisko pre každé dieťa 50 000 soc.vecí a rodiny SR O2 Klimatická záhrada MŠ 1000 Spolu 207 510,53 Popis najvýznamnejších prijatých grantov a transferov: Obci bola pos…",
-    "…ný. Krížom cez izbu viedli drevené trámy – hredy. Po stenách viseli obrazy svätých a ozdobné tanieriky. V izbe stoličky neboli. Sedávali na laviciach, ktoré stáli na kolíkoch pri oknách. Bohatší mali lavice s operadlom, tzv. limbak. Pri jedle stôl neprikrývali, iba pre návštevy bielym doma vytkávaným obrúsom…",
-    "… viseli obrazy svätých a ozdobné tanieriky. V izbe stoličky neboli. Sedávali na laviciach, ktoré stáli na kolíkoch pri oknách. Bohatší mali lavice s operadlom, tzv. limbak. Pri jedle stôl neprikrývali, iba pre návštevy bielym doma vytkávaným obrúsom. V stole bola zásuvka, kde sa ukladal chlieb a nôž. V kú…",
-    "…avebné p. 772 Min.fin. SR Rekonštrukcia Klubu 15 000 PPA Prídavné zariadenia za traktor 19 145 PPA Elektroinštalácia KD 28 988,86 Min.práce Ihrisko pre každé dieťa 50 000 soc.vecí a rodiny SR O2 Klimatická záhrada MŠ 1000 Spolu 207 510,53 Popis najvýznamnejších prijatých grantov a transferov: Obci bola poskytnutá dotácia …"
-   ],
-   "url": "https://www.bretejovce.sk/files/2026-10-16-082518-V__ro__n___spr__va_obce_rok_2025.pdf",
-   "zdroj": "https://www.bretejovce.sk/ostatne-dokumenty"
-  },
-  {
-   "firmy": [],
-   "kod": "524221",
-   "kraj": "Prešovský kraj",
-   "obec": "Bretejovce",
-   "okres": "Prešov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    469392.0,
-    440254.13,
-    282072.0,
-    274744.02,
-    173357.0
-   ],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Zaverečný účet obce za rok 2025 | 0.48 Mb",
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…b) Granty a transfery Obec prijala kapitálové granty a transfery : P.č. Poskytovateľ Suma v € Účel 1. Min.práce soc. vecí a rodiny 50 000,- Detské ihrisko 2. Min. fin. SR 15 000,- Rekonštrukcia priestorov klubu a posilňovne 3. PPA -Program rozvoja 16 273,25 Prídavné zariadenia za traktor- EU vidieka 4. PPA- Progr…",
-    "…e 1 264,78 € na nákup digestora pre ŠJ. Uznesením č. 47/2025 zo dňa 26.8.2025 bolo schválené použitie rezervného fondu v sume 10 000,- € na Detské ihrisko Vo finančných operáciách je zahrnutý aj bankový úver na preklenutie splátky dotácie z PPA na Elektroinštaláciu KD a nákup prídavných zariadení za traktor v sum…"
-   ],
-   "url": "https://www.bretejovce.sk/files/2026-06-03-082422-zavere__n_______et_2025.pdf",
-   "zdroj": "https://www.bretejovce.sk/ostatne-dokumenty"
-  },
-  {
-   "firmy": [],
-   "kod": "524221",
-   "kraj": "Prešovský kraj",
-   "obec": "Bretejovce",
-   "okres": "Prešov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Rozpočet výdavkov na roky 2027-2029 | 0.09 Mb",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…0.00 50.00 1 41 06 4 0 635 006 Rutinná údržba VO 434.63 1241.87 1000.00 850.00 600.00 600.00 600.00 1 41 08 1 0 633 006 Všeobecný materiál- detské ihrisko 0.00 1218.00 0.00 0.00 0.00 1 41 08 2 0 633 001 Interiérové vybavenie PSK 628.01 1 41 08 2 0 633 004 Prevádzkové stroje, prístroje, zariadeni 286.29 611.40 300…"
-   ],
-   "url": "https://www.bretejovce.sk/files/2026-12-11-090236-rrox_osnv2_vydavky.pdf",
-   "zdroj": "https://www.bretejovce.sk/ostatne-dokumenty"
-  },
-  {
-   "firmy": [],
-   "kod": "524221",
-   "kraj": "Prešovský kraj",
-   "obec": "Bretejovce",
-   "okres": "Prešov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Rozpočet príjmov na roky 2027-2029 | 0.02 Mb",
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…0.00 6200.00 6300.00 1 259060.66 290666.22 309379.00 317129.00 273822.92 318834.00 329372.00 336948.00 2 111 321 Tuzemské kapitálové granty ihrisko 50000.00 2 111 322 001 Tuz.kapit.transfery zo ŠR - posilovňa 15000.00 2 111 0.00 65000.00 0.00 0.00 0.00 0.00 0.00 0.00 2 1AG1 322 001 Elektroinštalacia KD- ES…"
-   ],
-   "url": "https://www.bretejovce.sk/files/2026-12-11-090157-rrox_osnv2_pr__jmy.pdf",
-   "zdroj": "https://www.bretejovce.sk/ostatne-dokumenty"
-  },
-  {
-   "firmy": [],
-   "kod": "524433",
-   "kraj": "Prešovský kraj",
-   "obec": "Gregorovce",
-   "okres": "Prešov",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "Nový text na stránke",
-   "typ": [],
-   "ukazky": [
-    "…očet dokumentov vyhovujúcich zadaným kritériám: 356) Predmetom tejto zmluvy je záväzok poskytovateľa vypracovať pre objednávateľa žiadosť o nenávratný finančný príspevok v rámci Programu Slovensko Odberateľ : Obec Gregorovce Dodávateľ : CS Consulting Int., s.r.o.…"
-   ],
-   "url": "https://www.obecgregorovce.sk/zmluvy",
-   "zdroj": "https://www.obecgregorovce.sk/zmluvy",
-   "zmena_stranky": true
-  },
-  {
-   "firmy": [
-    "Playsystem"
-   ],
-   "kod": "524620",
-   "kraj": "Prešovský kraj",
-   "obec": "Kapušany",
-   "okres": "Prešov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    5281.5,
-    1500.0,
-    1339.0,
-    1033.97,
-    1002.99
-   ],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "Objednávky 2026 | PDF | 0.27 Mb",
-   "typ": [
-    "Verejné obstarávanie"
-   ],
-   "ukazky": [
-    "…uálne, mediálne a tlačiarenské služby: 1. grafika, video, podcast - kampaň, 2. tlač metodiky a materiálov (vrátane LLD). Predmet zákazky je spolufinancovaný z dotácie Ministerstva spravodlivosti SR s názvom \"Mladí ADIN, s.r.o., Hviezdna 13753/9, Kapušiančania proti Objednávka č. 14 2026 Prešov, IČO: 36490121 1.6.20…"
-   ],
-   "url": "https://www.kapusany.sk/files/2026-12-29-083552-Objedn__vky_n.o._2026.pdf",
-   "zdroj": "https://www.kapusany.sk/zmluvy-objednavky-faktury-kapusany-pre-vsetkych-no"
-  },
-  {
-   "firmy": [],
-   "kod": "525154",
-   "kraj": "Prešovský kraj",
-   "obec": "Sedlice",
-   "okres": "Prešov",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Mobiliár"
-   ],
-   "title": "3. zasadnutie OcZ, 16.12.2026 (3_2026)",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…a, aby boli občiania viac informovaní o dianí v obci Poslanec R. Kotulič predniesol tieto príspevky: - nájomné byty a ich výstavba - most a lavička smerom k lekráni – apeluje na vedenie obce, aby sa dožadovala oprava čo najkratšom termíne Poslanec M. Fiľakovský - nákup frézy – zamestnanec OcÚ p. P. Sykora …"
-   ],
-   "url": "https://www.sedlice.sk/files/2026-12-28-085306-3._zasadnutie_OcZ_16.12.2026.pdf",
-   "zdroj": "https://www.sedlice.sk/uznesenia-oz"
+   "url": "https://www.niznyslavkov.sk/zverejnovanie/zmluvy-faktury-objednavky/zmluva-2026038-3885.html",
+   "zdroj": "https://www.niznyslavkov.sk/zverejnovanie/zmluvy-faktury-objednavky/"
   },
   {
    "firmy": [],
@@ -1312,7 +1713,7 @@
    "ukazky": [
     "…aný za realizovateľný. 5. Projekt môže byť zameraný na: a) úpravy verejného priestoru, zlepšenie životného prostredia a jeho zveľadenie, b) voľnočasové aktivity zamerané na kultúrne a pohybové aktivity, záujmové a tvorivé aktivity, c) infraštruktúru, občiansku vybavenosť a aktivity na zlepšenie sociálnych väzi…"
    ],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=b4cec24450b522c9426769f7f6c73fcc",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=b056eb1587586b71e2da9acfe4fbd19e&sid=2bf8d4832f0b7a596898444dfadc96b5",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
   },
   {
@@ -1337,7 +1738,7 @@
    "ukazky": [
     "…kať viac informácií o svojich právach: www.sabinov.sk. Označte iba jednu elipsu. áno nie 7. HLASOVANIE: * Označte iba jednu elipsu. Jožkova lavička Virtuálne prehliadky histórie Sabinova Virtuálna galéria obrazov Teodora Csontváryho-Kostku 8. Ďakujeme za Váš hlas. Zároveň na tomto mieste môžete uviesť podn…"
    ],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=b4cec24450b522c9426769f7f6c73fcc",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=218a0aefd1d1a4be65601cc6ddc1520e&sid=2bf8d4832f0b7a596898444dfadc96b5",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
   },
   {
@@ -1356,7 +1757,7 @@
    "title": "jozkova-lavicka.jpg",
    "typ": [],
    "ukazky": [],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=b4cec24450b522c9426769f7f6c73fcc",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=7d04bbbe5494ae9d2f5a76aa1c00fa2f&sid=2bf8d4832f0b7a596898444dfadc96b5",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
   },
   {
@@ -1382,8 +1783,38 @@
    "ukazky": [
     "…aný za realizovateľný. 5. Projekt môže byť zameraný na: a) úpravy verejného priestoru, zlepšenie životného prostredia a jeho zveľadenie, b) voľnočasové aktivity zamerané na kultúrne a pohybové aktivity, záujmové a tvorivé aktivity, c) infraštruktúru, občiansku vybavenosť a aktivity na zlepšenie sociálnych väzi…"
    ],
-   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=b4cec24450b522c9426769f7f6c73fcc",
+   "url": "https://www.sabinov.sk/index.php?option=com_cwattachments&task=open&id=142949df56ea8ae0be8b5306971900a4&sid=2bf8d4832f0b7a596898444dfadc96b5",
    "zdroj": "https://www.sabinov.sk/obcan/participativny-rozpocet"
+  },
+  {
+   "firmy": [],
+   "kod": "525235",
+   "kraj": "Prešovský kraj",
+   "obec": "Šarišské Michaľany",
+   "okres": "Sabinov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
+    "Uznesenie / zápisnica",
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "ukazky": [
+    "…haľany Vyvesené: 22. 11. 2019 Dátum zvesenia: 8. 12. 2019 Rozhodnutie o zamietnutí odvolania a potvrdení stavebného povolenia „Multifunkčné ihrisko“ – zverejnenie verejnou vyhláškou Vyvesené: 15. 11. 2019 Dátum zvesenia: 1. 12. 2019 Oznámenie o začatí konania o predĺžení platnosti územného rozhodnutia na s…",
+    "…yhláškou Vyvesené: 6. 9. 2019 Dátum zvesenia: 22. 9. 2019 Upovedomenie o podaní odvolania vo veci stavebného povolenia stavby „Multifunkčné ihrisko“- zverejnenie verejnou vyhláškou Vyvesené: 19. 8. 2019 Dátum zvesenia: 4. 9. 2019 Plán práce hlavného kontrolóra obce na II. polrok 2019 – zverejnenie Vyvesené…",
+    "…u prenájmu majetku obce - Packeta Slovakia s. r. o. -automat k vydávaniu zásielok Zverejnenie zámeru prenájmu majetku obce -FK, OŠSK, DHZ - športový areál Verejná vyhláška - kolaudácia bytového domu Vyvesené: 10. 9. 2021 Dátum zvesenia: 26. 9. 2021 Vyvesené: 6. 9. 2021 Dátum zvesenia: 22. 9. 2021 Vyvesené: 18. 8.…",
+    "… Šarišské Michaľany Vyvesené: 22. 11. 2019 Dátum zvesenia: 8. 12. 2019 Rozhodnutie o zamietnutí odvolania a potvrdení stavebného povolenia „Multifunkčné ihrisko“ – zverejnenie verejnou vyhláškou Vyvesené: 15. 11. 2019 Dátum zvesenia: 1. 12. 2019 Oznámenie o začatí konania o predĺžení platnosti územného rozhodnu…"
+   ],
+   "url": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
+   "zdroj": "https://www.sarisskemichalany.sk/samosprava/zverejnovanie/uradna-tabula-1/",
+   "zmena_stranky": true
   },
   {
    "firmy": [],
@@ -1406,395 +1837,91 @@
   },
   {
    "firmy": [],
-   "kod": "526941",
+   "kod": "527181",
    "kraj": "Prešovský kraj",
-   "obec": "Orlov",
-   "okres": "Stará Ľubovňa",
-   "prilohy": [],
-   "projekcia": true,
-   "statut": "OBEC",
-   "sumy_eur": [
-    33000.0
-   ],
-   "temy": [
-    "Oplotenie",
-    "Dotácia / výzva"
-   ],
-   "title": "Stiahnuť",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…kontroly lokality Kopaniská, nakoľko na toto miesto vyvážajú odpad aj obyvatelia okolitých obcí. Poslanec Maroš Dopirák navrhol vybudovanie oplotenia už od prístupovej cesty tak, aby sa zamedzilo neoprávnenému vstupu a vyvážaniu odpadu mimo stanovených otváracích hodín. Poslanec Martin Filičko ponúkol na doč…",
-    "…a Bušeka 10. Žiadosť o odkúpenie obecného pozemku Adam Mikita 11. Opätovná žiadosť o odkúpenie časti obecného pozemku Renáta Varcholová 12. Žiadosť o poskytnutie dotácie na rok 2027 Gréckokatolícka Charita Prešov 13. Investičný zámer čistička odpadových vôd Andrejovka a projekt stará škôlka 14. Správa o výsledku kontrol…",
-    "…eľstvo nevyhovuje opätovnej žiadosti Renáty Varcholovej o odkúpenie časti obecného pozemku. Uznesenie č. 20/2026 Uznesenie bolo prijaté 12. Žiadosť o poskytnutie dotácie na rok 2027 Gréckokatolícka Charita Prešov Starosta obce oboznámil poslancov obecného zastupiteľstva so žiadosťou Gréckokatolíckej charity Prešov o pos…"
-   ],
-   "url": "https://www.obecorlov.sk/resources/File/z-a-p-i-s-n-i-c-a-z-1-riadneho-zasadnutia-obecne-ho-zastupitel-stva-v-orlove-konane-ho-dn-a-15-decembra-2026.pdf",
-   "zdroj": "https://www.obecorlov.sk/dokumenty/"
-  },
-  {
-   "firmy": [],
-   "kod": "526959",
-   "kraj": "Prešovský kraj",
-   "obec": "Plaveč",
-   "okres": "Stará Ľubovňa",
-   "prilohy": [
-    "https://plavec.sk/wp-content/uploads/dokumenty/rozpocty/schvaleny-rozpocet-prijmy-jakc1g.pdf",
-    "https://plavec.sk/wp-content/uploads/dokumenty/rozpocty/schvaleny-rozpocet-vydavky-8d9g46.pdf"
-   ],
+   "obec": "Bukovce",
+   "okres": "Stropkov",
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Workout / fitness"
-   ],
-   "title": "Rozpočet obce na rok 2027 s výhľadom na roky 2028 a 2029 Rozpočty Vyvesené do 29.12.2026",
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…ADMINISTRATÍVNE POPLATKY 17 800,- 17 800,- 17 800,- 17 800,- 41 R 223001 TKO - biele vrecia 150,- 150,- 150,- 150,- 41 R 223001 Permanentky fitness 1 500,- 1 500,- 1 500,- 1 500,- 41 R 223001 Poplatky a platby - stočné fix 2 000,- 2 000,- 2 000,- 2 000,- 41 R 223001 Za predaj výrobkov, tovarov a služieb 13…",
-    "…2 000,- 2 000,- 2 000,- 0820 632 *** ENERGIE, VODA A KOMUNIKÁCIE 16 620,- 16 620,- 16 620,- 16 620,- 41 R 0820 633001 Interiérové vybavenie Fitness 1 000,- 1 000,- 1 000,- 1 000,- 41 R 0820 633001 Interierove vybavenie 1 000,- 1 000,- 1 000,- 1 000,- 41 R 0820 633004 Prevádzkové stroje,prístroje,zariadenia…"
-   ],
-   "url": "https://plavec.sk/dokument/rozpocet-obce-na-rok-2027-s-vyhladom-na-roky-2028-a-2029/",
-   "zdroj": "https://plavec.sk/uradna-tabula/"
-  },
-  {
-   "firmy": [],
-   "kod": "526959",
-   "kraj": "Prešovský kraj",
-   "obec": "Plaveč",
-   "okres": "Stará Ľubovňa",
-   "prilohy": [],
-   "projekcia": true,
-   "statut": "OBEC",
-   "sumy_eur": [
-    1675567.5,
-    1593670.0,
-    1483585.0,
-    1074410.0,
-    519250.0
-   ],
-   "temy": [
-    "Zastávka",
-    "Dotácia / výzva"
-   ],
-   "title": "Stiahnuť súbor Uznesenia z I. zasadnutia OZ Veľkosť a typ súboru 428 KB / PDF",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…estičného zámeru a spracovanie projektovej dokumentácie pre vybudovanie chodníka na ul. Lipová Aleja s prepojením na existujúci chodník pri zástavke Plaveč – centrum a s pokračovaním na ul. Školská a Sv. Mikuláša s napojením na existujúci chodník na ul. Bernolákovej. 3. Prípravu investičného zámeru a spraco…",
-    "…bodu 13. Návrh na schválenie dotácií z rozpočtu obce Plaveč na rok 2027. Obecné zastupiteľstvo v Plavči a) p r e r o k o v a l o predložené žiadosti o poskytnutie dotácie z rozpočtu obce Plaveč na rok 2027 b) s ch v a ľ u j e rozdelenie dotácie podľa predloženého návrhu v celkovej sume 4200 eur. V Plavči, 11. 12. 2026 Mg…",
-    "…resunom rozpočtových prostriedkov v rámci schváleného rozpočtu, pričom sa nemenia celkové príjmy a výdavky, 3. čerpanie rezervného fondu na spolufinancovanie projektu Žriedla histórie hradu Plaveč. b) b e r i e n a v e d o m i e 1. výhľad rozpočtu obce na rok 2028 a 2029, 2. stanovisko hlavnej kontrolórky k rozpočtu…"
-   ],
-   "url": "https://plavec.sk/wp-content/uploads/dokumenty/uznesenia-oz/uznesenia-z-i.-zasadnutia-oz-jg8nam.pdf",
-   "zdroj": "https://plavec.sk/dokumenty/obecne-zastupitelstvo/uznesenia-oz/"
-  },
-  {
-   "firmy": [],
-   "kod": "526959",
-   "kraj": "Prešovský kraj",
-   "obec": "Plaveč",
-   "okres": "Stará Ľubovňa",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    20000.0
-   ],
-   "temy": [
-    "Park / oddych"
-   ],
-   "title": "Stiahnuť súbor 1. Štatút obce Plaveč Veľkosť a typ súboru 447 KB / PDF",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…é účely, - výkon samosprávy obce, - podnikateľskú činnosť. (4) Majetok obce, ktorý slúži pre verejné účely (najmä miestne komunikácie a iné verejné priestranstvá) je verejne prístupný a možno ho obvyklým spôsobom používať, pokiaľ jeho používanie obec neobmedzí. Za osobitné užívanie verejného priestranstva obce možno vyb…",
-    "…ejné priestranstvá) je verejne prístupný a možno ho obvyklým spôsobom používať, pokiaľ jeho používanie obec neobmedzí. Za osobitné užívanie verejného priestranstva obce možno vyberať miestnu daň v súlade s platnou právnou úpravou. (5) Majetok obce určený na výkon samosprávy obce môže obec použiť na plnenie záväzkov obce, …"
-   ],
-   "url": "https://plavec.sk/wp-content/uploads/dokumenty/zakladne-dokumenty/1.-statut-obce-plavec-qk72w6.pdf",
-   "zdroj": "https://plavec.sk/dokumenty/obecne-zastupitelstvo/zakladne-dokumenty/"
-  },
-  {
-   "firmy": [],
-   "kod": "519537",
-   "kraj": "Prešovský kraj",
-   "obec": "Lúčka",
-   "okres": "Svidník",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "Pozvánka na III. zasadnutie OZ v Lúčke dňa 30.12.2026 | 0.67 Mb",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…bce Lúčka k rozpočtu obce na rok 2027 5. Schválenie rozpočtu obce na rok 2027 s výhľadom do r. 2028 - 2029 6. Schválenie výšky príspevku na spolufinancovanie denných stacionárov – pre klientov obce 7. Návrh na schválenie navýšenia pracovného úväzku hlavnej kontrolórky obce 8. Interpelácie poslancov 9. Rôzne 10. Záve…"
-   ],
-   "url": "https://www.oculucka.sk/files/2026-12-28-185319-Pozv__nka_OZ_III.zasadnutie.pdf",
-   "zdroj": "https://www.oculucka.sk/uradna-tabula"
-  },
-  {
-   "firmy": [],
-   "kod": "527661",
-   "kraj": "Prešovský kraj",
-   "obec": "Nižný Mirošov",
-   "okres": "Svidník",
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [],
-   "temy": [
-    "Dotácia / výzva"
+    "Detské ihrisko",
+    "Športovisko"
    ],
    "title": "Nový text na stránke",
    "typ": [],
    "ukazky": [
-    "…Zmluva o poskytnutí regionálneho príspevku…"
+    "…Fico - Otváranie multifunkčného ihriska…"
    ],
-   "url": "https://niznymirosov.sk/zmluvy",
-   "zdroj": "https://niznymirosov.sk/zmluvy",
+   "url": "https://www.obecbukovce.sk/obecne-zastupitelstvo",
+   "zdroj": "https://www.obecbukovce.sk/obecne-zastupitelstvo",
    "zmena_stranky": true
   },
   {
    "firmy": [],
-   "kod": "527831",
+   "kod": "527181",
    "kraj": "Prešovský kraj",
-   "obec": "Stročín",
-   "okres": "Svidník",
+   "obec": "Bukovce",
+   "okres": "Stropkov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…Fico - Otváranie multifunkčného ihriska…"
+   ],
+   "url": "https://www.obecbukovce.sk/projekty",
+   "zdroj": "https://www.obecbukovce.sk/projekty",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "527181",
+   "kraj": "Prešovský kraj",
+   "obec": "Bukovce",
+   "okres": "Stropkov",
+   "projekcia": false,
+   "statut": "OBEC",
+   "sumy_eur": [],
+   "temy": [
+    "Detské ihrisko",
+    "Športovisko"
+   ],
+   "title": "Nový text na stránke",
+   "typ": [],
+   "ukazky": [
+    "…Bukovecký kláštor rádu sv. Bazila Veľkého Fico - Otváranie multifunkčného ihriska…"
+   ],
+   "url": "https://www.obecbukovce.sk/verejne-obstaravanie",
+   "zdroj": "https://www.obecbukovce.sk/verejne-obstaravanie",
+   "zmena_stranky": true
+  },
+  {
+   "firmy": [],
+   "kod": "527289",
+   "kraj": "Prešovský kraj",
+   "obec": "Gribov",
+   "okres": "Stropkov",
    "prilohy": [],
    "projekcia": false,
    "statut": "OBEC",
    "sumy_eur": [],
    "temy": [
-    "Park / oddych"
-   ],
-   "title": "ROZPOČET obce Stročín na rok 2027-2029 | PDF | 1.77 Mb",
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica"
-   ],
-   "ukazky": [
-    "…,00 13 193,00 001 Za psa 161,00 180,00 200,00 190,00 190,00 003 Za hracie prístroje (hazardné hry) 0,00 5,00 5,00 3,00 3,00 012 Za užívanie verejného priestranstva 0,00 0,00 0,00 0,00 0,00 013 Za komunálne odpady a drobné stavebné 11 970,00 12 250,00 12 300,00 12 800,00 13 000,00 odpady 200 Nedaňové príjmy 26 907,22 29 21…"
-   ],
-   "url": "https://www.obecstrocin.sk/files/dokumenty/na-stranke/2026-12-15-085103-ROZPOCET_2027-2029-_tabulka.pdf",
-   "zdroj": "https://www.obecstrocin.sk/dokumenty"
-  },
-  {
-   "firmy": [],
-   "kod": "527831",
-   "kraj": "Prešovský kraj",
-   "obec": "Stročín",
-   "okres": "Svidník",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    3300.0,
-    3278.0,
-    3143.0,
-    2776.0,
-    1660.0
-   ],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "VZN č. 1/2026 o miestnych daniach a miestnom poplatku za komunálne odpady a drobné stavebné odpady | PDF | 0.32 Mb",
-   "typ": [
-    "Uznesenie / zápisnica",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…a osobitného predpisu. 7. Správca dane ustanovuje, že od dane z pozemkov sú oslobodené: a) pozemky verejne prístupných parkov, b) futbalové ihrisko 8. Správca dane poskytuje zníženie dane z pozemkov vo výške 30 % pre daňovníka s ťažkým zdravotným postihnutím alebo držiteľom preukazu ZŤP, občanom nad 70 rok…"
-   ],
-   "url": "https://www.obecstrocin.sk/files/dokumenty/na-stranke/2026-12-15-083145-VZN___.12026_o_miestnych_daiach_a__poplatku_za_TKO.pdf",
-   "zdroj": "https://www.obecstrocin.sk/dokumenty"
-  },
-  {
-   "firmy": [],
-   "kod": "528081",
-   "kraj": "Prešovský kraj",
-   "obec": "Vyšný Orlík",
-   "okres": "Svidník",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    5000.0,
-    2200.0
-   ],
-   "temy": [
     "Dotácia / výzva"
    ],
-   "title": "06 - Uznesenie 16.12.2026 | 2.82 Mb",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "…u na prevádzku denného stacionára — Ing. Andrej Miškiv — Pavlík 12. Prerokovanie výšky nájmu za priestory budovy bývalého MNY 2. Schválenie žiadosti o poskytnutie finanč. prostriedkov na školské zariadenie - CVČ 14. Rôzne - došla pošta - informácia o potrebe vykonania ťažby drevnej hmoty po kalamite v obecnom lese - info…",
-    "…ý príspevok na prevádzku denného stacionára - OBECNÉ ZASTUPITEĽSTVO OBCE VYŠNÝ ORLÍK NAVRHUJE starostovi obce preveriť podmienky predmetnej žiadosti o poskytnutie finančného príspevku na prevádzku denného stacionára a následne sa uvedenou žiadosťou zaoberať Hlasovanie: Prítomný: Ing. Erik Želizňak, Jaroslav Bolišinga, Já…"
-   ],
-   "url": "https://www.vysnyorlik.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/2026-12-28-212343-06_-_Uznesenie_16.12.2026.pdf",
-   "zdroj": "https://www.vysnyorlik.sk/uznesenia-oz"
-  },
-  {
-   "firmy": [],
-   "kod": "528081",
-   "kraj": "Prešovský kraj",
-   "obec": "Vyšný Orlík",
-   "okres": "Svidník",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    5000.0
-   ],
-   "temy": [
-    "Dotácia / výzva"
-   ],
-   "title": "06 - Zápisnica 16.12.2026 | 2.57 Mb",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "… na prevádzku denného stacionára — Ing. Andrej Miškiv — Pavlík 12. Prerokovanie výšky nájmu za priestory budovy bývalého MNV 13. Schválenie žiadosti o poskytnutie finanč. prostriedkov na školské zariadenie - CVČ 14. Rôzne - došla pošta - informácia o potrebe vykonania ťažby drevnej hmoty po kalamite v obecnom lese - info…",
-    "…nec obecného zastupiteľstva Ing. Erik Želizňak navrhol do programu vložiť S bodov, ktoré sa po prečíslovaní vložia za bod č. 12 „schválenie žiadosti o poskytnutie finančných prostriedkov na školské zariadenie CVČ“ a program bude v nasledujúcom poradí: bod č. 13 v znení: Schválenie vykonania komplexného auditu hospodáreni…"
-   ],
-   "url": "https://www.vysnyorlik.sk/files/dokumenty/zapisnice-a-uznesenia-oz/zapisnice/2026-12-28-182803-06_-_Z__pisnica_16.12.2026.pdf",
-   "zdroj": "https://www.vysnyorlik.sk/zapisnice-oz"
-  },
-  {
-   "firmy": [],
-   "kod": "529125",
-   "kraj": "Prešovský kraj",
-   "obec": "Sačurov",
-   "okres": "Vranov nad Topľou",
-   "prilohy": [],
-   "projekcia": true,
-   "statut": "OBEC",
-   "sumy_eur": [
-    14000.0
-   ],
-   "temy": [
-    "Detské ihrisko",
-    "Dotácia / výzva"
-   ],
-   "title": "Stiahnuť súbor Zápisnica z 1.zas.OZ Veľkosť a typ súboru 241 KB / PDF",
-   "typ": [
-    "Pozvánka na zastupiteľstvo",
-    "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
-    "Verejné obstarávanie",
-    "Návrh VZN / zámer",
-    "Stavebný zámer / konanie",
-    "Objednávka PD / štúdie"
-   ],
-   "ukazky": [
-    "…0 odchod do PO na Kollárovcov a vianočné trhy. - Silvestrovský ples – prihlásiť sa do 20.12.2026 – ak bude slabý záujem, tak sa zruší. - Na detské ihrisko máme schválených 50. 000€ - modernizácia za nové prvky. Staré prvky premiestnime do MŠ a rozšírime ihrisko. - 27.1.2026 predbežne bude výjazdové zasadnutie vlá…",
-    "…áujem, tak sa zruší. - Na detské ihrisko máme schválených 50. 000€ - modernizácia za nové prvky. Staré prvky premiestnime do MŠ a rozšírime ihrisko. - 27.1.2026 predbežne bude výjazdové zasadnutie vlády v našej obci, obec môže na tom získať, dostaneme dotáciu na organizovanie. - MOPS neboli schválené - mus…",
-    "…budúci rok by to mohla VSD prefinancovať. Máme na to stavebné povolenie. Starosta ( 28.11.2024): vychádza tam 25 stav.pozemkov. Máme podanú žiadosť o NFP na cestu, chodník. Včera tu bol projektant na kanalizáciu a na plyn. Starosta ( 19.12.2024): Nič nové Starosta ( 27.2.2025): Nič nové Starosta ( 22.5.2025): Ne…"
-   ],
-   "url": "https://sacurov.sk/wp-content/uploads/dokumenty/zapisnice-a-uznesenia-zasadnuti-oz/zapisnica-z-1.zas_.oz-6t4mq2.pdf",
-   "zdroj": "https://sacurov.sk/dokumenty/obecne-zastupitelstvo/zapisnice-a-uznesenia-zasadnuti-oz/"
-  },
-  {
-   "firmy": [],
-   "kod": "529265",
-   "kraj": "Prešovský kraj",
-   "obec": "Zámutov",
-   "okres": "Vranov nad Topľou",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    35859.62
-   ],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Stiahnuť",
+   "title": "Zmluva o poskytnutí regionálneho príspevku",
    "typ": [],
    "ukazky": [
-    "… energia - č. 699 12 bj NŠ RO 2210246615 Mlynská 31 04.05.26 12,- / 042 91 Košice F 44483767 Východoslovenská energetik N El. energia - fut.ihrisko č. 496 2210267567 Mlynská 31 04.05.26 460,- 042 91 Košice / F 53609620 PETINA - Mário Fejér N Dekontaminácia chladiaceho zariadenia DS 1262026 Šamborská 17 04.…"
+    "…Zmluva o poskytnutí regionálneho príspevku Zmluva o poskytnutí regionálneho príspevku Rekonštrukcia a doplnenie verejného osvetlenia v obci Gribov Odberateľ : Obec GRIBOV Dodávateľ : Ministerstvo invest…",
+    "…Zmluva o poskytnutí regionálneho príspevku Zmluva o poskytnutí regionálneho príspevku Rekonštrukcia a doplnenie verejného osvetlenia v obci Gribov Odberateľ : Obec GRIBOV Dodávateľ : Ministerstvo investícií, regionálneho rozvoja a informatizácie…"
    ],
-   "url": "https://zamutov.sk/wp-content/uploads/2026/11/Zoznam-doslych-faktur-052026.pdf",
-   "zdroj": "https://zamutov.sk/kategoria-dokumentov/faktury/"
-  },
-  {
-   "firmy": [],
-   "kod": "529265",
-   "kraj": "Prešovský kraj",
-   "obec": "Zámutov",
-   "okres": "Vranov nad Topľou",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    36992.09
-   ],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Stiahnuť",
-   "typ": [],
-   "ukazky": [
-    "…IČ: Adresa dodávateľa Platca DPH Prijatia Úhrady Suma spolu Objednávka / Zmluva F 45917591 LUNILA s.r.o. N VO - Rekošntrukcia multif.asfalt.ihriska 2681000005 Muránska 17.03.26 30.03.26 600,- 040 01 Košice / F 47528214 ŠPD Bystré Stavebniny N 260048 17.03.26 26.03.26 1 783,55 Stavebný materiál-štrk,cement …",
-    "…27.03.26 30.03.26 234,72 mäso a potraviny ŠJ 093 01 Vranov nad Topľou 2026065 / F 40056341 Ľubomír Mitaľ N Oprava - 12 bj NŠ RO, MŠ 301,fut.ihrisko 132026 30.03.26 09.04.26 388,- 094 15 Zámutov 374 / F 36191400 Antik Telecom, s. r. o. A 1022600295 Čárskeho 10 30.03.26 26,05 Záväzné stanovisko - 2x12 bj 040…"
-   ],
-   "url": "https://zamutov.sk/wp-content/uploads/2026/11/Zoznam-doslych-faktur-032026.pdf",
-   "zdroj": "https://zamutov.sk/kategoria-dokumentov/faktury/"
-  },
-  {
-   "firmy": [],
-   "kod": "529265",
-   "kraj": "Prešovský kraj",
-   "obec": "Zámutov",
-   "okres": "Vranov nad Topľou",
-   "prilohy": [],
-   "projekcia": false,
-   "statut": "OBEC",
-   "sumy_eur": [
-    20821.19
-   ],
-   "temy": [
-    "Detské ihrisko"
-   ],
-   "title": "Stiahnuť",
-   "typ": [
-    "Návrh VZN / zámer"
-   ],
-   "ukazky": [
-    "… a ozdovy pre advet.veniec 20260008 Mládežnícka 1892/3 97404 Banská Bystrica / F 44483767 Východoslovenská energetik N El.energia - 496 fut.ihrisko 2210267567 Mlynská 31 03.02.26 16.02.26 460,- 042 91 Košice / F 44483767 Východoslovenská energetik N El.energia - 699 12 bj NŠ RO 2210246615 Mlynská 31 03.02.…"
-   ],
-   "url": "https://zamutov.sk/wp-content/uploads/2026/11/Zoznam-doslych-faktur-022026.pdf",
-   "zdroj": "https://zamutov.sk/kategoria-dokumentov/faktury/"
+   "url": "https://www.obecgribov.sk/zmluvy?p=1&count=10&hladanyVyraz=&hladanyZdroj=&typeOfDate=&dateFrom=&dateTo=&sumWithVATF=&sumWithVATT=&typ=&detail=226397",
+   "zdroj": "https://www.obecgribov.sk/zmluvy"
   }
  ],
  "nedostupne": [
@@ -1896,6 +2023,6 @@
  "obci_prvy_beh": 0,
  "obci_skontrolovanych": 1035,
  "obci_spolu": 1128,
- "trvanie_s": 4249,
- "vygenerovane": "2026-12-29T08:40:00"
+ "trvanie_s": 2396,
+ "vygenerovane": "2026-12-30T07:34:13"
 }
