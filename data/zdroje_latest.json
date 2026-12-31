@@ -1,33 +1,8 @@
 {
- "datum": "2026-12-30",
+ "datum": "2026-12-31",
  "obstaravania": [],
  "prepojenia": [],
  "prvy_beh": false,
- "vyzvy": [
-  {
-   "kategoria": "fond",
-   "nazov": "Aktualizácia 29. 12. 2026: Výzva č. B-1 Oblasť: Ochrana a využívanie vôd (B) rok 2027",
-   "temy": [],
-   "url": "https://envirofond.sk/2026/12/29/aktualizacia-29-12-2026-vyzva-c-b-1-oblast-ochrana-a-vyuzivanie-vod-b-rok-2027/",
-   "zdroj": "Environmentálny fond",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "fond",
-   "nazov": "Aktualizácia 29. 12. 2026: Výzva č. B-1 Oblasť: Ochrana a využívanie vôd (B) rok 2027",
-   "temy": [],
-   "url": "https://envirofond.sk/wp-content/uploads/2026/12/Vyzva_B_1_2027_aktualizacia_29_12_2026.pdf",
-   "zdroj": "Environmentálny fond",
-   "zhoda_tem": false
-  },
-  {
-   "kategoria": "fond",
-   "nazov": "Usmernenie č. 1 k Výzve č. B-1 Oblasť: Ochrana a využívanie vôd (B) rok 2027 zo dňa 29. 12. 2026",
-   "temy": [],
-   "url": "https://envirofond.sk/wp-content/uploads/2026/12/Usmernenie-c.-1_k-Vyzve-B_1_2027_final.pdf",
-   "zdroj": "Environmentálny fond",
-   "zhoda_tem": false
-  }
- ],
+ "vyzvy": [],
  "zmluvy": []
 }
