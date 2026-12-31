@@ -1,0 +1,34 @@
+[
+ {
+  "who": "Obec Vyšná Myšľa (Miroslav Juhás, starosta)",
+  "task": "Zavolať starostovi, zistiť výsledok bodu 5 OZ 30. 12. 2026 o financovaní detského ihriska a termín obstarania a ponúknuť návrh zostavy.",
+  "deal": "KE-Z-197: OZ 30. 12. 2026, bod 5 – schválenie podmienok financovania detského ihriska, suma a dodávateľ nezistené (pozvánka OZ).",
+  "typ": "Zavolať",
+  "term": "2027-01-04",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Cejkov (Mgr. Štefan Kačurák, starosta)",
+  "task": "Zavolať starostovi, zistiť rozsah a sumu detského ihriska z rezervného fondu a či už má dodávateľa; ak nie, ponúknuť zostavu.",
+  "deal": "KE-Z-199: OZ 14. 12. 2026, bod 11 – schválené použitie rezervného fondu na detské ihrisko, suma neuvedená (zápisnica OZ).",
+  "typ": "Zavolať",
+  "term": "2027-01-04",
+  "druh": "uloha"
+ },
+ {
+  "who": "Mesto Michalovce (stavebný úrad, Ing. Silvia Kaňuchová)",
+  "task": "Zistiť projektanta vnútrobloku Narcisová a termín obstarania a projektantovi transparentne poslať technické listy herných a workout prvkov.",
+  "deal": "KE-Z-198: stavebný zámer s 2 detskými ihriskami, workout zónou a EPDM, ústne pojednávanie 20. 1. 2027 (CUET 30. 12. 2026).",
+  "typ": "Zavolať",
+  "term": "2027-01-07",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Belá nad Cirochou (obecný úrad, +421 57 768 31 26)",
+  "task": "Overiť na úrade, kedy a ako budú obstarávať detské multifunkčné ihrisko z dotácie MF SR.",
+  "deal": "PO-Z-136: dotácia MF SR 50 000 € (zmluva 2026/2635 z 9. 12. 2026), zmluva o dielo zatiaľ nezverejnená.",
+  "typ": "Zavolať",
+  "term": "2026-12-31",
+  "druh": "preverit"
+ }
+]

@@ -1,0 +1,196 @@
+{
+ "datum": "2026-12-31",
+ "hlavny_bod": "Vyšná Myšľa (Košice-okolie) mala 30. 12. 2026 na OZ bod „Detské ihrisko v obci Vyšná Myšľa – schválenie podmienok financovania“; dodávateľ zatiaľ nie je. Starostovi Miroslavovi Juhásovi zavolať hneď po sviatkoch (4. 1. 2027) a zistiť výsledok a termín obstarania.",
+ "vysledok": "4 nové zámery, 0 nových otvorených zákaziek, 0 podstatných zmien, 1 nová príležitosť A",
+ "polozky": [
+  {
+   "id": "KE-Z-197",
+   "sekcia": "zastupitelstva",
+   "priorita": "A",
+   "nazov": "Vyšná Myšľa – detské ihrisko, financovanie na OZ",
+   "obec": "Vyšná Myšľa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Miroslav Juhás, starosta, obecvmysla@netkosice.sk, +421 903 631 948",
+   "text": "Zasadnutie OZ bolo 30. 12. 2026 o 16:00. Bod 5 programu: „Detské ihrisko v obci Vyšná Myšľa“, prerokovanie a schválenie podmienok financovania. Pozvánku podpísal starosta 26. 12. 2026. Výsledok hlasovania, sumu ani zdroj peňazí zatiaľ nepoznáme. V registri obec doteraz nebola.",
+   "odporucanie": "Po sviatkoch zavolať starostovi. Zistiť, čo OZ schválilo, odkiaľ sú peniaze a kedy budú obstarávať, a transparentne ponúknuť návrh zostavy.",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka na OZ 30. 12. 2026, bod 5",
+     "url": "https://www.vysnamysla.sk/files/2026-12-26-133430-pozvanka_30.12.2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-199",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Cejkov – rezervný fond na detské ihrisko",
+   "obec": "Cejkov",
+   "okres": "Trebišov",
+   "kraj": "KE",
+   "suma": "nezistená, z rezervného fondu",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Mgr. Štefan Kačurák, starosta, obec.cejkov1@gmail.com, +421 56 679 50 26",
+   "text": "Zasadnutie OZ bolo 14. 12. 2026. V bode 11 Rôzne poslanci jednohlasne schválili použitie rezervného fondu na detské ihrisko. Suma ani rozsah v zápisnici nie sú. V ten deň OZ schválilo aj rozpočet 2027 (bod 7). Zápisnica sa na webe objavila až teraz.",
+   "odporucanie": "Zavolať starostovi. Zistiť, aké ihrisko a za koľko chcú robiť a či už majú dodávateľa; ak nie, ponúknuť zostavu.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica OZ 14. 12. 2026, bod 11",
+     "url": "https://cejkov.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-6.-riadne-zastupitelstvo-mzc1t2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-198",
+   "sekcia": "skore_signaly",
+   "priorita": "B",
+   "nazov": "Michalovce – vnútroblok Narcisová (2 ihriská, workout)",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "nezistená",
+   "lehota": "2027-01-20",
+   "istota": "vysoká",
+   "kontakt": "Stavebný úrad: Ing. Silvia Kaňuchová, silvia.kanuchova@msumi.sk, 0917 751 568",
+   "text": "Mesto 2. 12. 2026 požiadalo o rozhodnutie o stavebnom zámere „Regenerácia medziblokových priestorov sídliska SNP – Narcisová ulica“. Projekt má detské ihrisko pre menšie deti, ihrisko pre väčšie deti a workout zónu. Pod workout prvkami a kolotočom je liata EPDM, pribudnú lavičky, koše a informačná tabuľa (SO 02, SO 03). Ústne pojednávanie je 20. 1. 2027 o 9:00 na MsÚ (v dokumente preklep 2026). Oznámenie č. C-68611/2026-Ka je z 29. 12. 2026.",
+   "odporucanie": "Zistiť na MsÚ Michalovce, kto je projektant a kedy chcú obstarávať. Projektantovi transparentne poslať technické listy herných a workout prvkov a EPDM.",
+   "zdroje": [
+    {
+     "nazov": "CUET – oznámenie o stavebnom zámere, 30. 12. 2026",
+     "url": "https://cuet.slovensko.sk/en/dokument/69fcf769-35dc-43f8-a987-c439aa96f9ce"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-200",
+   "sekcia": "skore_signaly",
+   "priorita": "C",
+   "nazov": "Drahňov – PD kaštieľ a obnova parku (MIRRI)",
+   "obec": "Drahňov",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "49 790,40 € regionálny príspevok na PD",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Mgr. Michal Ladič, starosta, info@drahnov.sk, +421 56 639 53 88",
+   "text": "Obec 29. 12. 2026 zverejnila zmluvu o regionálnom príspevku MIRRI č. 2130/2026. Príspevok 49 790,40 € je na projektovú dokumentáciu „Stavebné úpravy kaštieľa Lónyayovcov a obnova parku so záhradou“. Ide len o PD, nie o stavbu. Projektant zatiaľ nie je známy.",
+   "odporucanie": "Spýtať sa na obci, kto bude PD robiť. Projektantovi poslať technické listy mobiliáru a oddychových prvkov do parku.",
+   "zdroje": [
+    {
+     "nazov": "Zmluva 2130/2026 na webe obce (CRZ ID 13292918)",
+     "url": "https://www.drahnov.sk/zmluvy?p=1&count=10&hladanyVyraz=&hladanyZdroj=&typeOfDate=&dateFrom=&dateTo=&sumWithVATF=&sumWithVATT=&typ=&detail=226359"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-148",
+   "sekcia": "nase",
+   "priorita": "B",
+   "nazov": "Papín – dotácia MF SR 50 000 € na detské ihrisko",
+   "obec": "Papín",
+   "okres": "Humenné",
+   "kraj": "PO",
+   "suma": "50 000 € dotácia MF SR",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad, ou.papin@obecpapin.sk, +421 908 618 805",
+   "text": "Papín uspel. Zmluvu o dotácii č. 2026/2626 s MF SR na „Vybudovanie detského ihriska“ obec uzavrela 11. 12. 2026. Zverejnená je 29. 12. 2026 ako zmluva 20/2026. Zmluva o dielo s dodávateľom na webe obce zatiaľ nie je.",
+   "odporucanie": "Dohodnúť s obcou postup obstarania a termín realizácie.",
+   "zdroje": [
+    {
+     "nazov": "Zmluva 20/2026 na webe obce Papín",
+     "url": "https://www.obecpapin.sk/zmluvy?&eregister=zmluvy&ur_page=1&count=10&detail=226356"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-136",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Belá nad Cirochou – detské multifunkčné ihrisko (MF SR)",
+   "obec": "Belá nad Cirochou",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "50 000 € dotácia MF SR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Obecný úrad, info@belanadcirochou.sk, +421 57 768 31 26",
+   "text": "Zmluva o dotácii č. 2026/2635 s MF SR je zverejnená od 9. 12. 2026. Zmluva o dielo s dodávateľom ihriska na webe obce zatiaľ nie je. Termín obstarania nepoznáme.",
+   "odporucanie": "Zavolať na obecný úrad a zistiť, kedy a ako budú ihrisko obstarávať. Ak ešte nemajú dodávateľa, transparentne ponúknuť zostavu.",
+   "zdroje": [
+    {
+     "nazov": "Archív zmlúv obce Belá nad Cirochou",
+     "url": "https://www.belanadcirochou.sk/zverejnovanie/archiv-zmluv-faktur-a-objednavok"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-118",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Nová Polhora – outdoor fitness z dotácie 2026",
+   "obec": "Nová Polhora",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "dotácia 2 000 € (súvis so sumou 4 245 € neoverený)",
+   "lehota": "2026-12-31",
+   "istota": "nízka",
+   "kontakt": "Obecný úrad, info@novapolhora.sk, +421 55 695 83 48",
+   "text": "Uznesenie 98/2026 z 24. 11. 2026 schválilo dotáciu na outdoor fitness prvky. Dotácia je na rok 2026, prvky teda treba kúpiť pravdepodobne do 31. 12. 2026. Či už nákup prebehol, nevieme.",
+   "odporucanie": "Overiť na obci, či prvky už kúpili. Ak nie, ponúknuť dodanie začiatkom roka 2027.",
+   "zdroje": [
+    {
+     "nazov": "Web obce Nová Polhora",
+     "url": "https://novapolhora.sk/samosprava/obecny-urad/"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-137",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Michalovce – Revitalizácia Hrádok II. etapa",
+   "obec": "Michalovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "843 832,91 € bez DPH, PHZ",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Miroslav Bočinec, miroslav.bocinec@msumi.sk, +421 905 289 212 (z oznámenia)",
+   "text": "Lehota na ponuky bola 9. 12. 2026, otváranie 10. 12. 2026. Výsledok vyhodnotenia zatiaľ nepoznáme. Zákazka obsahuje mobiliár a náučný chodník.",
+   "odporucanie": "Pozrieť v IS EVO, kto vyhral. Víťazovi ponúknuť subdodávku mobiliáru a tabúľ.",
+   "zdroje": [
+    {
+     "nazov": "ÚVO zákazka 568342",
+     "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/568342"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-051",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Kechnec – Ihrisko pre každé dieťa 2026",
+   "obec": "Kechnec",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "45 000 € dotácia MPSVR",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "starosta, starosta@kechnec.sk, +421 55 728 25 12",
+   "text": "Dotácia MPSVR 45 000 € je schválená na rok 2026. Zmluvu o dielo na ihrisko sme v exportoch CRZ nenašli.",
+   "odporucanie": "Overiť u starostu, či už majú dodávateľa ihriska. Ak nie, ponúknuť inkluzívnu zostavu.",
+   "zdroje": [
+    {
+     "nazov": "Web obce Kechnec",
+     "url": "https://kechnec.sk/kontakt/"
+    }
+   ]
+  }
+ ]
+}
