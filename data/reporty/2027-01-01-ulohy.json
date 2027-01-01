@@ -1,0 +1,18 @@
+[
+ {
+  "who": "Obec Dlhé Klčovo (Ľubica Zubková, starostka)",
+  "task": "Zavolať starostke, zistiť termín obstarania oddychovej zóny a ponúknuť herné prvky, mobiliár a altánky.",
+  "deal": "PO-Z-006: schválený rozpočet 2027 (uzn. 11/2026 zo 14. 12. 2026) – 240 000 € na oddychovú zónu + 50 000 € PD, ZoD s FUN & PLAY ukončená.",
+  "typ": "Zavolať",
+  "term": "2027-01-05",
+  "druh": "uloha"
+ },
+ {
+  "who": "Obec Čičava (Stanislav Antuš, starosta)",
+  "task": "Zavolať starostovi a ponúknuť prípravu žiadosti o dotáciu a návrh detského ihriska pri MŠ.",
+  "deal": "PO-Z-149: OZ 14. 12. 2026 (bod 14) poverilo starostu preverením pozemku za MŠ na detské ihrisko z dotácie, suma zatiaľ nie je.",
+  "typ": "Zavolať",
+  "term": "2027-01-05",
+  "druh": "uloha"
+ }
+]

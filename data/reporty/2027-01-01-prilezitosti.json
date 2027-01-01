@@ -1,0 +1,99 @@
+{
+ "datum": "2027-01-01",
+ "hlavny_bod": "Dlhé Klčovo (Vranov nad Topľou) má v schválenom rozpočte 2027 240 000 € na oddychovú zónu (príjem zo ŠR, výzva MAS) a 50 000 € na PD. Predchádzajúca ZoD s FUN & PLAY bola v auguste 2026 ukončená, takže dodávateľ teraz nie je známy. Starostke Ľubici Zubkovej zavolať 5. 1. 2027.",
+ "vysledok": "1 nový zámer, 0 nových otvorených zákaziek, 2 podstatné zmeny, 1 nová príležitosť A.",
+ "polozky": [
+  {
+   "id": "PO-Z-006",
+   "sekcia": "zastupitelstva",
+   "priorita": "A",
+   "nazov": "Dlhé Klčovo – oddychová zóna 240 000 € v rozpočte 2027",
+   "obec": "Dlhé Klčovo",
+   "okres": "Vranov nad Topľou",
+   "kraj": "PO",
+   "suma": "240 000 € kapitálové výdavky 2027 + 50 000 € PD (schválený rozpočet)",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "Ľubica Zubková, starostka, obec@dlheklcovo.sk, 057/488249",
+   "text": "OZ 14. 12. 2026 schválilo rozpočet 2027 uznesením č. 11/2026. V príjmoch je položka zo ŠR „Oddych. zóna“ 240 000 €. Vo výdavkoch je 240 000 € na realizáciu nových stavieb a 50 000 € na PD. Starostka povedala, že oddychová zóna pôjde cez výzvu MAS. Predchádzajúca ZoD s FUN & PLAY (197 267,60 €) bola 25. 8. 2026 ukončená.",
+   "odporucanie": "Zavolať starostke po sviatkoch. Zistiť termín obstarania a ponúknuť herné prvky, mobiliár a altánky.",
+   "zdroje": [
+    {
+     "nazov": "Uznesenia a zápisnica OZ 14. 12. 2026, bod 4",
+     "url": "https://www.dlheklcovo.sk/zverejnovanie/uradna-tabula/uznesenie-a-zapisnica-c-8-22-a-zapisnica-zo-dna-14122026-ocz-dlhe-klcovo-397.html"
+    },
+    {
+     "nazov": "CRZ – ZoD 44/2026 FUN & PLAY",
+     "url": "https://www.crz.gov.sk/zmluva/12351755/"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-149",
+   "sekcia": "zastupitelstva",
+   "priorita": "B",
+   "nazov": "Čičava – detské ihrisko za MŠ (zámer, dotácia)",
+   "obec": "Čičava",
+   "okres": "Vranov nad Topľou",
+   "kraj": "PO",
+   "suma": "nezistená",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Stanislav Antuš, starosta, obec@cicava.sk, +421 910 540 950",
+   "text": "OZ 14. 12. 2026 v bode 14 poverilo starostu preverením pozemku za materskou školou na detské ihrisko. Poslanec navrhol zapojiť sa do vyhlásenej výzvy na detské ihriská. Obec ešte nemá PD ani žiadosť. Suma zatiaľ nie je.",
+   "odporucanie": "Zavolať starostovi. Ponúknuť prípravu žiadosti o dotáciu a návrh zostavy ihriska pri MŠ.",
+   "zdroje": [
+    {
+     "nazov": "Zápisnica OZ 14. 12. 2026, bod 14",
+     "url": "https://cicava.sk/wp-content/uploads/dokumenty/zapisnice-zasadnuti-oz/zapisnica-zo-zasadnutia-oz-dna-14.12.2026-hsrk9h.pdf"
+    }
+   ]
+  },
+  {
+   "id": "KE-Z-090",
+   "sekcia": "konkurencia",
+   "priorita": "",
+   "nazov": "Bánovce n. O. – multifunkčné ihrisko, asi STAVPOT",
+   "obec": "Bánovce nad Ondavou",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "56 000 € z RF 2027; ZoD STAVPOT 46 607,41 €",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "OZ 22. 12. 2026 uznesením č. 12/2026 schválilo 56 000 € z rezervného fondu na akciu „Multifunkčné ihrisko“ v roku 2027. Obec má od 11. 11. 2026 ZoD č. 32/2026 so STAVPOT za 46 607,41 €. Predmet ZoD v CRZ nie je uvedený. Ihrisko je pravdepodobne zadané.",
+   "odporucanie": "Len na informáciu.",
+   "zdroje": [
+    {
+     "nazov": "Uznesenia OZ 22. 12. 2026",
+     "url": "https://www.banovcenadondavou.sk/files/dokumenty/zapisnice-a-uznesenia-oz/uznesenia/2026-12-30-161205-Uznesenia_zo_d__a_22.12.___._11_-_13_2026_Banovce_nad_Ondavou.pdf"
+    },
+    {
+     "nazov": "CRZ – ZoD STAVPOT",
+     "url": "https://crz.gov.sk/zmluva/13077053/"
+    }
+   ]
+  },
+  {
+   "id": "",
+   "sekcia": "konkurencia",
+   "priorita": "",
+   "nazov": "Horovce – revitalizácia zelene, MS Garden Services",
+   "obec": "Horovce",
+   "okres": "Michalovce",
+   "kraj": "KE",
+   "suma": "30 067,45 € s DPH",
+   "lehota": "",
+   "istota": "stredná",
+   "kontakt": "",
+   "text": "Obec zverejnila ZoD 051/2026 s MS Garden Services s.r.o. na revitalizáciu zelene a verejných priestranstiev za 30 067,45 €. Dátum podpisu na webe nie je. Netýka sa detského ihriska KE-Z-097.",
+   "odporucanie": "Len na informáciu.",
+   "zdroje": [
+    {
+     "nazov": "Zmluvy obce Horovce",
+     "url": "https://www.obechorovce.sk/zmluvy"
+    }
+   ]
+  }
+ ]
+}
