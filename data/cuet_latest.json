@@ -1,142 +1,173 @@
 {
- "datum": "2026-12-31",
- "vygenerovane": "2026-12-31T07:48:24",
- "obdobie_od": "2026-12-28",
+ "datum": "2027-01-01",
+ "vygenerovane": "2027-01-01T08:39:49",
+ "obdobie_od": "2026-12-29",
  "prvy_beh": false,
  "strany": 80,
  "dokumenty": 800,
- "nasich": 34,
+ "nasich": 28,
  "chyby": [],
- "fulltext_ihrisko": 22,
- "fulltext_ihriska": 21,
- "fulltext_workout": 1,
- "fulltext_multifunkčné": 4,
- "fulltext_oplotenie": 21,
- "fulltext_mobiliár": 5,
+ "fulltext_ihrisko": 18,
+ "fulltext_ihriska": 17,
+ "fulltext_workout": 2,
+ "fulltext_multifunkčné": 3,
+ "fulltext_oplotenie": 20,
+ "fulltext_mobiliár": 6,
  "fulltext_lavičky": 5,
- "fulltext_zastávka": 3,
+ "fulltext_zastávka": 5,
  "fulltext_revitalizácia": 5,
- "fulltext_oddychová zóna": 13,
- "fulltext_náučný chodník": 19,
+ "fulltext_oddychová zóna": 8,
+ "fulltext_náučný chodník": 15,
  "fulltext_pumptrack": 1,
  "fulltext_stavebný zámer": 50,
  "fulltext_dopadová plocha": 50,
  "nezaradene_ukazka": [
   "Okresný súd Banská Bystrica",
   "Mestský súd Bratislava IV",
-  "Mestský súd Košice",
   "Okresný súd Galanta",
+  "Mestský súd Košice",
   "Okresný súd Žilina",
-  "Okresný súd Dunajská Streda",
-  "Okresný súd Zvolen",
-  "Okresný súd Nitra",
-  "Mesto Martin (OVM)",
   "Okresný súd Trnava",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Košice",
-  "Ministerstvo vnútra Slovenskej republiky",
+  "Okresný súd Zvolen",
+  "Okresný súd Dunajská Streda",
+  "Okresný súd Nitra",
+  "Okresný súd Martin",
+  "Mesto Partizánske (OVM)",
+  "Okresný súd Poprad",
+  "Okresný súd Rožňava",
   "Okresný súd Levice",
-  "Mesto Liptovský Mikuláš (OVM)",
-  "Mesto Žilina (OVM)",
-  "Mesto Čadca (OVM)",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Levice",
-  "Ústredie práce, sociálnych vecí a rodiny, Úrad práce, sociálnych vecí a rodiny Bratislava",
-  "Obec Turčianske Kľačany - Zverejňovanie na CUET",
-  "Mesto Košice (OVM)",
   "Okresný súd Trenčín",
+  "Okresný súd Prešov",
+  "Okresný súd Prievidza",
+  "Okresný súd Liptovský Mikuláš",
+  "Mesto Košice (OVM)",
   "Okresný súd Komárno",
-  "Obec Lozorno (OVM)",
-  "Mesto Trnava",
-  "Mesto Senica (OVM)"
+  "Trnavský samosprávny kraj",
+  "Okresný súd Lučenec",
+  "Mestská časť Bratislava - Vajnory (OVM)",
+  "Mesto Hlohovec (OVM)",
+  "Zverejňovanie na CUET - Obec Drahovce"
  ],
  "rss_en": 0,
  "nalezy": [
   {
    "zdroj": "CUET",
-   "obec": "Stará Lesná",
+   "obec": "Hozelec",
    "statut": "OBEC",
-   "okres": "Kežmarok",
+   "okres": "Poprad",
    "kraj": "Prešovský kraj",
-   "kod": "523887",
-   "institucia_cuet": "Obec Stará Lesná",
+   "kod": "523496",
+   "institucia_cuet": "Zverejňovanie na CUET - Obec Hozelec",
    "nejednoznacny_nazov": false,
-   "title": "Rozpočet na roky 2027 -2029",
-   "url": "https://cuet.slovensko.sk/en/dokument/2dd40652-2a29-408b-9601-7f0eb030ea41",
+   "title": "Rozpočet na roky 2027-2029-schválený",
+   "url": "https://cuet.slovensko.sk/en/dokument/0bbda24a-f7d5-40d3-ad0b-cb67c5960703",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/4cbd0b2e-7816-4dec-873d-24e9305b95a1"
+    "https://cuet.slovensko.sk/en/priloha/uloz/c70c33a1-14c2-4424-b2e0-5d939100ad35"
    ],
-   "zverejnene": "2026-12-30",
+   "zverejnene": "2026-12-31",
    "spis": "",
    "temy": [
-    "Detské ihrisko",
-    "Oplotenie"
-   ],
-   "typ": [
-    "Rozpočet / zmena rozpočtu",
-    "Návrh VZN / zámer"
-   ],
-   "projekcia": false,
-   "firmy": [],
-   "sumy_eur": [],
-   "ukazky": [
-    "… 17 000,00 17 000,00 08.1.0 Rekreačné a športove služby 2 934,05 2 520,40 2 100,00 2 100,00 2 100,00 2 100,00 2 100,00 630 Tovary a služby (detské ihrisko) 134,05 520,40 100,00 100,00 100,00 100,00 100,00 640 bežný transfer 2 800,00 2 000,00 2 000,00 2 000,00 2 000,00 2 000,00 2 000,00 08.2.0 Kultúrne služby 7 85…",
-    "… 0,00 4 858,50 35 000,00 35 000,00 5 432,81 - - 717 Investície z RF a popl.za rozvoj 0,00 0,00 103 443,77 55 720,04 - - - 717 Rekonštrukcia oplotenie cintorína 0,00 0,00 9 750,00 9 750,00 - - - 717 Rekonšt. a real.stavieb,chodníkov,MK 14 937,41 58 587,29 76 774,04 91 876,80 12 000,00 19 600,00 19 600,00 718 …"
-   ]
-  },
-  {
-   "zdroj": "CUET",
-   "obec": "Spišské Vlachy",
-   "statut": "MESTO",
-   "okres": "Spišská Nová Ves",
-   "kraj": "Košický kraj",
-   "kod": "543594",
-   "institucia_cuet": "Mesto Spišské Vlachy (OVM)",
-   "nejednoznacny_nazov": false,
-   "title": "Uznesenia",
-   "url": "https://cuet.slovensko.sk/en/dokument/0232f049-435c-4c50-a669-996bb3292e6c",
-   "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/f7f1b4af-192c-493c-9724-fb61f7d26669"
-   ],
-   "zverejnene": "2026-12-30",
-   "spis": "5745/2026",
-   "temy": [
+    "Oplotenie",
     "Dotácia / výzva"
    ],
    "typ": [
-    "Pozvánka na zastupiteľstvo",
     "Rozpočet / zmena rozpočtu",
-    "Uznesenie / zápisnica",
+    "Uznesenie / zápisnica"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…,00 0,00 0,00 321 – Dar na rozvoj obce 0,00 0,00 0,00 86 182,95 201 749,80 201 749,80 201 749,80 322 – Transfer z Environmentálneho fondu – oplotenie cintorína 0,00 10 341,00 0,00 0,00 0,00 0,00 0,00 322 – Transfer z Environmentálneho fondu-energetická Hospodárnosť budov 0,00 0,00 250 000,00 250 000,00 0,00 …",
+    "…h zdrojov 1 158,24 0,00 0,00 0,00 0,00 0,00 0,00 716 - Dokumentácia PHSR 0,00 0,00 0,00 0,00 5 000,00 5 000,00 5 000,00 716 – Dokumentácia -oplotenie obec. cintorína 0,00 150,00 0,00 0,00 0,00 0,00 0,00 716 – Dokumentácia kanalizácia ul. Popradská 0,00 0,00 0,00 1 107,00 0,00 0,00 0,00 716 – Dokumentácia–ces…",
+    "…h rokov – nevyčerpaný dar na zmenu ÚPN-O 337,50 0,00 0,00 0,00 0,00 0,00 0,00 453 – Prostr.z predchádzajúcich rokov – nevyčerpaná dotácia z Envirofondu 23 000,00 0,00 0,00 0,00 0,00 0,00 0,00 453 – Prostr. z predchádzajúcich rokov – nevyčerpaná dotácia za výrub stromov 0,00 146 358,20 110 0000,00 110 000,00 35…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Snina",
+   "statut": "MESTO",
+   "okres": "Snina",
+   "kraj": "Prešovský kraj",
+   "kod": "520802",
+   "institucia_cuet": "Mesto Snina (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Oznámenie o začatí stavebného konania na stavbu Dobudovanie cykloinfraštruktúry Poloniny trail",
+   "url": "https://cuet.slovensko.sk/en/dokument/d83afce5-347a-4ab9-ac24-84e6dead2086",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/9c03c760-e9b6-467f-a049-4db76dffbd54"
+   ],
+   "zverejnene": "2026-12-31",
+   "spis": "",
+   "temy": [
+    "Turistická infraštruktúra"
+   ],
+   "typ": [
+    "Návrh VZN / zámer",
+    "Stavebný zámer / konanie"
+   ],
+   "projekcia": false,
+   "firmy": [],
+   "sumy_eur": [],
+   "ukazky": [
+    "…v k.ú. Snina, k.ú. Stakčín. Cyklistická cestička, úsek Snina je súčasťou významného cykloprojektu Poloniny trail v okrese Snina. Navrhovaná cyklotrasa má charakter oddelenej cyklistickej cestičky s dvoma protismernými pruhmi v celkovej šírke jazdných pruhov 3,0 m. Svojim šírkovým usporiadaním a výškovým veden…",
+    "…protismernými pruhmi v celkovej šírke jazdných pruhov 3,0 m. Svojim šírkovým usporiadaním a výškovým vedením nadväzuje na začiatku trasy na cyklotrasu z mesta Sniny ku Sninským rybníkom č. 8905 a č. 016 a na svojom konci na cyklotrasu Poloniny trail úsek Stakčín. Na stavbe sa nachádzajú 2 mostné objekty. Zači…"
+   ]
+  },
+  {
+   "zdroj": "CUET",
+   "obec": "Moldava Nad Bodvou",
+   "statut": "MESTO",
+   "okres": "Košice",
+   "kraj": "Košický kraj",
+   "kod": "521698",
+   "institucia_cuet": "Mesto Moldava nad Bodvou (OVM)",
+   "nejednoznacny_nazov": false,
+   "title": "Zoznam žiadostí o poskytnutie dotácie na rok 2027",
+   "url": "https://cuet.slovensko.sk/en/dokument/2e5392f7-2f57-44ba-a664-000c83f706ed",
+   "prilohy": [
+    "https://cuet.slovensko.sk/en/priloha/uloz/f2b9c616-17f2-45aa-9189-8d1f3ed3d62d"
+   ],
+   "zverejnene": "2026-12-31",
+   "spis": "",
+   "temy": [
+    "Detské ihrisko",
+    "Dotácia / výzva"
+   ],
+   "typ": [
+    "Rozpočet / zmena rozpočtu",
     "Návrh VZN / zámer"
    ],
    "projekcia": false,
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…nie územnoplánovacej dokumentácie budú hradené z dotácie podľa zákona č. 226/2011 Z. z. a z rozpočtu Košického samosprávneho kraja (povinné spolufinancovanie vo výške najmenej 20 %), II. náklady na činnosť odborne spôsobilej osoby a ďalšie náklady spojené s obstaraním územnoplánovacej dokumentácie, ktoré nie sú oprá…"
+    "…ané Voda a život 35581930 na činnosť súťaže v areáli Voda a život, údržba areálu 2 500,00 1 800,00 Vodaaživot 35581930 na projekt vybavenie detského ihriska 2 000, 00 1 500, 00 Večné deti_ 35582707 na činnosť podpora ambulantnej sociálnej služt 2 800, 00 2 800, 00 SpoluzaVZNč. 110 7 300,00 6100, 00 Zoznam podaných …",
+    "…Zoznam žiadostí o poskytnutie dotácie na rok 2027 Zoznam žiadostí o poskytnutie dotácie z rozpočtu mesta na rok 2027. Central official electronic board - document Enter beta.slovensko.sk Ch…",
+    "…Zoznam žiadostí o poskytnutie dotácie na rok 2027 Zoznam žiadostí o poskytnutie dotácie z rozpočtu mesta na rok 2027. Central official electronic board - document Enter beta.slovensko.sk Change the contrast Main Page About Portal Help Cont…"
    ]
   },
   {
    "zdroj": "CUET",
-   "obec": "Spišská Nová Ves",
+   "obec": "Kežmarok",
    "statut": "MESTO",
-   "okres": "Spišská Nová Ves",
-   "kraj": "Košický kraj",
-   "kod": "526355",
-   "institucia_cuet": "Mesto Spišská Nová Ves (OVM)",
+   "okres": "Kežmarok",
+   "kraj": "Prešovský kraj",
+   "kod": "523585",
+   "institucia_cuet": "Mesto Kežmarok (OVM)",
    "nejednoznacny_nazov": false,
-   "title": "Ozn. rozhodnutia o stavebnom zámere",
-   "url": "https://cuet.slovensko.sk/en/dokument/e3fd24bb-762e-4ec8-b437-3376b4e60e14",
+   "title": "Verejna vyhláška",
+   "url": "https://cuet.slovensko.sk/en/dokument/4ac583c9-cd71-4246-93d1-394c08ba87df",
    "prilohy": [
-    "https://cuet.slovensko.sk/en/priloha/uloz/7c7e3993-5057-42d7-a2e1-1b6a76261185",
-    "https://cuet.slovensko.sk/en/priloha/uloz/028224f7-f984-4227-94aa-6200acf88730"
+    "https://cuet.slovensko.sk/en/priloha/uloz/6aa59be4-e131-45be-b2ba-f88f6d534349"
    ],
-   "zverejnene": "2026-12-30",
-   "spis": "20-3178-8/2025-Jr, So",
+   "zverejnene": "2026-12-31",
+   "spis": "MsÚ-2026/28912/4114-OUPSPBP",
    "temy": [
-    "Oplotenie",
     "Park / oddych"
    ],
    "typ": [
-    "Uznesenie / zápisnica",
+    "Rozpočet / zmena rozpočtu",
     "Návrh VZN / zámer",
     "Stavebný zámer / konanie"
    ],
@@ -144,10 +175,7 @@
    "firmy": [],
    "sumy_eur": [],
    "ukazky": [
-    "…ebnej povrchovej úpravy - pozink. Číslo: 20-3178-8/2025-Jr, So strana 9  Dotknutý orgán požaduje zachovať aj existujúce, historické kované oplotenie na tehlovej podmurovke, určujúce parcelačné hranice smerom do ulice Odborárov len v pôvodnej, teda existujúcej polohe, aj s 3 pôvodnými betónovými stĺpikmi s p…",
-    "…oveň i jeho existujúcej travertínovej hlavice.  Dotknutý orgán požaduje zachovať v existujúcej polohe i novodobú súčasť pôvodného kovaného oplotenia smerom do ulice v podobe väčšej plechovej brány, vrátane malých dvierok medzi druhým a tretím murovaným stĺpikom pôvodného oplotenia od juhu, a neposúvať jej u…",
-    "…ačatím prác požiadať príslušný cestný správny orgán o povolenie na zvláštne užívanie dotknutej miestnej cesty.  V prípade potreby zabratia verejného priestranstva umiestnením stavebných zariadení a dočasných skládok na verejnom priestranstve je potrebné požiadať o súhlas na osobitné užívanie verejného priestranstva najne…",
-    "…anie dotknutej miestnej cesty.  V prípade potreby zabratia verejného priestranstva umiestnením stavebných zariadení a dočasných skládok na verejnom priestranstve je potrebné požiadať o súhlas na osobitné užívanie verejného priestranstva najneskôr v deň začatia osobitného užívania verejného priestranstva.  V prípade pot…"
+    "…l0. Stavebník je povinný zabezpečiť stavenisko v zmysle § 6 ods. 3 stavebného zákona. 11.Skladovanie stavebného materiálu počas výstavby na verejných priestranstvách, t.j . na uliciach, chodníkov a podobne sa zakazuje. 12.Stavebník je povinný dbať na to, aby pri uskutočňovaní stavebných prác nedošlo k spôsobeniu škôd na cud…"
    ]
   }
  ]
