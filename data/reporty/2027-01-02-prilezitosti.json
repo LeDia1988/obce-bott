@@ -1,0 +1,49 @@
+{
+ "datum": "2027-01-02",
+ "hlavny_bod": "Dnes bez nových príležitostí.",
+ "vysledok": "0 nových zámerov, 0 nových otvorených zákaziek, 1 podstatná zmena, 0 nových príležitostí A.",
+ "polozky": [
+  {
+   "id": "KE-Z-197",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Vyšná Myšľa – ihrisko, výsledok OZ 30. 12.",
+   "obec": "Vyšná Myšľa",
+   "okres": "Košice-okolie",
+   "kraj": "KE",
+   "suma": "nezistená",
+   "lehota": "2027-01-04",
+   "istota": "stredná",
+   "kontakt": "Miroslav Juhás, starosta, +421 903 631 948, obecvmysla@netkosice.sk",
+   "text": "OZ 30. 12. 2026 malo v bode 5 podmienky financovania detského ihriska. Zápisnica ani uznesenia zatiaľ nie sú zverejnené. Dodávateľ nie je známy.",
+   "odporucanie": "V pondelok zavolať starostovi. Zistiť výsledok bodu 5, zdroj peňazí a termín obstarania.",
+   "zdroje": [
+    {
+     "nazov": "Pozvánka na OZ 30. 12. 2026, bod 5",
+     "url": "https://www.vysnamysla.sk/files/2026-12-26-133430-pozvanka_30.12.2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "PO-Z-136",
+   "sekcia": "na_overenie",
+   "priorita": "A",
+   "nazov": "Belá nad Cirochou – ihrisko, dotácia MF SR 50 000 €",
+   "obec": "Belá nad Cirochou",
+   "okres": "Snina",
+   "kraj": "PO",
+   "suma": "50 000 € dotácia MF SR",
+   "lehota": "",
+   "istota": "vysoká",
+   "kontakt": "Obecný úrad, +421 57 768 31 26, info@belanadcirochou.sk",
+   "text": "Zmluva o dotácii 2026/2635 s MF SR je zverejnená od 9. 12. 2026. Zmluva o dielo na webe obce zatiaľ nie je. Rozsah ihriska nie je známy.",
+   "odporucanie": "Ak hovor z 31. 12. neprebehol, zavolať v pondelok. Zistiť rozsah a termín obstarania a ponúknuť návrh do 50 000 €.",
+   "zdroje": [
+    {
+     "nazov": "Zmluvy obce Belá nad Cirochou",
+     "url": "https://www.belanadcirochou.sk/zverejnovanie/zmluvy"
+    }
+   ]
+  }
+ ]
+}
